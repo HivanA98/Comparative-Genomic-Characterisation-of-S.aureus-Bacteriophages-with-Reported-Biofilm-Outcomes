@@ -1,0 +1,143 @@
+# AureusPhage — declared input set (ARCHITECTURE §3b for S1-S7)
+#
+# FROZEN SNAPSHOT, 2026-12-01. 117 accessions.
+#
+# PURPOSE IS CHANGE DETECTION, NOT VALIDATION. This file does not assert
+# the set is biologically correct or panel-approved; it asserts the set has
+# not drifted since it was verified. Deriving a declaration from the set it
+# is then tested against and calling the agreement a confirmation is the B3
+# circularity, and that is explicitly not what this is.
+#
+# Verified by the full S1/S2/S3/S4a/S5a run of 2026-12-01 (943 genomes,
+# 70 commands, 0 failures) on the corrected input tree, then measured:
+#   directories discovered      117
+#   Table1 rows                 117
+#   distinct accessions         117
+#   distinct sequences (md5)    116
+#   representatives             116
+#   duplicate accessions        0
+#   folder/accession mismatches 0
+#   -> 1 genome(s) share a sequence with another under a DISTINCT accession; that is a
+#      legitimate duplicate group, annotated not removed (qc.py).
+#
+# The ACCESSION is declared, never the directory name.
+#
+# To update deliberately: re-verify the arm, regenerate, and say why in the
+# commit. Do not regenerate to silence a mismatch.
+CP062445.1
+CP062447.1
+CP062450.1
+CP062451.1
+CP062454.1
+CP062457.1
+CP062461.1
+CP062462.1
+EU418428.2
+KJ888149.1
+KX356061.1
+KX356062.1
+KX356063.1
+KX356064.1
+KX356065.1
+KX356066.1
+KX356067.1
+KY779849.1
+LC574321.1
+LC680885.1
+MF398190.1
+MG721208.1
+MH159197.1
+MH321492.1
+MK250904.1
+MK801683.1
+MN045228.1
+MN047438.1
+MN091625.1
+MN150710.1
+MN336261.1
+MN336262.1
+MN336263.1
+MN539736.1
+MN539737.1
+MN539738.1
+MT554104.1
+MT926124.1
+MW248466.1
+MW349128.1
+MW349129.1
+MW363798.1
+MW528836.1
+MW546077.1
+MW924889.1
+MZ643272.1
+NC_005880.2
+NC_007021.1
+NC_007056.1
+NC_011614.1
+NC_017968.1
+NC_019448.1
+NC_019511.1
+NC_019513.1
+NC_019726.1
+NC_021773.2
+NC_021863.1
+NC_022758.1
+NC_023009.1
+NC_023500.1
+NC_023550.1
+NC_023573.1
+NC_025416.1
+NC_028765.1
+NC_028859.1
+NC_028915.1
+NC_030652.1
+NC_030933.1
+NC_047720.1
+NC_047722.1
+NC_047723.1
+NC_047724.1
+NC_047725.1
+NC_047726.1
+NC_047727.1
+NC_047919.1
+NC_048159.1
+NC_048644.1
+NC_048658.1
+NC_054974.1
+NC_054975.1
+NC_054976.1
+NC_054981.1
+NC_054982.1
+NC_055039.1
+NC_055040.1
+NC_055044.1
+NC_055916.1
+OL436246.1
+OM030343.1
+ON513432.1
+ON911715.1
+ON911716.1
+ON911717.1
+ON911718.1
+OP263967.1
+OP940114.1
+OQ025229.1
+OQ434248.1
+OR259390.1
+OR455461.1
+OR479082.1
+OR573959.1
+OR770614.1
+PQ220375.1
+PV126492.1
+PV173766.1
+PV250207.1
+PV433238.1
+PV433239.1
+PV685963.1
+PV685964.1
+PX667142.1
+PX787798.1
+PZ019817.1
+PZ371295.1
+PZ379592.1

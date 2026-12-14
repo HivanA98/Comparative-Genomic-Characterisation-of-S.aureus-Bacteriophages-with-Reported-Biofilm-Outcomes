@@ -1,0 +1,23 @@
+ID	start	end	strand	phrog_id	phrog_category	phynteny_category	phynteny_score	phynteny_confidence	phage
+MN150710.1_0	140	338	+	10178	unknown function	DNA, RNA and nucleotide metabolism	1.4570	0.2492	MN150710.1
+MN150710.1_1	330	633	+	6274	unknown function	head and packaging	1.2183	0.2661	MN150710.1
+MN150710.1_2	650	887	+	6346	unknown function	DNA, RNA and nucleotide metabolism	2.7575	0.2795	MN150710.1
+MN150710.1_3	910	1279	+	378	DNA, RNA and nucleotide metabolism	NA	NA	NA	MN150710.1
+MN150710.1_4	1329	1509	+	7019	unknown function	head and packaging	1.4621	0.2244	MN150710.1
+MN150710.1_5	1511	1925	+	7529	unknown function	DNA, RNA and nucleotide metabolism	1.9863	0.2825	MN150710.1
+MN150710.1_6	1917	2088	+	8543	unknown function	lysis	3.8477	0.2082	MN150710.1
+MN150710.1_7	2090	2573	+	6099	unknown function	head and packaging	2.3626	0.2418	MN150710.1
+MN150710.1_8	2620	3868	+	2150	head and packaging	NA	NA	NA	MN150710.1
+MN150710.1_9	3901	6169	+	1907	DNA, RNA and nucleotide metabolism	NA	NA	NA	MN150710.1
+MN150710.1_10	6149	6260	-	No_PHROG	unknown function	lysis	6.1077	0.2490	MN150710.1
+MN150710.1_11	6282	7722	-	1015	tail	NA	NA	NA	MN150710.1
+MN150710.1_12	7696	8119	-	199	lysis	NA	NA	NA	MN150710.1
+MN150710.1_13	8120	9884	-	2248	tail	NA	NA	NA	MN150710.1
+MN150710.1_14	9940	11386	-	9604	tail	NA	NA	NA	MN150710.1
+MN150710.1_15	11448	12201	-	635	lysis	NA	NA	NA	MN150710.1
+MN150710.1_16	12212	14156	-	287	tail	NA	NA	NA	MN150710.1
+MN150710.1_17	14168	14924	-	3225	connector	NA	NA	NA	MN150710.1
+MN150710.1_18	14916	15900	-	2038	connector	NA	NA	NA	MN150710.1
+MN150710.1_19	15914	17126	-	2006	head and packaging	NA	NA	NA	MN150710.1
+MN150710.1_20	17132	17315	-	6289	unknown function	connector	7.5465	0.2901	MN150710.1
+MN150710.1_21	17328	17736	-	7102	unknown function	connector	2.1271	0.2030	MN150710.1

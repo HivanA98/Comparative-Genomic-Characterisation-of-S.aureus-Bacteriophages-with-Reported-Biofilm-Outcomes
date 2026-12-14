@@ -1,0 +1,12 @@
+==========================================================================
+A4 CALIBRATION: UNCALIBRATED | S7 codon coverage
+  axis   : A4 (translation: tRNA complement + host codon compatibility)
+  set    : AureusPhage, 15 genome(s)
+  anchor : NC_023009
+  status : uncalibrated (anchor not in set)
+  means  : do NOT describe codon coverage or tRNA pattern as calibrated for this set. The calibration anchor is NOT in the input, so no control was run. Report the counts as observations only.
+==========================================================================
+
+read from : results\result_aureus\trna_summary_AureusPhage.csv (15 rows, one status)
+host      : host\Staphylococcus_aureus
+profile   : staphylococcus_aureus  (HOST profile, not the arm)

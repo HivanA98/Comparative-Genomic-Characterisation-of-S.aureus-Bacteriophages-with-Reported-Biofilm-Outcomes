@@ -1,0 +1,19 @@
+﻿Phage,Accession,Size (kb),Holin GB/Phk/Phd,RBP GB/Phk/Phd,RBP loci GB/Phk/Phd
+MCE-2014,KJ888149.1,141.9,Yes/Yes/Yes,Yes/Yes/Yes,1 / 3 / 4
+vB_SauM_LM12,MG721208.1,143.7,Yes/Yes/Yes,Yes/Yes/Yes,1 / 3 / 3
+vB_SauM-515A1,MN047438.1,148.5,Yes/Yes/Yes,Yes/Yes/Yes,2 / 3 / 3
+vB_SauP-436A1,MN150710.1,18.0,No/Yes/Yes,Yes/No/No,2 / 0 / 0
+vB_SauM-A,MN539736.1,139.1,NA/Yes/Yes,NA/Yes/Yes,NA / 3 / 3
+vB_SauM-C,MN539737.1,140.1,NA/Yes/Yes,NA/Yes/Yes,NA / 3 / 3
+vB_SauM-D,MN539738.1,139.0,NA/Yes/Yes,NA/Yes/Yes,NA / 3 / 3
+Romulus,MW546077.1,136.7,Yes/Yes/Yes,Yes/Yes/Yes,1 / 3 / 3
+K,NC_005880.2,148.3,Yes/Yes/Yes,Yes/Yes/Yes,3 / 3 / 3
+phiIPLA-RODI,NC_028765.1,142.3,Yes/Yes/Yes,Yes/Yes/Yes,3 / 3 / 3
+ISP,NC_047720.1,138.3,No/Yes/Yes,No/Yes/Yes,0 / 3 / 3
+vB_SaS_GE1,OM030343.1,138.1,Yes/Yes/Yes,No/Yes/Yes,0 / 3 / 3
+vB_SauM_VL10,OP940114.1,141.7,Yes/Yes/Yes,Yes/Yes/Yes,1 / 3 / 3
+RuSa1,OQ434248.1,141.1,Yes/Yes/Yes,Yes/Yes/Yes,2 / 3 / 3
+vB_SauP-INT105,PZ019817.1,17.4,Yes/Yes/Yes,Yes/No/No,2 / 0 / 0
+Total,,,"10/15, 15/15, 15/15","10/15, 13/15, 13/15",18 / 39 / 40
+
+"GB: annotation as deposited in GenBank; Phk: Pharokka v1.10.1; Phd: Phold v1.3.0. All three arms were processed through the identical detection funnel; only the source of CDS product names differed. NA: the deposited record called no CDS (vB_SauM-A, -C, -D), so there was nothing to scan (reason code absent_in_annotation_source). Union across the three sources: holin 15/15, RBP 15/15; no record was negative in all three. Every negative carries a reason code and none is reported as genuinely absent. Phynteny resolved residual hypothetical proteins and was not used to make module calls. Endolysin detection was identical in all three arms and is therefore not repeated here (Table III)."

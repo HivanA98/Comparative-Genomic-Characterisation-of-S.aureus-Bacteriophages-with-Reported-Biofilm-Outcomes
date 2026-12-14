@@ -1,0 +1,246 @@
+ID	start	end	strand	phrog_id	phrog_category	phynteny_category	phynteny_score	phynteny_confidence	phage
+KJ888149.1_0	19	358	-	3077	unknown function	DNA, RNA and nucleotide metabolism	1.8161	0.1698	KJ888149.1
+KJ888149.1_1	336	495	+	No_PHROG	unknown function	moron, auxiliary metabolic gene and host takeover	7.2463	0.2855	KJ888149.1
+KJ888149.1_2	508	622	-	No_PHROG	unknown function	DNA, RNA and nucleotide metabolism	1.3683	0.2005	KJ888149.1
+KJ888149.1_3	664	799	-	No_PHROG	unknown function	DNA, RNA and nucleotide metabolism	1.7528	0.1806	KJ888149.1
+KJ888149.1_4	881	992	-	No_PHROG	unknown function	DNA, RNA and nucleotide metabolism	1.4738	0.1782	KJ888149.1
+KJ888149.1_5	998	1130	-	No_PHROG	unknown function	DNA, RNA and nucleotide metabolism	2.5292	0.1979	KJ888149.1
+KJ888149.1_6	1182	1467	+	3164	unknown function	DNA, RNA and nucleotide metabolism	2.3223	0.2021	KJ888149.1
+KJ888149.1_7	1541	1733	+	3388	other	NA	NA	NA	KJ888149.1
+KJ888149.1_8	2063	2552	-	59	DNA, RNA and nucleotide metabolism	NA	NA	NA	KJ888149.1
+KJ888149.1_9	2636	2744	-	No_PHROG	unknown function	lysis	2.1031	0.2038	KJ888149.1
+KJ888149.1_10	2718	2877	+	3325	other	NA	NA	NA	KJ888149.1
+KJ888149.1_11	2949	3081	+	3837	unknown function	DNA, RNA and nucleotide metabolism	1.4495	0.1678	KJ888149.1
+KJ888149.1_12	3117	3225	-	No_PHROG	unknown function	moron, auxiliary metabolic gene and host takeover	5.4789	0.2078	KJ888149.1
+KJ888149.1_13	3246	3570	+	3276	unknown function	moron, auxiliary metabolic gene and host takeover	6.4815	0.2504	KJ888149.1
+KJ888149.1_14	3669	4071	+	3543	unknown function	moron, auxiliary metabolic gene and host takeover	7.8630	0.3497	KJ888149.1
+KJ888149.1_15	4170	4401	+	No_PHROG	unknown function	moron, auxiliary metabolic gene and host takeover	7.7022	0.3041	KJ888149.1
+KJ888149.1_16	4412	4514	-	No_PHROG	unknown function	moron, auxiliary metabolic gene and host takeover	8.1092	0.3535	KJ888149.1
+KJ888149.1_17	4567	4789	+	8721	unknown function	moron, auxiliary metabolic gene and host takeover	8.0866	0.3444	KJ888149.1
+KJ888149.1_18	4868	4967	+	28205	unknown function	moron, auxiliary metabolic gene and host takeover	8.0774	0.3441	KJ888149.1
+KJ888149.1_19	5048	5213	+	6946	unknown function	moron, auxiliary metabolic gene and host takeover	4.3777	0.2440	KJ888149.1
+KJ888149.1_20	5250	5382	+	27205	unknown function	moron, auxiliary metabolic gene and host takeover	9.8848	0.9055	KJ888149.1
+KJ888149.1_21	5410	5689	+	3480	unknown function	moron, auxiliary metabolic gene and host takeover	6.8923	0.2482	KJ888149.1
+KJ888149.1_22	5769	6120	+	4273	unknown function	moron, auxiliary metabolic gene and host takeover	7.0529	0.2539	KJ888149.1
+KJ888149.1_23	6188	6353	+	5861	unknown function	moron, auxiliary metabolic gene and host takeover	7.2030	0.2819	KJ888149.1
+KJ888149.1_24	6365	6539	+	3789	unknown function	moron, auxiliary metabolic gene and host takeover	3.2557	0.1820	KJ888149.1
+KJ888149.1_25	6538	6808	+	3549	unknown function	moron, auxiliary metabolic gene and host takeover	4.3832	0.1844	KJ888149.1
+KJ888149.1_26	6909	7077	+	106291	unknown function	lysis	1.3755	0.1730	KJ888149.1
+KJ888149.1_27	7246	7348	-	No_PHROG	unknown function	DNA, RNA and nucleotide metabolism	1.5218	0.1676	KJ888149.1
+KJ888149.1_28	7369	8818	+	4538	DNA, RNA and nucleotide metabolism	NA	NA	NA	KJ888149.1
+KJ888149.1_29	8822	8927	+	No_PHROG	unknown function	moron, auxiliary metabolic gene and host takeover	5.4226	0.2172	KJ888149.1
+KJ888149.1_30	8913	9096	+	No_PHROG	unknown function	lysis	1.0381	0.2059	KJ888149.1
+KJ888149.1_31	9065	9179	+	No_PHROG	unknown function	lysis	1.3025	0.2129	KJ888149.1
+KJ888149.1_32	9327	11421	-	6320	tail	NA	NA	NA	KJ888149.1
+KJ888149.1_33	11462	11699	-	2884	unknown function	moron, auxiliary metabolic gene and host takeover	8.5656	0.4125	KJ888149.1
+KJ888149.1_34	11714	11960	-	11889	unknown function	DNA, RNA and nucleotide metabolism	1.9075	0.2164	KJ888149.1
+KJ888149.1_35	11959	12205	-	4355	unknown function	DNA, RNA and nucleotide metabolism	1.1130	0.2510	KJ888149.1
+KJ888149.1_36	12204	12396	-	4249	unknown function	moron, auxiliary metabolic gene and host takeover	9.5843	0.7079	KJ888149.1
+KJ888149.1_37	12392	12878	-	3619	unknown function	moron, auxiliary metabolic gene and host takeover	9.5857	0.7083	KJ888149.1
+KJ888149.1_38	12870	13311	-	2349	unknown function	DNA, RNA and nucleotide metabolism	1.0468	0.2110	KJ888149.1
+KJ888149.1_39	13324	13867	-	4045	unknown function	DNA, RNA and nucleotide metabolism	3.7156	0.2593	KJ888149.1
+KJ888149.1_40	13878	14367	-	16227	head and packaging	NA	NA	NA	KJ888149.1
+KJ888149.1_41	14381	14834	-	20305	unknown function	DNA, RNA and nucleotide metabolism	4.5248	0.2241	KJ888149.1
+KJ888149.1_42	14850	15255	-	3857	unknown function	DNA, RNA and nucleotide metabolism	2.1343	0.1976	KJ888149.1
+KJ888149.1_43	15257	15959	-	246	other	NA	NA	NA	KJ888149.1
+KJ888149.1_44	15974	16079	+	No_PHROG	unknown function	lysis	1.7099	0.1812	KJ888149.1
+KJ888149.1_45	16099	16300	+	No_PHROG	unknown function	DNA, RNA and nucleotide metabolism	1.3326	0.1669	KJ888149.1
+KJ888149.1_46	16531	16633	-	No_PHROG	unknown function	DNA, RNA and nucleotide metabolism	1.9585	0.1579	KJ888149.1
+KJ888149.1_47	16747	17296	-	2948	unknown function	moron, auxiliary metabolic gene and host takeover	7.3772	0.2803	KJ888149.1
+KJ888149.1_48	17299	17518	-	3686	unknown function	moron, auxiliary metabolic gene and host takeover	6.5616	0.2294	KJ888149.1
+KJ888149.1_49	17518	17713	-	3950	unknown function	DNA, RNA and nucleotide metabolism	1.5032	0.2053	KJ888149.1
+KJ888149.1_50	17702	18440	-	3464	DNA, RNA and nucleotide metabolism	NA	NA	NA	KJ888149.1
+KJ888149.1_51	18502	18607	-	5230	unknown function	moron, auxiliary metabolic gene and host takeover	7.7860	0.3115	KJ888149.1
+KJ888149.1_52	18628	18856	-	3697	unknown function	DNA, RNA and nucleotide metabolism	1.0665	0.2324	KJ888149.1
+KJ888149.1_53	18857	19244	-	2164	unknown function	moron, auxiliary metabolic gene and host takeover	6.3642	0.2440	KJ888149.1
+KJ888149.1_54	19340	19514	-	3504	other	NA	NA	NA	KJ888149.1
+KJ888149.1_55	19554	20037	-	3319	unknown function	DNA, RNA and nucleotide metabolism	1.1827	0.2078	KJ888149.1
+KJ888149.1_56	20086	20629	-	3635	unknown function	DNA, RNA and nucleotide metabolism	1.0666	0.1927	KJ888149.1
+KJ888149.1_57	20628	21159	-	3702	unknown function	moron, auxiliary metabolic gene and host takeover	3.1317	0.2236	KJ888149.1
+KJ888149.1_58	21161	21326	-	152	transcription regulation	NA	NA	NA	KJ888149.1
+KJ888149.1_59	21328	21616	-	3751	moron, auxiliary metabolic gene and host takeover	NA	NA	NA	KJ888149.1
+KJ888149.1_60	21615	22461	-	1909	head and packaging	NA	NA	NA	KJ888149.1
+KJ888149.1_61	22473	23592	-	249	moron, auxiliary metabolic gene and host takeover	NA	NA	NA	KJ888149.1
+KJ888149.1_62	23612	23708	+	No_PHROG	unknown function	DNA, RNA and nucleotide metabolism	1.8477	0.1686	KJ888149.1
+KJ888149.1_63	23744	24086	-	2861	unknown function	DNA, RNA and nucleotide metabolism	1.5196	0.1855	KJ888149.1
+KJ888149.1_64	24063	24480	-	2708	other	NA	NA	NA	KJ888149.1
+KJ888149.1_65	24611	24914	-	715	other	NA	NA	NA	KJ888149.1
+KJ888149.1_66	24913	25102	-	3048	unknown function	DNA, RNA and nucleotide metabolism	1.2442	0.2170	KJ888149.1
+KJ888149.1_67	25145	25307	-	2966	unknown function	moron, auxiliary metabolic gene and host takeover	3.7339	0.2082	KJ888149.1
+KJ888149.1_68	25306	27358	-	3200	unknown function	DNA, RNA and nucleotide metabolism	2.2380	0.1978	KJ888149.1
+KJ888149.1_69	27437	27701	-	2811	head and packaging	NA	NA	NA	KJ888149.1
+KJ888149.1_70	27717	27891	-	1274	lysis	NA	NA	NA	KJ888149.1
+KJ888149.1_71	27897	28476	-	2642	unknown function	lysis	4.7792	0.3978	KJ888149.1
+KJ888149.1_72	28468	29062	-	1817	DNA, RNA and nucleotide metabolism	NA	NA	NA	KJ888149.1
+KJ888149.1_73	29054	29951	-	548	DNA, RNA and nucleotide metabolism	NA	NA	NA	KJ888149.1
+KJ888149.1_74	29950	30175	-	3093	unknown function	lysis	4.8189	0.2597	KJ888149.1
+KJ888149.1_75	30243	30984	-	170	other	NA	NA	NA	KJ888149.1
+KJ888149.1_76	31035	31650	-	2995	unknown function	DNA, RNA and nucleotide metabolism	2.2404	0.2440	KJ888149.1
+KJ888149.1_77	31665	32091	-	531	DNA, RNA and nucleotide metabolism	NA	NA	NA	KJ888149.1
+KJ888149.1_78	32080	32272	-	2706	unknown function	moron, auxiliary metabolic gene and host takeover	8.0896	0.3814	KJ888149.1
+KJ888149.1_79	32294	32936	-	2896	unknown function	DNA, RNA and nucleotide metabolism	2.4446	0.2166	KJ888149.1
+KJ888149.1_80	32925	33156	-	3	transcription regulation	NA	NA	NA	KJ888149.1
+KJ888149.1_81	33158	33386	-	2770	unknown function	lysis	1.6081	0.2559	KJ888149.1
+KJ888149.1_82	33500	34193	-	3310	other	NA	NA	NA	KJ888149.1
+KJ888149.1_83	34390	35185	-	200	other	NA	NA	NA	KJ888149.1
+KJ888149.1_84	35184	35493	-	3667	unknown function	DNA, RNA and nucleotide metabolism	1.0887	0.2315	KJ888149.1
+KJ888149.1_85	35606	36227	-	374	DNA, RNA and nucleotide metabolism	NA	NA	NA	KJ888149.1
+KJ888149.1_86	36289	37780	-	635	lysis	NA	NA	NA	KJ888149.1
+KJ888149.1_87	37779	38283	-	962	lysis	NA	NA	NA	KJ888149.1
+KJ888149.1_88	38367	38553	-	987	unknown function	DNA, RNA and nucleotide metabolism	4.6067	0.2085	KJ888149.1
+KJ888149.1_89	38615	38744	+	No_PHROG	unknown function	moron, auxiliary metabolic gene and host takeover	6.1658	0.2069	KJ888149.1
+KJ888149.1_90	38954	39059	+	No_PHROG	unknown function	moron, auxiliary metabolic gene and host takeover	8.2131	0.3606	KJ888149.1
+KJ888149.1_91	39228	39351	-	No_PHROG	unknown function	moron, auxiliary metabolic gene and host takeover	8.8308	0.4626	KJ888149.1
+KJ888149.1_92	39741	39849	+	No_PHROG	unknown function	moron, auxiliary metabolic gene and host takeover	9.5446	0.6908	KJ888149.1
+KJ888149.1_93	39849	40020	+	No_PHROG	unknown function	moron, auxiliary metabolic gene and host takeover	9.4764	0.6634	KJ888149.1
+KJ888149.1_94	40099	40318	-	1257	moron, auxiliary metabolic gene and host takeover	NA	NA	NA	KJ888149.1
+KJ888149.1_95	40431	40572	-	No_PHROG	unknown function	moron, auxiliary metabolic gene and host takeover	9.8604	0.8925	KJ888149.1
+KJ888149.1_96	40795	41005	-	17190	head and packaging	NA	NA	NA	KJ888149.1
+KJ888149.1_97	41017	41350	-	937	other	NA	NA	NA	KJ888149.1
+KJ888149.1_98	41362	41689	-	1481	unknown function	head and packaging	1.4115	0.3128	KJ888149.1
+KJ888149.1_99	41721	41988	-	4526	unknown function	moron, auxiliary metabolic gene and host takeover	9.8959	0.9206	KJ888149.1
+KJ888149.1_100	42082	42175	-	No_PHROG	unknown function	head and packaging	1.2934	0.3568	KJ888149.1
+KJ888149.1_101	42248	42515	+	3395	moron, auxiliary metabolic gene and host takeover	NA	NA	NA	KJ888149.1
+KJ888149.1_102	42492	42771	+	1321	unknown function	head and packaging	3.7640	0.2530	KJ888149.1
+KJ888149.1_103	42851	43178	+	1063	head and packaging	NA	NA	NA	KJ888149.1
+KJ888149.1_104	43192	43546	+	9315	head and packaging	NA	NA	NA	KJ888149.1
+KJ888149.1_105	43675	43783	-	No_PHROG	unknown function	head and packaging	1.0234	0.3991	KJ888149.1
+KJ888149.1_106	43783	44554	+	559	DNA, RNA and nucleotide metabolism	NA	NA	NA	KJ888149.1
+KJ888149.1_107	44620	46081	+	675	head and packaging	NA	NA	NA	KJ888149.1
+KJ888149.1_108	46073	46895	+	1917	head and packaging	NA	NA	NA	KJ888149.1
+KJ888149.1_109	46965	47055	+	3863	unknown function	head and packaging	4.7905	0.2200	KJ888149.1
+KJ888149.1_110	47051	47531	+	1116	moron, auxiliary metabolic gene and host takeover	NA	NA	NA	KJ888149.1
+KJ888149.1_111	47623	48775	+	3094	unknown function	head and packaging	1.9900	0.2116	KJ888149.1
+KJ888149.1_112	48916	49201	+	3937	unknown function	head and packaging	1.4704	0.2843	KJ888149.1
+KJ888149.1_113	49278	49590	+	1108	head and packaging	NA	NA	NA	KJ888149.1
+KJ888149.1_114	49593	51285	+	12	head and packaging	NA	NA	NA	KJ888149.1
+KJ888149.1_115	51511	52252	+	1028	head and packaging	NA	NA	NA	KJ888149.1
+KJ888149.1_116	52270	53230	+	1133	unknown function	head and packaging	9.3610	0.6123	KJ888149.1
+KJ888149.1_117	53345	54737	+	752	head and packaging	NA	NA	NA	KJ888149.1
+KJ888149.1_118	54828	55125	+	1205	unknown function	head and packaging	8.5254	0.4055	KJ888149.1
+KJ888149.1_119	55137	56046	+	772	tail	NA	NA	NA	KJ888149.1
+KJ888149.1_120	56059	56938	+	1004	head and packaging	NA	NA	NA	KJ888149.1
+KJ888149.1_121	56937	57558	+	1127	connector	NA	NA	NA	KJ888149.1
+KJ888149.1_122	57576	58413	+	1000	tail	NA	NA	NA	KJ888149.1
+KJ888149.1_123	58414	58630	+	1151	unknown function	head and packaging	8.2517	0.4260	KJ888149.1
+KJ888149.1_124	58656	60420	+	279	tail	NA	NA	NA	KJ888149.1
+KJ888149.1_125	60492	60921	+	985	head and packaging	NA	NA	NA	KJ888149.1
+KJ888149.1_126	61007	61148	+	2701	unknown function	head and packaging	6.8037	0.3099	KJ888149.1
+KJ888149.1_127	61190	61643	+	1905	unknown function	head and packaging	4.5781	0.2533	KJ888149.1
+KJ888149.1_128	61655	61850	+	4320	moron, auxiliary metabolic gene and host takeover	NA	NA	NA	KJ888149.1
+KJ888149.1_129	61865	62018	+	16917	unknown function	head and packaging	2.2466	0.2400	KJ888149.1
+KJ888149.1_130	62085	62397	+	2754	head and packaging	NA	NA	NA	KJ888149.1
+KJ888149.1_131	62528	62987	+	1038	tail	NA	NA	NA	KJ888149.1
+KJ888149.1_132	63030	63567	+	1316	DNA, RNA and nucleotide metabolism	NA	NA	NA	KJ888149.1
+KJ888149.1_133	63622	67678	+	1047	tail	NA	NA	NA	KJ888149.1
+KJ888149.1_134	67756	70183	+	1015	tail	NA	NA	NA	KJ888149.1
+KJ888149.1_135	70196	71084	+	2677	tail	NA	NA	NA	KJ888149.1
+KJ888149.1_136	71083	73630	+	2204	other	NA	NA	NA	KJ888149.1
+KJ888149.1_137	73736	74528	+	1011	head and packaging	NA	NA	NA	KJ888149.1
+KJ888149.1_138	74527	75052	+	1073	unknown function	connector	1.0768	0.2556	KJ888149.1
+KJ888149.1_139	75051	75756	+	975	tail	NA	NA	NA	KJ888149.1
+KJ888149.1_140	75770	76817	+	6	tail	NA	NA	NA	KJ888149.1
+KJ888149.1_141	76837	79903	+	2386	head and packaging	NA	NA	NA	KJ888149.1
+KJ888149.1_142	80013	80535	+	1394	head and packaging	NA	NA	NA	KJ888149.1
+KJ888149.1_143	80556	84015	+	25864	tail	NA	NA	NA	KJ888149.1
+KJ888149.1_144	84063	84222	+	1074	unknown function	head and packaging	3.3153	0.2534	KJ888149.1
+KJ888149.1_145	84222	86154	+	2665	head and packaging	NA	NA	NA	KJ888149.1
+KJ888149.1_146	86167	86542	+	2671	tail	NA	NA	NA	KJ888149.1
+KJ888149.1_147	86548	87925	+	2691	tail	NA	NA	NA	KJ888149.1
+KJ888149.1_148	88014	89763	+	16	DNA, RNA and nucleotide metabolism	NA	NA	NA	KJ888149.1
+KJ888149.1_149	89774	91388	+	1098	DNA, RNA and nucleotide metabolism	NA	NA	NA	KJ888149.1
+KJ888149.1_150	91380	92823	+	19	DNA, RNA and nucleotide metabolism	NA	NA	NA	KJ888149.1
+KJ888149.1_151	92901	93927	+	100	DNA, RNA and nucleotide metabolism	NA	NA	NA	KJ888149.1
+KJ888149.1_152	93905	94304	+	2773	unknown function	moron, auxiliary metabolic gene and host takeover	8.8378	0.4647	KJ888149.1
+KJ888149.1_153	94303	96223	+	77	DNA, RNA and nucleotide metabolism	NA	NA	NA	KJ888149.1
+KJ888149.1_154	96222	96819	+	1070	moron, auxiliary metabolic gene and host takeover	NA	NA	NA	KJ888149.1
+KJ888149.1_155	96833	97901	+	47	DNA, RNA and nucleotide metabolism	NA	NA	NA	KJ888149.1
+KJ888149.1_156	97966	98305	+	1291	unknown function	moron, auxiliary metabolic gene and host takeover	7.8694	0.3286	KJ888149.1
+KJ888149.1_157	98304	98757	+	1095	head and packaging	NA	NA	NA	KJ888149.1
+KJ888149.1_158	98743	99352	+	244	DNA, RNA and nucleotide metabolism	NA	NA	NA	KJ888149.1
+KJ888149.1_159	99368	99761	+	883	moron, auxiliary metabolic gene and host takeover	NA	NA	NA	KJ888149.1
+KJ888149.1_160	99775	101890	+	84	DNA, RNA and nucleotide metabolism	NA	NA	NA	KJ888149.1
+KJ888149.1_161	101903	102953	+	86	DNA, RNA and nucleotide metabolism	NA	NA	NA	KJ888149.1
+KJ888149.1_162	102970	103300	+	2797	unknown function	DNA, RNA and nucleotide metabolism	1.1869	0.2658	KJ888149.1
+KJ888149.1_163	103283	103604	+	22	DNA, RNA and nucleotide metabolism	NA	NA	NA	KJ888149.1
+KJ888149.1_164	103715	103823	+	No_PHROG	unknown function	moron, auxiliary metabolic gene and host takeover	9.5252	0.6805	KJ888149.1
+KJ888149.1_165	103810	104407	+	15477	other	NA	NA	NA	KJ888149.1
+KJ888149.1_166	104416	104722	+	379	DNA, RNA and nucleotide metabolism	NA	NA	NA	KJ888149.1
+KJ888149.1_167	104797	107029	+	17	DNA, RNA and nucleotide metabolism	NA	NA	NA	KJ888149.1
+KJ888149.1_168	107094	107190	+	No_PHROG	unknown function	DNA, RNA and nucleotide metabolism	1.9814	0.2402	KJ888149.1
+KJ888149.1_169	107296	108004	+	59	DNA, RNA and nucleotide metabolism	NA	NA	NA	KJ888149.1
+KJ888149.1_170	108064	108169	-	No_PHROG	unknown function	DNA, RNA and nucleotide metabolism	2.7002	0.2116	KJ888149.1
+KJ888149.1_171	108237	109098	+	2573	DNA, RNA and nucleotide metabolism	NA	NA	NA	KJ888149.1
+KJ888149.1_172	109166	109409	+	3621	unknown function	DNA, RNA and nucleotide metabolism	1.6615	0.1778	KJ888149.1
+KJ888149.1_173	109425	109908	+	1069	DNA, RNA and nucleotide metabolism	NA	NA	NA	KJ888149.1
+KJ888149.1_174	109994	111266	+	2672	DNA, RNA and nucleotide metabolism	NA	NA	NA	KJ888149.1
+KJ888149.1_175	111325	112582	+	97	other	NA	NA	NA	KJ888149.1
+KJ888149.1_176	112585	112939	+	1089	unknown function	moron, auxiliary metabolic gene and host takeover	1.5989	0.2278	KJ888149.1
+KJ888149.1_177	112925	113588	+	1025	transcription regulation	NA	NA	NA	KJ888149.1
+KJ888149.1_178	113575	113668	+	No_PHROG	unknown function	moron, auxiliary metabolic gene and host takeover	2.5905	0.2054	KJ888149.1
+KJ888149.1_179	113714	114347	+	1240	other	NA	NA	NA	KJ888149.1
+KJ888149.1_180	114361	114883	+	341	tail	NA	NA	NA	KJ888149.1
+KJ888149.1_181	114897	115107	+	1696	tail	NA	NA	NA	KJ888149.1
+KJ888149.1_182	115219	115480	+	2673	unknown function	head and packaging	2.7517	0.1943	KJ888149.1
+KJ888149.1_183	115483	116239	+	1850	other	NA	NA	NA	KJ888149.1
+KJ888149.1_184	116231	117482	+	284	DNA, RNA and nucleotide metabolism	NA	NA	NA	KJ888149.1
+KJ888149.1_185	117495	117864	+	2892	unknown function	moron, auxiliary metabolic gene and host takeover	8.1135	0.3738	KJ888149.1
+KJ888149.1_186	117850	118162	+	3644	unknown function	head and packaging	1.2074	0.2108	KJ888149.1
+KJ888149.1_187	118225	118762	+	1080	unknown function	head and packaging	2.6810	0.2090	KJ888149.1
+KJ888149.1_188	118754	119522	+	984	DNA, RNA and nucleotide metabolism	NA	NA	NA	KJ888149.1
+KJ888149.1_189	119499	119946	+	2356	unknown function	head and packaging	3.1414	0.1892	KJ888149.1
+KJ888149.1_190	119945	120809	+	1113	head and packaging	NA	NA	NA	KJ888149.1
+KJ888149.1_191	121180	121912	+	1007	unknown function	head and packaging	6.7103	0.3096	KJ888149.1
+KJ888149.1_192	121929	122388	+	1104	head and packaging	NA	NA	NA	KJ888149.1
+KJ888149.1_193	122452	122896	+	1303	DNA, RNA and nucleotide metabolism	NA	NA	NA	KJ888149.1
+KJ888149.1_194	122912	123617	+	2726	unknown function	head and packaging	1.5178	0.1759	KJ888149.1
+KJ888149.1_195	123679	124078	+	2863	moron, auxiliary metabolic gene and host takeover	NA	NA	NA	KJ888149.1
+KJ888149.1_196	124224	124467	+	3157	unknown function	head and packaging	1.1331	0.1710	KJ888149.1
+KJ888149.1_197	124471	125029	+	5958	head and packaging	NA	NA	NA	KJ888149.1
+KJ888149.1_198	125064	125241	+	3664	DNA, RNA and nucleotide metabolism	NA	NA	NA	KJ888149.1
+KJ888149.1_199	125230	125482	+	6867	unknown function	moron, auxiliary metabolic gene and host takeover	9.8351	0.8638	KJ888149.1
+KJ888149.1_200	125474	125708	+	6850	unknown function	moron, auxiliary metabolic gene and host takeover	6.8010	0.2534	KJ888149.1
+KJ888149.1_201	125788	126433	+	3854	moron, auxiliary metabolic gene and host takeover	NA	NA	NA	KJ888149.1
+KJ888149.1_202	126448	126697	+	4009	unknown function	moron, auxiliary metabolic gene and host takeover	9.7856	0.8244	KJ888149.1
+KJ888149.1_203	126708	126885	+	3524	unknown function	moron, auxiliary metabolic gene and host takeover	7.8553	0.3548	KJ888149.1
+KJ888149.1_204	126877	127174	+	3128	unknown function	moron, auxiliary metabolic gene and host takeover	7.5379	0.3022	KJ888149.1
+KJ888149.1_205	127221	127404	+	3640	moron, auxiliary metabolic gene and host takeover	NA	NA	NA	KJ888149.1
+KJ888149.1_206	127416	127785	+	3669	unknown function	moron, auxiliary metabolic gene and host takeover	8.5195	0.4037	KJ888149.1
+KJ888149.1_207	127797	128145	+	2988	unknown function	moron, auxiliary metabolic gene and host takeover	6.9653	0.3020	KJ888149.1
+KJ888149.1_208	128150	128423	+	3804	unknown function	moron, auxiliary metabolic gene and host takeover	9.7205	0.7848	KJ888149.1
+KJ888149.1_209	128492	128798	+	3143	unknown function	moron, auxiliary metabolic gene and host takeover	6.8404	0.2493	KJ888149.1
+KJ888149.1_210	128812	129163	+	3752	DNA, RNA and nucleotide metabolism	NA	NA	NA	KJ888149.1
+KJ888149.1_211	129162	129765	+	4208	DNA, RNA and nucleotide metabolism	NA	NA	NA	KJ888149.1
+KJ888149.1_212	129783	129972	+	3701	unknown function	DNA, RNA and nucleotide metabolism	1.9969	0.2682	KJ888149.1
+KJ888149.1_213	129976	131029	+	4538	DNA, RNA and nucleotide metabolism	NA	NA	NA	KJ888149.1
+KJ888149.1_214	131047	131227	+	No_PHROG	unknown function	moron, auxiliary metabolic gene and host takeover	9.3596	0.6102	KJ888149.1
+KJ888149.1_215	131328	131487	+	4430	moron, auxiliary metabolic gene and host takeover	NA	NA	NA	KJ888149.1
+KJ888149.1_216	131502	131727	+	7618	unknown function	moron, auxiliary metabolic gene and host takeover	4.6356	0.2600	KJ888149.1
+KJ888149.1_217	131739	131940	+	3453	unknown function	moron, auxiliary metabolic gene and host takeover	6.9726	0.2515	KJ888149.1
+KJ888149.1_218	131940	132231	+	4096	unknown function	moron, auxiliary metabolic gene and host takeover	9.1326	0.5383	KJ888149.1
+KJ888149.1_219	132323	132617	+	1099	DNA, RNA and nucleotide metabolism	NA	NA	NA	KJ888149.1
+KJ888149.1_220	132613	133522	+	619	other	NA	NA	NA	KJ888149.1
+KJ888149.1_221	133539	135009	+	448	other	NA	NA	NA	KJ888149.1
+KJ888149.1_222	135087	135333	+	4028	unknown function	moron, auxiliary metabolic gene and host takeover	3.4742	0.2841	KJ888149.1
+KJ888149.1_223	135352	135745	+	3847	unknown function	moron, auxiliary metabolic gene and host takeover	3.1366	0.2118	KJ888149.1
+KJ888149.1_224	135746	135944	+	4340	unknown function	moron, auxiliary metabolic gene and host takeover	5.5790	0.2558	KJ888149.1
+KJ888149.1_225	136009	136321	+	6716	other	NA	NA	NA	KJ888149.1
+KJ888149.1_226	136323	136833	+	4855	lysis	NA	NA	NA	KJ888149.1
+KJ888149.1_227	136834	137173	+	4637	unknown function	DNA, RNA and nucleotide metabolism	1.2916	0.1656	KJ888149.1
+KJ888149.1_228	137169	137286	+	15804	unknown function	DNA, RNA and nucleotide metabolism	1.0889	0.1721	KJ888149.1
+KJ888149.1_229	137299	137701	+	11628	unknown function	DNA, RNA and nucleotide metabolism	1.5367	0.1966	KJ888149.1
+KJ888149.1_230	137682	137772	+	No_PHROG	unknown function	moron, auxiliary metabolic gene and host takeover	3.6242	0.2034	KJ888149.1
+KJ888149.1_231	137890	138142	+	53823	unknown function	moron, auxiliary metabolic gene and host takeover	6.2702	0.3320	KJ888149.1
+KJ888149.1_232	138244	138469	+	No_PHROG	unknown function	DNA, RNA and nucleotide metabolism	1.6256	0.2009	KJ888149.1
+KJ888149.1_233	138636	138729	+	No_PHROG	unknown function	moron, auxiliary metabolic gene and host takeover	5.1211	0.2164	KJ888149.1
+KJ888149.1_234	138707	138803	-	No_PHROG	unknown function	transcription regulation	7.8655	0.3190	KJ888149.1
+KJ888149.1_235	139105	139294	+	32249	unknown function	moron, auxiliary metabolic gene and host takeover	2.9443	0.1979	KJ888149.1
+KJ888149.1_236	139307	139601	+	654	unknown function	DNA, RNA and nucleotide metabolism	1.2780	0.1876	KJ888149.1
+KJ888149.1_237	139597	139783	+	3204	unknown function	moron, auxiliary metabolic gene and host takeover	7.7143	0.3725	KJ888149.1
+KJ888149.1_238	139790	139901	-	No_PHROG	unknown function	moron, auxiliary metabolic gene and host takeover	2.9257	0.2063	KJ888149.1
+KJ888149.1_239	140018	140183	+	654	unknown function	DNA, RNA and nucleotide metabolism	1.3660	0.1782	KJ888149.1
+KJ888149.1_240	140182	140470	+	654	unknown function	integration and excision	1.1517	0.1764	KJ888149.1
+KJ888149.1_241	140469	140763	+	654	unknown function	DNA, RNA and nucleotide metabolism	1.4768	0.1978	KJ888149.1
+KJ888149.1_242	140766	141024	+	1099	DNA, RNA and nucleotide metabolism	NA	NA	NA	KJ888149.1
+KJ888149.1_243	141131	141371	+	1099	DNA, RNA and nucleotide metabolism	NA	NA	NA	KJ888149.1
+KJ888149.1_244	141381	141726	+	3522	unknown function	integration and excision	1.3955	0.1855	KJ888149.1

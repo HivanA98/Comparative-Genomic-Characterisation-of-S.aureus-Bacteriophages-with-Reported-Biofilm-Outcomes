@@ -1,0 +1,4606 @@
+{
+  "mode": "protein",
+  "config": {
+    "canvasWidth": 790,
+    "canvasHeight": 1068,
+    "viewBox": "0 0 790 1068",
+    "scaleLength": 790,
+    "zoomRatio": 1
+  },
+  "data": [
+    {
+      "type": "text",
+      "option": {
+        "content": "A  Endolysins",
+        "position": {
+          "x": 20,
+          "y": 25
+        },
+        "displayName": "A  Endolysins",
+        "id": "Text_000",
+        "style": {
+          "fontSize": 20,
+          "fontFamily": "Arial",
+          "color": "#202124",
+          "fontStyle": "normal",
+          "fontWeight": "bold",
+          "textDecoration": "none",
+          "horizontalAlign": "left",
+          "verticalAlign": "center",
+          "rotate": 0,
+          "textDirection": "horizontal"
+        },
+        "borderStyle": {
+          "color": "#333333",
+          "size": 0,
+          "isDash": false
+        },
+        "editable": true
+      }
+    },
+    {
+      "type": "protein",
+      "length": 495,
+      "option": {
+        "id": "Protein_001",
+        "displayName": "MCE-2014 (496 aa) | AII26905.1",
+        "position": {
+          "start": {
+            "site": 1,
+            "display": "hide"
+          },
+          "end": {
+            "site": 496,
+            "display": "hide"
+          }
+        },
+        "coordinate": {
+          "horizontal": {
+            "start": 260,
+            "end": 755,
+            "isLocked": false
+          },
+          "vertical": {
+            "start": 50,
+            "isLocked": false
+          }
+        },
+        "style": {
+          "align": "custom",
+          "height": 16,
+          "fontSize": 12,
+          "color": "#E0E4E8",
+          "gradient": "none",
+          "texture": {
+            "type": "none",
+            "color": "#333333"
+          }
+        },
+        "borderStyle": {
+          "color": "#71808D",
+          "size": 1,
+          "isDash": false
+        }
+      },
+      "children": [
+        {
+          "type": "domain",
+          "option": {
+            "id": "Domain_001_00",
+            "position": {
+              "isLocked": false,
+              "start": {
+                "site": 29,
+                "display": "hide"
+              },
+              "end": {
+                "site": 160,
+                "display": "hide"
+              }
+            },
+            "displayName": "CHAP",
+            "text": "CHAP",
+            "nameTextStyle": {
+              "fontFamily": "Arial",
+              "fontStyle": "normal",
+              "fontSize": 11,
+              "color": "#202124",
+              "rotate": 0,
+              "location": "center",
+              "fontWeight": "normal"
+            },
+            "style": {
+              "color": "#65ACD1",
+              "texture": {
+                "type": "none",
+                "color": "#4389b4"
+              },
+              "gradient": "none"
+            },
+            "borderStyle": {
+              "color": "#475569",
+              "size": 0.75,
+              "isDash": false
+            }
+          }
+        },
+        {
+          "type": "domain",
+          "option": {
+            "id": "Domain_001_01",
+            "position": {
+              "isLocked": false,
+              "start": {
+                "site": 189,
+                "display": "hide"
+              },
+              "end": {
+                "site": 373,
+                "display": "hide"
+              }
+            },
+            "displayName": "Amidase-2",
+            "text": "Amidase-2",
+            "nameTextStyle": {
+              "fontFamily": "Arial",
+              "fontStyle": "normal",
+              "fontSize": 11,
+              "color": "#202124",
+              "rotate": 0,
+              "location": "center",
+              "fontWeight": "normal"
+            },
+            "style": {
+              "color": "#E8A64E",
+              "texture": {
+                "type": "none",
+                "color": "#4389b4"
+              },
+              "gradient": "none"
+            },
+            "borderStyle": {
+              "color": "#475569",
+              "size": 0.75,
+              "isDash": false
+            }
+          }
+        },
+        {
+          "type": "domain",
+          "option": {
+            "id": "Domain_001_02",
+            "position": {
+              "isLocked": false,
+              "start": {
+                "site": 412,
+                "display": "hide"
+              },
+              "end": {
+                "site": 481,
+                "display": "hide"
+              }
+            },
+            "displayName": "SH3b",
+            "text": "SH3b",
+            "nameTextStyle": {
+              "fontFamily": "Arial",
+              "fontStyle": "normal",
+              "fontSize": 11,
+              "color": "#202124",
+              "rotate": 0,
+              "location": "center",
+              "fontWeight": "normal"
+            },
+            "style": {
+              "color": "#72C09D",
+              "texture": {
+                "type": "none",
+                "color": "#4389b4"
+              },
+              "gradient": "none"
+            },
+            "borderStyle": {
+              "color": "#475569",
+              "size": 0.75,
+              "isDash": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "option": {
+        "content": "MCE-2014 (496 aa)",
+        "position": {
+          "x": 20,
+          "y": 58
+        },
+        "displayName": "MCE-2014 (496 aa)",
+        "id": "Text_002",
+        "style": {
+          "fontSize": 14,
+          "fontFamily": "Arial",
+          "color": "#202124",
+          "fontStyle": "normal",
+          "fontWeight": "normal",
+          "textDecoration": "none",
+          "horizontalAlign": "left",
+          "verticalAlign": "center",
+          "rotate": 0,
+          "textDirection": "horizontal"
+        },
+        "borderStyle": {
+          "color": "#333333",
+          "size": 0,
+          "isDash": false
+        },
+        "editable": true
+      }
+    },
+    {
+      "type": "protein",
+      "length": 495,
+      "option": {
+        "id": "Protein_003",
+        "displayName": "vB_SauM_LM12 (496 aa) | AUV56903.1",
+        "position": {
+          "start": {
+            "site": 1,
+            "display": "hide"
+          },
+          "end": {
+            "site": 496,
+            "display": "hide"
+          }
+        },
+        "coordinate": {
+          "horizontal": {
+            "start": 260,
+            "end": 755,
+            "isLocked": false
+          },
+          "vertical": {
+            "start": 83,
+            "isLocked": false
+          }
+        },
+        "style": {
+          "align": "custom",
+          "height": 16,
+          "fontSize": 12,
+          "color": "#E0E4E8",
+          "gradient": "none",
+          "texture": {
+            "type": "none",
+            "color": "#333333"
+          }
+        },
+        "borderStyle": {
+          "color": "#71808D",
+          "size": 1,
+          "isDash": false
+        }
+      },
+      "children": [
+        {
+          "type": "domain",
+          "option": {
+            "id": "Domain_003_00",
+            "position": {
+              "isLocked": false,
+              "start": {
+                "site": 29,
+                "display": "hide"
+              },
+              "end": {
+                "site": 160,
+                "display": "hide"
+              }
+            },
+            "displayName": "CHAP",
+            "text": "CHAP",
+            "nameTextStyle": {
+              "fontFamily": "Arial",
+              "fontStyle": "normal",
+              "fontSize": 11,
+              "color": "#202124",
+              "rotate": 0,
+              "location": "center",
+              "fontWeight": "normal"
+            },
+            "style": {
+              "color": "#65ACD1",
+              "texture": {
+                "type": "none",
+                "color": "#4389b4"
+              },
+              "gradient": "none"
+            },
+            "borderStyle": {
+              "color": "#475569",
+              "size": 0.75,
+              "isDash": false
+            }
+          }
+        },
+        {
+          "type": "domain",
+          "option": {
+            "id": "Domain_003_01",
+            "position": {
+              "isLocked": false,
+              "start": {
+                "site": 189,
+                "display": "hide"
+              },
+              "end": {
+                "site": 373,
+                "display": "hide"
+              }
+            },
+            "displayName": "Amidase-2",
+            "text": "Amidase-2",
+            "nameTextStyle": {
+              "fontFamily": "Arial",
+              "fontStyle": "normal",
+              "fontSize": 11,
+              "color": "#202124",
+              "rotate": 0,
+              "location": "center",
+              "fontWeight": "normal"
+            },
+            "style": {
+              "color": "#E8A64E",
+              "texture": {
+                "type": "none",
+                "color": "#4389b4"
+              },
+              "gradient": "none"
+            },
+            "borderStyle": {
+              "color": "#475569",
+              "size": 0.75,
+              "isDash": false
+            }
+          }
+        },
+        {
+          "type": "domain",
+          "option": {
+            "id": "Domain_003_02",
+            "position": {
+              "isLocked": false,
+              "start": {
+                "site": 412,
+                "display": "hide"
+              },
+              "end": {
+                "site": 481,
+                "display": "hide"
+              }
+            },
+            "displayName": "SH3b",
+            "text": "SH3b",
+            "nameTextStyle": {
+              "fontFamily": "Arial",
+              "fontStyle": "normal",
+              "fontSize": 11,
+              "color": "#202124",
+              "rotate": 0,
+              "location": "center",
+              "fontWeight": "normal"
+            },
+            "style": {
+              "color": "#72C09D",
+              "texture": {
+                "type": "none",
+                "color": "#4389b4"
+              },
+              "gradient": "none"
+            },
+            "borderStyle": {
+              "color": "#475569",
+              "size": 0.75,
+              "isDash": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "option": {
+        "content": "vB_SauM_LM12 (496 aa)",
+        "position": {
+          "x": 20,
+          "y": 91
+        },
+        "displayName": "vB_SauM_LM12 (496 aa)",
+        "id": "Text_004",
+        "style": {
+          "fontSize": 14,
+          "fontFamily": "Arial",
+          "color": "#202124",
+          "fontStyle": "normal",
+          "fontWeight": "normal",
+          "textDecoration": "none",
+          "horizontalAlign": "left",
+          "verticalAlign": "center",
+          "rotate": 0,
+          "textDirection": "horizontal"
+        },
+        "borderStyle": {
+          "color": "#333333",
+          "size": 0,
+          "isDash": false
+        },
+        "editable": true
+      }
+    },
+    {
+      "type": "protein",
+      "length": 495,
+      "option": {
+        "id": "Protein_005",
+        "displayName": "phiIPLA-RODI (496 aa) | YP_009195893.1",
+        "position": {
+          "start": {
+            "site": 1,
+            "display": "hide"
+          },
+          "end": {
+            "site": 496,
+            "display": "hide"
+          }
+        },
+        "coordinate": {
+          "horizontal": {
+            "start": 260,
+            "end": 755,
+            "isLocked": false
+          },
+          "vertical": {
+            "start": 116,
+            "isLocked": false
+          }
+        },
+        "style": {
+          "align": "custom",
+          "height": 16,
+          "fontSize": 12,
+          "color": "#E0E4E8",
+          "gradient": "none",
+          "texture": {
+            "type": "none",
+            "color": "#333333"
+          }
+        },
+        "borderStyle": {
+          "color": "#71808D",
+          "size": 1,
+          "isDash": false
+        }
+      },
+      "children": [
+        {
+          "type": "domain",
+          "option": {
+            "id": "Domain_005_00",
+            "position": {
+              "isLocked": false,
+              "start": {
+                "site": 29,
+                "display": "hide"
+              },
+              "end": {
+                "site": 160,
+                "display": "hide"
+              }
+            },
+            "displayName": "CHAP",
+            "text": "CHAP",
+            "nameTextStyle": {
+              "fontFamily": "Arial",
+              "fontStyle": "normal",
+              "fontSize": 11,
+              "color": "#202124",
+              "rotate": 0,
+              "location": "center",
+              "fontWeight": "normal"
+            },
+            "style": {
+              "color": "#65ACD1",
+              "texture": {
+                "type": "none",
+                "color": "#4389b4"
+              },
+              "gradient": "none"
+            },
+            "borderStyle": {
+              "color": "#475569",
+              "size": 0.75,
+              "isDash": false
+            }
+          }
+        },
+        {
+          "type": "domain",
+          "option": {
+            "id": "Domain_005_01",
+            "position": {
+              "isLocked": false,
+              "start": {
+                "site": 189,
+                "display": "hide"
+              },
+              "end": {
+                "site": 373,
+                "display": "hide"
+              }
+            },
+            "displayName": "Amidase-2",
+            "text": "Amidase-2",
+            "nameTextStyle": {
+              "fontFamily": "Arial",
+              "fontStyle": "normal",
+              "fontSize": 11,
+              "color": "#202124",
+              "rotate": 0,
+              "location": "center",
+              "fontWeight": "normal"
+            },
+            "style": {
+              "color": "#E8A64E",
+              "texture": {
+                "type": "none",
+                "color": "#4389b4"
+              },
+              "gradient": "none"
+            },
+            "borderStyle": {
+              "color": "#475569",
+              "size": 0.75,
+              "isDash": false
+            }
+          }
+        },
+        {
+          "type": "domain",
+          "option": {
+            "id": "Domain_005_02",
+            "position": {
+              "isLocked": false,
+              "start": {
+                "site": 412,
+                "display": "hide"
+              },
+              "end": {
+                "site": 481,
+                "display": "hide"
+              }
+            },
+            "displayName": "SH3b",
+            "text": "SH3b",
+            "nameTextStyle": {
+              "fontFamily": "Arial",
+              "fontStyle": "normal",
+              "fontSize": 11,
+              "color": "#202124",
+              "rotate": 0,
+              "location": "center",
+              "fontWeight": "normal"
+            },
+            "style": {
+              "color": "#72C09D",
+              "texture": {
+                "type": "none",
+                "color": "#4389b4"
+              },
+              "gradient": "none"
+            },
+            "borderStyle": {
+              "color": "#475569",
+              "size": 0.75,
+              "isDash": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "option": {
+        "content": "phiIPLA-RODI (496 aa)",
+        "position": {
+          "x": 20,
+          "y": 124
+        },
+        "displayName": "phiIPLA-RODI (496 aa)",
+        "id": "Text_006",
+        "style": {
+          "fontSize": 14,
+          "fontFamily": "Arial",
+          "color": "#202124",
+          "fontStyle": "normal",
+          "fontWeight": "normal",
+          "textDecoration": "none",
+          "horizontalAlign": "left",
+          "verticalAlign": "center",
+          "rotate": 0,
+          "textDirection": "horizontal"
+        },
+        "borderStyle": {
+          "color": "#333333",
+          "size": 0,
+          "isDash": false
+        },
+        "editable": true
+      }
+    },
+    {
+      "type": "protein",
+      "length": 494,
+      "option": {
+        "id": "Protein_007",
+        "displayName": "RuSa1 (495 aa) | WEU67502.1",
+        "position": {
+          "start": {
+            "site": 1,
+            "display": "hide"
+          },
+          "end": {
+            "site": 495,
+            "display": "hide"
+          }
+        },
+        "coordinate": {
+          "horizontal": {
+            "start": 260,
+            "end": 754,
+            "isLocked": false
+          },
+          "vertical": {
+            "start": 149,
+            "isLocked": false
+          }
+        },
+        "style": {
+          "align": "custom",
+          "height": 16,
+          "fontSize": 12,
+          "color": "#E0E4E8",
+          "gradient": "none",
+          "texture": {
+            "type": "none",
+            "color": "#333333"
+          }
+        },
+        "borderStyle": {
+          "color": "#71808D",
+          "size": 1,
+          "isDash": false
+        }
+      },
+      "children": [
+        {
+          "type": "domain",
+          "option": {
+            "id": "Domain_007_00",
+            "position": {
+              "isLocked": false,
+              "start": {
+                "site": 29,
+                "display": "hide"
+              },
+              "end": {
+                "site": 160,
+                "display": "hide"
+              }
+            },
+            "displayName": "CHAP",
+            "text": "CHAP",
+            "nameTextStyle": {
+              "fontFamily": "Arial",
+              "fontStyle": "normal",
+              "fontSize": 11,
+              "color": "#202124",
+              "rotate": 0,
+              "location": "center",
+              "fontWeight": "normal"
+            },
+            "style": {
+              "color": "#65ACD1",
+              "texture": {
+                "type": "none",
+                "color": "#4389b4"
+              },
+              "gradient": "none"
+            },
+            "borderStyle": {
+              "color": "#475569",
+              "size": 0.75,
+              "isDash": false
+            }
+          }
+        },
+        {
+          "type": "domain",
+          "option": {
+            "id": "Domain_007_01",
+            "position": {
+              "isLocked": false,
+              "start": {
+                "site": 189,
+                "display": "hide"
+              },
+              "end": {
+                "site": 373,
+                "display": "hide"
+              }
+            },
+            "displayName": "Amidase-2",
+            "text": "Amidase-2",
+            "nameTextStyle": {
+              "fontFamily": "Arial",
+              "fontStyle": "normal",
+              "fontSize": 11,
+              "color": "#202124",
+              "rotate": 0,
+              "location": "center",
+              "fontWeight": "normal"
+            },
+            "style": {
+              "color": "#E8A64E",
+              "texture": {
+                "type": "none",
+                "color": "#4389b4"
+              },
+              "gradient": "none"
+            },
+            "borderStyle": {
+              "color": "#475569",
+              "size": 0.75,
+              "isDash": false
+            }
+          }
+        },
+        {
+          "type": "domain",
+          "option": {
+            "id": "Domain_007_02",
+            "position": {
+              "isLocked": false,
+              "start": {
+                "site": 412,
+                "display": "hide"
+              },
+              "end": {
+                "site": 481,
+                "display": "hide"
+              }
+            },
+            "displayName": "SH3b",
+            "text": "SH3b",
+            "nameTextStyle": {
+              "fontFamily": "Arial",
+              "fontStyle": "normal",
+              "fontSize": 11,
+              "color": "#202124",
+              "rotate": 0,
+              "location": "center",
+              "fontWeight": "normal"
+            },
+            "style": {
+              "color": "#72C09D",
+              "texture": {
+                "type": "none",
+                "color": "#4389b4"
+              },
+              "gradient": "none"
+            },
+            "borderStyle": {
+              "color": "#475569",
+              "size": 0.75,
+              "isDash": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "option": {
+        "content": "RuSa1 (495 aa)",
+        "position": {
+          "x": 20,
+          "y": 157
+        },
+        "displayName": "RuSa1 (495 aa)",
+        "id": "Text_008",
+        "style": {
+          "fontSize": 14,
+          "fontFamily": "Arial",
+          "color": "#202124",
+          "fontStyle": "normal",
+          "fontWeight": "normal",
+          "textDecoration": "none",
+          "horizontalAlign": "left",
+          "verticalAlign": "center",
+          "rotate": 0,
+          "textDirection": "horizontal"
+        },
+        "borderStyle": {
+          "color": "#333333",
+          "size": 0,
+          "isDash": false
+        },
+        "editable": true
+      }
+    },
+    {
+      "type": "protein",
+      "length": 266,
+      "option": {
+        "id": "Protein_009",
+        "displayName": "vB_SauM-D (267 aa) [N-term.] | HASYPYXV_CDS_0208",
+        "position": {
+          "start": {
+            "site": 1,
+            "display": "hide"
+          },
+          "end": {
+            "site": 267,
+            "display": "hide"
+          }
+        },
+        "coordinate": {
+          "horizontal": {
+            "start": 260,
+            "end": 526,
+            "isLocked": false
+          },
+          "vertical": {
+            "start": 182,
+            "isLocked": false
+          }
+        },
+        "style": {
+          "align": "custom",
+          "height": 16,
+          "fontSize": 12,
+          "color": "#E0E4E8",
+          "gradient": "none",
+          "texture": {
+            "type": "none",
+            "color": "#333333"
+          }
+        },
+        "borderStyle": {
+          "color": "#71808D",
+          "size": 1,
+          "isDash": false
+        }
+      },
+      "children": [
+        {
+          "type": "domain",
+          "option": {
+            "id": "Domain_009_00",
+            "position": {
+              "isLocked": false,
+              "start": {
+                "site": 29,
+                "display": "hide"
+              },
+              "end": {
+                "site": 160,
+                "display": "hide"
+              }
+            },
+            "displayName": "CHAP",
+            "text": "CHAP",
+            "nameTextStyle": {
+              "fontFamily": "Arial",
+              "fontStyle": "normal",
+              "fontSize": 11,
+              "color": "#202124",
+              "rotate": 0,
+              "location": "center",
+              "fontWeight": "normal"
+            },
+            "style": {
+              "color": "#65ACD1",
+              "texture": {
+                "type": "none",
+                "color": "#4389b4"
+              },
+              "gradient": "none"
+            },
+            "borderStyle": {
+              "color": "#475569",
+              "size": 0.75,
+              "isDash": false
+            }
+          }
+        },
+        {
+          "type": "domain",
+          "option": {
+            "id": "Domain_009_01",
+            "position": {
+              "isLocked": false,
+              "start": {
+                "site": 189,
+                "display": "hide"
+              },
+              "end": {
+                "site": 267,
+                "display": "hide"
+              }
+            },
+            "displayName": "Amidase-2",
+            "text": "Amidase-2",
+            "nameTextStyle": {
+              "fontFamily": "Arial",
+              "fontStyle": "normal",
+              "fontSize": 11,
+              "color": "#202124",
+              "rotate": 0,
+              "location": "center",
+              "fontWeight": "normal"
+            },
+            "style": {
+              "color": "#E8A64E",
+              "texture": {
+                "type": "none",
+                "color": "#4389b4"
+              },
+              "gradient": "none"
+            },
+            "borderStyle": {
+              "color": "#475569",
+              "size": 0.75,
+              "isDash": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "option": {
+        "content": "vB_SauM-D (267 aa) [N-term.]",
+        "position": {
+          "x": 20,
+          "y": 190
+        },
+        "displayName": "vB_SauM-D (267 aa) [N-term.]",
+        "id": "Text_010",
+        "style": {
+          "fontSize": 14,
+          "fontFamily": "Arial",
+          "color": "#202124",
+          "fontStyle": "normal",
+          "fontWeight": "normal",
+          "textDecoration": "none",
+          "horizontalAlign": "left",
+          "verticalAlign": "center",
+          "rotate": 0,
+          "textDirection": "horizontal"
+        },
+        "borderStyle": {
+          "color": "#333333",
+          "size": 0,
+          "isDash": false
+        },
+        "editable": true
+      }
+    },
+    {
+      "type": "protein",
+      "length": 208,
+      "option": {
+        "id": "Protein_011",
+        "displayName": "vB_SauM-515A1 (209 aa) [C-term.] | QEA02953.1",
+        "position": {
+          "start": {
+            "site": 1,
+            "display": "hide"
+          },
+          "end": {
+            "site": 209,
+            "display": "hide"
+          }
+        },
+        "coordinate": {
+          "horizontal": {
+            "start": 260,
+            "end": 468,
+            "isLocked": false
+          },
+          "vertical": {
+            "start": 215,
+            "isLocked": false
+          }
+        },
+        "style": {
+          "align": "custom",
+          "height": 16,
+          "fontSize": 12,
+          "color": "#E0E4E8",
+          "gradient": "none",
+          "texture": {
+            "type": "none",
+            "color": "#333333"
+          }
+        },
+        "borderStyle": {
+          "color": "#71808D",
+          "size": 1,
+          "isDash": false
+        }
+      },
+      "children": [
+        {
+          "type": "domain",
+          "option": {
+            "id": "Domain_011_00",
+            "position": {
+              "isLocked": false,
+              "start": {
+                "site": 1,
+                "display": "hide"
+              },
+              "end": {
+                "site": 87,
+                "display": "hide"
+              }
+            },
+            "displayName": "Amidase-2",
+            "text": "Amidase-2",
+            "nameTextStyle": {
+              "fontFamily": "Arial",
+              "fontStyle": "normal",
+              "fontSize": 11,
+              "color": "#202124",
+              "rotate": 0,
+              "location": "center",
+              "fontWeight": "normal"
+            },
+            "style": {
+              "color": "#E8A64E",
+              "texture": {
+                "type": "none",
+                "color": "#4389b4"
+              },
+              "gradient": "none"
+            },
+            "borderStyle": {
+              "color": "#475569",
+              "size": 0.75,
+              "isDash": false
+            }
+          }
+        },
+        {
+          "type": "domain",
+          "option": {
+            "id": "Domain_011_01",
+            "position": {
+              "isLocked": false,
+              "start": {
+                "site": 126,
+                "display": "hide"
+              },
+              "end": {
+                "site": 195,
+                "display": "hide"
+              }
+            },
+            "displayName": "SH3b",
+            "text": "SH3b",
+            "nameTextStyle": {
+              "fontFamily": "Arial",
+              "fontStyle": "normal",
+              "fontSize": 11,
+              "color": "#202124",
+              "rotate": 0,
+              "location": "center",
+              "fontWeight": "normal"
+            },
+            "style": {
+              "color": "#72C09D",
+              "texture": {
+                "type": "none",
+                "color": "#4389b4"
+              },
+              "gradient": "none"
+            },
+            "borderStyle": {
+              "color": "#475569",
+              "size": 0.75,
+              "isDash": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "option": {
+        "content": "vB_SauM-515A1 (209 aa) [C-term.]",
+        "position": {
+          "x": 20,
+          "y": 223
+        },
+        "displayName": "vB_SauM-515A1 (209 aa) [C-term.]",
+        "id": "Text_012",
+        "style": {
+          "fontSize": 14,
+          "fontFamily": "Arial",
+          "color": "#202124",
+          "fontStyle": "normal",
+          "fontWeight": "normal",
+          "textDecoration": "none",
+          "horizontalAlign": "left",
+          "verticalAlign": "center",
+          "rotate": 0,
+          "textDirection": "horizontal"
+        },
+        "borderStyle": {
+          "color": "#333333",
+          "size": 0,
+          "isDash": false
+        },
+        "editable": true
+      }
+    },
+    {
+      "type": "protein",
+      "length": 208,
+      "option": {
+        "id": "Protein_013",
+        "displayName": "vB_SauM-A (209 aa) [C-term.] | MXZZTURQ_CDS_0228",
+        "position": {
+          "start": {
+            "site": 1,
+            "display": "hide"
+          },
+          "end": {
+            "site": 209,
+            "display": "hide"
+          }
+        },
+        "coordinate": {
+          "horizontal": {
+            "start": 260,
+            "end": 468,
+            "isLocked": false
+          },
+          "vertical": {
+            "start": 248,
+            "isLocked": false
+          }
+        },
+        "style": {
+          "align": "custom",
+          "height": 16,
+          "fontSize": 12,
+          "color": "#E0E4E8",
+          "gradient": "none",
+          "texture": {
+            "type": "none",
+            "color": "#333333"
+          }
+        },
+        "borderStyle": {
+          "color": "#71808D",
+          "size": 1,
+          "isDash": false
+        }
+      },
+      "children": [
+        {
+          "type": "domain",
+          "option": {
+            "id": "Domain_013_00",
+            "position": {
+              "isLocked": false,
+              "start": {
+                "site": 1,
+                "display": "hide"
+              },
+              "end": {
+                "site": 87,
+                "display": "hide"
+              }
+            },
+            "displayName": "Amidase-2",
+            "text": "Amidase-2",
+            "nameTextStyle": {
+              "fontFamily": "Arial",
+              "fontStyle": "normal",
+              "fontSize": 11,
+              "color": "#202124",
+              "rotate": 0,
+              "location": "center",
+              "fontWeight": "normal"
+            },
+            "style": {
+              "color": "#E8A64E",
+              "texture": {
+                "type": "none",
+                "color": "#4389b4"
+              },
+              "gradient": "none"
+            },
+            "borderStyle": {
+              "color": "#475569",
+              "size": 0.75,
+              "isDash": false
+            }
+          }
+        },
+        {
+          "type": "domain",
+          "option": {
+            "id": "Domain_013_01",
+            "position": {
+              "isLocked": false,
+              "start": {
+                "site": 126,
+                "display": "hide"
+              },
+              "end": {
+                "site": 195,
+                "display": "hide"
+              }
+            },
+            "displayName": "SH3b",
+            "text": "SH3b",
+            "nameTextStyle": {
+              "fontFamily": "Arial",
+              "fontStyle": "normal",
+              "fontSize": 11,
+              "color": "#202124",
+              "rotate": 0,
+              "location": "center",
+              "fontWeight": "normal"
+            },
+            "style": {
+              "color": "#72C09D",
+              "texture": {
+                "type": "none",
+                "color": "#4389b4"
+              },
+              "gradient": "none"
+            },
+            "borderStyle": {
+              "color": "#475569",
+              "size": 0.75,
+              "isDash": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "option": {
+        "content": "vB_SauM-A (209 aa) [C-term.]",
+        "position": {
+          "x": 20,
+          "y": 256
+        },
+        "displayName": "vB_SauM-A (209 aa) [C-term.]",
+        "id": "Text_014",
+        "style": {
+          "fontSize": 14,
+          "fontFamily": "Arial",
+          "color": "#202124",
+          "fontStyle": "normal",
+          "fontWeight": "normal",
+          "textDecoration": "none",
+          "horizontalAlign": "left",
+          "verticalAlign": "center",
+          "rotate": 0,
+          "textDirection": "horizontal"
+        },
+        "borderStyle": {
+          "color": "#333333",
+          "size": 0,
+          "isDash": false
+        },
+        "editable": true
+      }
+    },
+    {
+      "type": "protein",
+      "length": 208,
+      "option": {
+        "id": "Protein_015",
+        "displayName": "vB_SauM-C (209 aa) [C-term.] | UUCZPGRO_CDS_0232",
+        "position": {
+          "start": {
+            "site": 1,
+            "display": "hide"
+          },
+          "end": {
+            "site": 209,
+            "display": "hide"
+          }
+        },
+        "coordinate": {
+          "horizontal": {
+            "start": 260,
+            "end": 468,
+            "isLocked": false
+          },
+          "vertical": {
+            "start": 281,
+            "isLocked": false
+          }
+        },
+        "style": {
+          "align": "custom",
+          "height": 16,
+          "fontSize": 12,
+          "color": "#E0E4E8",
+          "gradient": "none",
+          "texture": {
+            "type": "none",
+            "color": "#333333"
+          }
+        },
+        "borderStyle": {
+          "color": "#71808D",
+          "size": 1,
+          "isDash": false
+        }
+      },
+      "children": [
+        {
+          "type": "domain",
+          "option": {
+            "id": "Domain_015_00",
+            "position": {
+              "isLocked": false,
+              "start": {
+                "site": 1,
+                "display": "hide"
+              },
+              "end": {
+                "site": 87,
+                "display": "hide"
+              }
+            },
+            "displayName": "Amidase-2",
+            "text": "Amidase-2",
+            "nameTextStyle": {
+              "fontFamily": "Arial",
+              "fontStyle": "normal",
+              "fontSize": 11,
+              "color": "#202124",
+              "rotate": 0,
+              "location": "center",
+              "fontWeight": "normal"
+            },
+            "style": {
+              "color": "#E8A64E",
+              "texture": {
+                "type": "none",
+                "color": "#4389b4"
+              },
+              "gradient": "none"
+            },
+            "borderStyle": {
+              "color": "#475569",
+              "size": 0.75,
+              "isDash": false
+            }
+          }
+        },
+        {
+          "type": "domain",
+          "option": {
+            "id": "Domain_015_01",
+            "position": {
+              "isLocked": false,
+              "start": {
+                "site": 126,
+                "display": "hide"
+              },
+              "end": {
+                "site": 195,
+                "display": "hide"
+              }
+            },
+            "displayName": "SH3b",
+            "text": "SH3b",
+            "nameTextStyle": {
+              "fontFamily": "Arial",
+              "fontStyle": "normal",
+              "fontSize": 11,
+              "color": "#202124",
+              "rotate": 0,
+              "location": "center",
+              "fontWeight": "normal"
+            },
+            "style": {
+              "color": "#72C09D",
+              "texture": {
+                "type": "none",
+                "color": "#4389b4"
+              },
+              "gradient": "none"
+            },
+            "borderStyle": {
+              "color": "#475569",
+              "size": 0.75,
+              "isDash": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "option": {
+        "content": "vB_SauM-C (209 aa) [C-term.]",
+        "position": {
+          "x": 20,
+          "y": 289
+        },
+        "displayName": "vB_SauM-C (209 aa) [C-term.]",
+        "id": "Text_016",
+        "style": {
+          "fontSize": 14,
+          "fontFamily": "Arial",
+          "color": "#202124",
+          "fontStyle": "normal",
+          "fontWeight": "normal",
+          "textDecoration": "none",
+          "horizontalAlign": "left",
+          "verticalAlign": "center",
+          "rotate": 0,
+          "textDirection": "horizontal"
+        },
+        "borderStyle": {
+          "color": "#333333",
+          "size": 0,
+          "isDash": false
+        },
+        "editable": true
+      }
+    },
+    {
+      "type": "protein",
+      "length": 208,
+      "option": {
+        "id": "Protein_017",
+        "displayName": "K (209 aa) [C-term.] | LYFZCCKK_CDS_0088",
+        "position": {
+          "start": {
+            "site": 1,
+            "display": "hide"
+          },
+          "end": {
+            "site": 209,
+            "display": "hide"
+          }
+        },
+        "coordinate": {
+          "horizontal": {
+            "start": 260,
+            "end": 468,
+            "isLocked": false
+          },
+          "vertical": {
+            "start": 314,
+            "isLocked": false
+          }
+        },
+        "style": {
+          "align": "custom",
+          "height": 16,
+          "fontSize": 12,
+          "color": "#E0E4E8",
+          "gradient": "none",
+          "texture": {
+            "type": "none",
+            "color": "#333333"
+          }
+        },
+        "borderStyle": {
+          "color": "#71808D",
+          "size": 1,
+          "isDash": false
+        }
+      },
+      "children": [
+        {
+          "type": "domain",
+          "option": {
+            "id": "Domain_017_00",
+            "position": {
+              "isLocked": false,
+              "start": {
+                "site": 1,
+                "display": "hide"
+              },
+              "end": {
+                "site": 87,
+                "display": "hide"
+              }
+            },
+            "displayName": "Amidase-2",
+            "text": "Amidase-2",
+            "nameTextStyle": {
+              "fontFamily": "Arial",
+              "fontStyle": "normal",
+              "fontSize": 11,
+              "color": "#202124",
+              "rotate": 0,
+              "location": "center",
+              "fontWeight": "normal"
+            },
+            "style": {
+              "color": "#E8A64E",
+              "texture": {
+                "type": "none",
+                "color": "#4389b4"
+              },
+              "gradient": "none"
+            },
+            "borderStyle": {
+              "color": "#475569",
+              "size": 0.75,
+              "isDash": false
+            }
+          }
+        },
+        {
+          "type": "domain",
+          "option": {
+            "id": "Domain_017_01",
+            "position": {
+              "isLocked": false,
+              "start": {
+                "site": 126,
+                "display": "hide"
+              },
+              "end": {
+                "site": 195,
+                "display": "hide"
+              }
+            },
+            "displayName": "SH3b",
+            "text": "SH3b",
+            "nameTextStyle": {
+              "fontFamily": "Arial",
+              "fontStyle": "normal",
+              "fontSize": 11,
+              "color": "#202124",
+              "rotate": 0,
+              "location": "center",
+              "fontWeight": "normal"
+            },
+            "style": {
+              "color": "#72C09D",
+              "texture": {
+                "type": "none",
+                "color": "#4389b4"
+              },
+              "gradient": "none"
+            },
+            "borderStyle": {
+              "color": "#475569",
+              "size": 0.75,
+              "isDash": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "option": {
+        "content": "K (209 aa) [C-term.]",
+        "position": {
+          "x": 20,
+          "y": 322
+        },
+        "displayName": "K (209 aa) [C-term.]",
+        "id": "Text_018",
+        "style": {
+          "fontSize": 14,
+          "fontFamily": "Arial",
+          "color": "#202124",
+          "fontStyle": "normal",
+          "fontWeight": "normal",
+          "textDecoration": "none",
+          "horizontalAlign": "left",
+          "verticalAlign": "center",
+          "rotate": 0,
+          "textDirection": "horizontal"
+        },
+        "borderStyle": {
+          "color": "#333333",
+          "size": 0,
+          "isDash": false
+        },
+        "editable": true
+      }
+    },
+    {
+      "type": "protein",
+      "length": 208,
+      "option": {
+        "id": "Protein_019",
+        "displayName": "ISP (209 aa) [C-term.] | YP_009780264.1",
+        "position": {
+          "start": {
+            "site": 1,
+            "display": "hide"
+          },
+          "end": {
+            "site": 209,
+            "display": "hide"
+          }
+        },
+        "coordinate": {
+          "horizontal": {
+            "start": 260,
+            "end": 468,
+            "isLocked": false
+          },
+          "vertical": {
+            "start": 347,
+            "isLocked": false
+          }
+        },
+        "style": {
+          "align": "custom",
+          "height": 16,
+          "fontSize": 12,
+          "color": "#E0E4E8",
+          "gradient": "none",
+          "texture": {
+            "type": "none",
+            "color": "#333333"
+          }
+        },
+        "borderStyle": {
+          "color": "#71808D",
+          "size": 1,
+          "isDash": false
+        }
+      },
+      "children": [
+        {
+          "type": "domain",
+          "option": {
+            "id": "Domain_019_00",
+            "position": {
+              "isLocked": false,
+              "start": {
+                "site": 1,
+                "display": "hide"
+              },
+              "end": {
+                "site": 87,
+                "display": "hide"
+              }
+            },
+            "displayName": "Amidase-2",
+            "text": "Amidase-2",
+            "nameTextStyle": {
+              "fontFamily": "Arial",
+              "fontStyle": "normal",
+              "fontSize": 11,
+              "color": "#202124",
+              "rotate": 0,
+              "location": "center",
+              "fontWeight": "normal"
+            },
+            "style": {
+              "color": "#E8A64E",
+              "texture": {
+                "type": "none",
+                "color": "#4389b4"
+              },
+              "gradient": "none"
+            },
+            "borderStyle": {
+              "color": "#475569",
+              "size": 0.75,
+              "isDash": false
+            }
+          }
+        },
+        {
+          "type": "domain",
+          "option": {
+            "id": "Domain_019_01",
+            "position": {
+              "isLocked": false,
+              "start": {
+                "site": 126,
+                "display": "hide"
+              },
+              "end": {
+                "site": 195,
+                "display": "hide"
+              }
+            },
+            "displayName": "SH3b",
+            "text": "SH3b",
+            "nameTextStyle": {
+              "fontFamily": "Arial",
+              "fontStyle": "normal",
+              "fontSize": 11,
+              "color": "#202124",
+              "rotate": 0,
+              "location": "center",
+              "fontWeight": "normal"
+            },
+            "style": {
+              "color": "#72C09D",
+              "texture": {
+                "type": "none",
+                "color": "#4389b4"
+              },
+              "gradient": "none"
+            },
+            "borderStyle": {
+              "color": "#475569",
+              "size": 0.75,
+              "isDash": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "option": {
+        "content": "ISP (209 aa) [C-term.]",
+        "position": {
+          "x": 20,
+          "y": 355
+        },
+        "displayName": "ISP (209 aa) [C-term.]",
+        "id": "Text_020",
+        "style": {
+          "fontSize": 14,
+          "fontFamily": "Arial",
+          "color": "#202124",
+          "fontStyle": "normal",
+          "fontWeight": "normal",
+          "textDecoration": "none",
+          "horizontalAlign": "left",
+          "verticalAlign": "center",
+          "rotate": 0,
+          "textDirection": "horizontal"
+        },
+        "borderStyle": {
+          "color": "#333333",
+          "size": 0,
+          "isDash": false
+        },
+        "editable": true
+      }
+    },
+    {
+      "type": "protein",
+      "length": 208,
+      "option": {
+        "id": "Protein_021",
+        "displayName": "vB_SaS_GE1 (209 aa) [C-term.] | UPO38608.1",
+        "position": {
+          "start": {
+            "site": 1,
+            "display": "hide"
+          },
+          "end": {
+            "site": 209,
+            "display": "hide"
+          }
+        },
+        "coordinate": {
+          "horizontal": {
+            "start": 260,
+            "end": 468,
+            "isLocked": false
+          },
+          "vertical": {
+            "start": 380,
+            "isLocked": false
+          }
+        },
+        "style": {
+          "align": "custom",
+          "height": 16,
+          "fontSize": 12,
+          "color": "#E0E4E8",
+          "gradient": "none",
+          "texture": {
+            "type": "none",
+            "color": "#333333"
+          }
+        },
+        "borderStyle": {
+          "color": "#71808D",
+          "size": 1,
+          "isDash": false
+        }
+      },
+      "children": [
+        {
+          "type": "domain",
+          "option": {
+            "id": "Domain_021_00",
+            "position": {
+              "isLocked": false,
+              "start": {
+                "site": 1,
+                "display": "hide"
+              },
+              "end": {
+                "site": 87,
+                "display": "hide"
+              }
+            },
+            "displayName": "Amidase-2",
+            "text": "Amidase-2",
+            "nameTextStyle": {
+              "fontFamily": "Arial",
+              "fontStyle": "normal",
+              "fontSize": 11,
+              "color": "#202124",
+              "rotate": 0,
+              "location": "center",
+              "fontWeight": "normal"
+            },
+            "style": {
+              "color": "#E8A64E",
+              "texture": {
+                "type": "none",
+                "color": "#4389b4"
+              },
+              "gradient": "none"
+            },
+            "borderStyle": {
+              "color": "#475569",
+              "size": 0.75,
+              "isDash": false
+            }
+          }
+        },
+        {
+          "type": "domain",
+          "option": {
+            "id": "Domain_021_01",
+            "position": {
+              "isLocked": false,
+              "start": {
+                "site": 126,
+                "display": "hide"
+              },
+              "end": {
+                "site": 195,
+                "display": "hide"
+              }
+            },
+            "displayName": "SH3b",
+            "text": "SH3b",
+            "nameTextStyle": {
+              "fontFamily": "Arial",
+              "fontStyle": "normal",
+              "fontSize": 11,
+              "color": "#202124",
+              "rotate": 0,
+              "location": "center",
+              "fontWeight": "normal"
+            },
+            "style": {
+              "color": "#72C09D",
+              "texture": {
+                "type": "none",
+                "color": "#4389b4"
+              },
+              "gradient": "none"
+            },
+            "borderStyle": {
+              "color": "#475569",
+              "size": 0.75,
+              "isDash": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "option": {
+        "content": "vB_SaS_GE1 (209 aa) [C-term.]",
+        "position": {
+          "x": 20,
+          "y": 388
+        },
+        "displayName": "vB_SaS_GE1 (209 aa) [C-term.]",
+        "id": "Text_022",
+        "style": {
+          "fontSize": 14,
+          "fontFamily": "Arial",
+          "color": "#202124",
+          "fontStyle": "normal",
+          "fontWeight": "normal",
+          "textDecoration": "none",
+          "horizontalAlign": "left",
+          "verticalAlign": "center",
+          "rotate": 0,
+          "textDirection": "horizontal"
+        },
+        "borderStyle": {
+          "color": "#333333",
+          "size": 0,
+          "isDash": false
+        },
+        "editable": true
+      }
+    },
+    {
+      "type": "protein",
+      "length": 249,
+      "option": {
+        "id": "Protein_023",
+        "displayName": "vB_SauP-436A1 (250 aa) | QEA03128.1",
+        "position": {
+          "start": {
+            "site": 1,
+            "display": "hide"
+          },
+          "end": {
+            "site": 250,
+            "display": "hide"
+          }
+        },
+        "coordinate": {
+          "horizontal": {
+            "start": 260,
+            "end": 509,
+            "isLocked": false
+          },
+          "vertical": {
+            "start": 413,
+            "isLocked": false
+          }
+        },
+        "style": {
+          "align": "custom",
+          "height": 16,
+          "fontSize": 12,
+          "color": "#E0E4E8",
+          "gradient": "none",
+          "texture": {
+            "type": "none",
+            "color": "#333333"
+          }
+        },
+        "borderStyle": {
+          "color": "#71808D",
+          "size": 1,
+          "isDash": false
+        }
+      },
+      "children": [
+        {
+          "type": "domain",
+          "option": {
+            "id": "Domain_023_00",
+            "position": {
+              "isLocked": false,
+              "start": {
+                "site": 4,
+                "display": "hide"
+              },
+              "end": {
+                "site": 134,
+                "display": "hide"
+              }
+            },
+            "displayName": "CHAP",
+            "text": "CHAP",
+            "nameTextStyle": {
+              "fontFamily": "Arial",
+              "fontStyle": "normal",
+              "fontSize": 11,
+              "color": "#202124",
+              "rotate": 0,
+              "location": "center",
+              "fontWeight": "normal"
+            },
+            "style": {
+              "color": "#65ACD1",
+              "texture": {
+                "type": "none",
+                "color": "#4389b4"
+              },
+              "gradient": "none"
+            },
+            "borderStyle": {
+              "color": "#475569",
+              "size": 0.75,
+              "isDash": false
+            }
+          }
+        },
+        {
+          "type": "domain",
+          "option": {
+            "id": "Domain_023_01",
+            "position": {
+              "isLocked": false,
+              "start": {
+                "site": 164,
+                "display": "hide"
+              },
+              "end": {
+                "site": 229,
+                "display": "hide"
+              }
+            },
+            "displayName": "SH3b",
+            "text": "SH3b",
+            "nameTextStyle": {
+              "fontFamily": "Arial",
+              "fontStyle": "normal",
+              "fontSize": 11,
+              "color": "#202124",
+              "rotate": 0,
+              "location": "center",
+              "fontWeight": "normal"
+            },
+            "style": {
+              "color": "#72C09D",
+              "texture": {
+                "type": "none",
+                "color": "#4389b4"
+              },
+              "gradient": "none"
+            },
+            "borderStyle": {
+              "color": "#475569",
+              "size": 0.75,
+              "isDash": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "option": {
+        "content": "vB_SauP-436A1 (250 aa)",
+        "position": {
+          "x": 20,
+          "y": 421
+        },
+        "displayName": "vB_SauP-436A1 (250 aa)",
+        "id": "Text_024",
+        "style": {
+          "fontSize": 14,
+          "fontFamily": "Arial",
+          "color": "#202124",
+          "fontStyle": "normal",
+          "fontWeight": "normal",
+          "textDecoration": "none",
+          "horizontalAlign": "left",
+          "verticalAlign": "center",
+          "rotate": 0,
+          "textDirection": "horizontal"
+        },
+        "borderStyle": {
+          "color": "#333333",
+          "size": 0,
+          "isDash": false
+        },
+        "editable": true
+      }
+    },
+    {
+      "type": "protein",
+      "length": 247,
+      "option": {
+        "id": "Protein_025",
+        "displayName": "vB_SauM_VL10 (248 aa) | WAX23249.1",
+        "position": {
+          "start": {
+            "site": 1,
+            "display": "hide"
+          },
+          "end": {
+            "site": 248,
+            "display": "hide"
+          }
+        },
+        "coordinate": {
+          "horizontal": {
+            "start": 260,
+            "end": 507,
+            "isLocked": false
+          },
+          "vertical": {
+            "start": 446,
+            "isLocked": false
+          }
+        },
+        "style": {
+          "align": "custom",
+          "height": 16,
+          "fontSize": 12,
+          "color": "#E0E4E8",
+          "gradient": "none",
+          "texture": {
+            "type": "none",
+            "color": "#333333"
+          }
+        },
+        "borderStyle": {
+          "color": "#71808D",
+          "size": 1,
+          "isDash": false
+        }
+      },
+      "children": [
+        {
+          "type": "domain",
+          "option": {
+            "id": "Domain_025_00",
+            "position": {
+              "isLocked": false,
+              "start": {
+                "site": 3,
+                "display": "hide"
+              },
+              "end": {
+                "site": 147,
+                "display": "hide"
+              }
+            },
+            "displayName": "CHAP",
+            "text": "CHAP",
+            "nameTextStyle": {
+              "fontFamily": "Arial",
+              "fontStyle": "normal",
+              "fontSize": 11,
+              "color": "#202124",
+              "rotate": 0,
+              "location": "center",
+              "fontWeight": "normal"
+            },
+            "style": {
+              "color": "#65ACD1",
+              "texture": {
+                "type": "none",
+                "color": "#4389b4"
+              },
+              "gradient": "none"
+            },
+            "borderStyle": {
+              "color": "#475569",
+              "size": 0.75,
+              "isDash": false
+            }
+          }
+        },
+        {
+          "type": "domain",
+          "option": {
+            "id": "Domain_025_01",
+            "position": {
+              "isLocked": false,
+              "start": {
+                "site": 155,
+                "display": "hide"
+              },
+              "end": {
+                "site": 248,
+                "display": "hide"
+              }
+            },
+            "displayName": "SH3b_P2",
+            "text": "SH3b_P2",
+            "nameTextStyle": {
+              "fontFamily": "Arial",
+              "fontStyle": "normal",
+              "fontSize": 11,
+              "color": "#202124",
+              "rotate": 0,
+              "location": "center",
+              "fontWeight": "normal"
+            },
+            "style": {
+              "color": "#D2A3CA",
+              "texture": {
+                "type": "none",
+                "color": "#4389b4"
+              },
+              "gradient": "none"
+            },
+            "borderStyle": {
+              "color": "#475569",
+              "size": 0.75,
+              "isDash": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "option": {
+        "content": "vB_SauM_VL10 (248 aa)",
+        "position": {
+          "x": 20,
+          "y": 454
+        },
+        "displayName": "vB_SauM_VL10 (248 aa)",
+        "id": "Text_026",
+        "style": {
+          "fontSize": 14,
+          "fontFamily": "Arial",
+          "color": "#202124",
+          "fontStyle": "normal",
+          "fontWeight": "normal",
+          "textDecoration": "none",
+          "horizontalAlign": "left",
+          "verticalAlign": "center",
+          "rotate": 0,
+          "textDirection": "horizontal"
+        },
+        "borderStyle": {
+          "color": "#333333",
+          "size": 0,
+          "isDash": false
+        },
+        "editable": true
+      }
+    },
+    {
+      "type": "protein",
+      "length": 477,
+      "option": {
+        "id": "Protein_027",
+        "displayName": "vB_SauP-INT105 (478 aa) | YDD34525.1",
+        "position": {
+          "start": {
+            "site": 1,
+            "display": "hide"
+          },
+          "end": {
+            "site": 478,
+            "display": "hide"
+          }
+        },
+        "coordinate": {
+          "horizontal": {
+            "start": 260,
+            "end": 737,
+            "isLocked": false
+          },
+          "vertical": {
+            "start": 479,
+            "isLocked": false
+          }
+        },
+        "style": {
+          "align": "custom",
+          "height": 16,
+          "fontSize": 12,
+          "color": "#E0E4E8",
+          "gradient": "none",
+          "texture": {
+            "type": "none",
+            "color": "#333333"
+          }
+        },
+        "borderStyle": {
+          "color": "#71808D",
+          "size": 1,
+          "isDash": false
+        }
+      },
+      "children": [
+        {
+          "type": "domain",
+          "option": {
+            "id": "Domain_027_00",
+            "position": {
+              "isLocked": false,
+              "start": {
+                "site": 353,
+                "display": "hide"
+              },
+              "end": {
+                "site": 444,
+                "display": "hide"
+              }
+            },
+            "displayName": "CHAP",
+            "text": "CHAP",
+            "nameTextStyle": {
+              "fontFamily": "Arial",
+              "fontStyle": "normal",
+              "fontSize": 11,
+              "color": "#202124",
+              "rotate": 0,
+              "location": "center",
+              "fontWeight": "normal"
+            },
+            "style": {
+              "color": "#65ACD1",
+              "texture": {
+                "type": "none",
+                "color": "#4389b4"
+              },
+              "gradient": "none"
+            },
+            "borderStyle": {
+              "color": "#475569",
+              "size": 0.75,
+              "isDash": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "option": {
+        "content": "vB_SauP-INT105 (478 aa)",
+        "position": {
+          "x": 20,
+          "y": 487
+        },
+        "displayName": "vB_SauP-INT105 (478 aa)",
+        "id": "Text_028",
+        "style": {
+          "fontSize": 14,
+          "fontFamily": "Arial",
+          "color": "#202124",
+          "fontStyle": "normal",
+          "fontWeight": "normal",
+          "textDecoration": "none",
+          "horizontalAlign": "left",
+          "verticalAlign": "center",
+          "rotate": 0,
+          "textDirection": "horizontal"
+        },
+        "borderStyle": {
+          "color": "#333333",
+          "size": 0,
+          "isDash": false
+        },
+        "editable": true
+      }
+    },
+    {
+      "type": "protein",
+      "length": 288,
+      "option": {
+        "id": "Protein_029",
+        "displayName": "Romulus (289 aa) | QVD58928.1",
+        "position": {
+          "start": {
+            "site": 1,
+            "display": "hide"
+          },
+          "end": {
+            "site": 289,
+            "display": "hide"
+          }
+        },
+        "coordinate": {
+          "horizontal": {
+            "start": 260,
+            "end": 548,
+            "isLocked": false
+          },
+          "vertical": {
+            "start": 512,
+            "isLocked": false
+          }
+        },
+        "style": {
+          "align": "custom",
+          "height": 16,
+          "fontSize": 12,
+          "color": "#E0E4E8",
+          "gradient": "none",
+          "texture": {
+            "type": "none",
+            "color": "#333333"
+          }
+        },
+        "borderStyle": {
+          "color": "#71808D",
+          "size": 1,
+          "isDash": false
+        }
+      },
+      "children": [
+        {
+          "type": "domain",
+          "option": {
+            "id": "Domain_029_00",
+            "position": {
+              "isLocked": false,
+              "start": {
+                "site": 106,
+                "display": "hide"
+              },
+              "end": {
+                "site": 242,
+                "display": "hide"
+              }
+            },
+            "displayName": "GH73 / lysozyme sf2",
+            "text": "GH73 / lysozyme sf2",
+            "nameTextStyle": {
+              "fontFamily": "Arial",
+              "fontStyle": "normal",
+              "fontSize": 11,
+              "color": "#202124",
+              "rotate": 0,
+              "location": "center",
+              "fontWeight": "normal"
+            },
+            "style": {
+              "color": "#DFCC5F",
+              "texture": {
+                "type": "none",
+                "color": "#4389b4"
+              },
+              "gradient": "none"
+            },
+            "borderStyle": {
+              "color": "#475569",
+              "size": 0.75,
+              "isDash": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "option": {
+        "content": "Romulus (289 aa)",
+        "position": {
+          "x": 20,
+          "y": 520
+        },
+        "displayName": "Romulus (289 aa)",
+        "id": "Text_030",
+        "style": {
+          "fontSize": 14,
+          "fontFamily": "Arial",
+          "color": "#202124",
+          "fontStyle": "normal",
+          "fontWeight": "normal",
+          "textDecoration": "none",
+          "horizontalAlign": "left",
+          "verticalAlign": "center",
+          "rotate": 0,
+          "textDirection": "horizontal"
+        },
+        "borderStyle": {
+          "color": "#333333",
+          "size": 0,
+          "isDash": false
+        },
+        "editable": true
+      }
+    },
+    {
+      "type": "text",
+      "option": {
+        "content": "B  Tail fibre / receptor-binding proteins",
+        "position": {
+          "x": 20,
+          "y": 573
+        },
+        "displayName": "B  Tail fibre / receptor-binding proteins",
+        "id": "Text_031",
+        "style": {
+          "fontSize": 20,
+          "fontFamily": "Arial",
+          "color": "#202124",
+          "fontStyle": "normal",
+          "fontWeight": "bold",
+          "textDecoration": "none",
+          "horizontalAlign": "left",
+          "verticalAlign": "center",
+          "rotate": 0,
+          "textDirection": "horizontal"
+        },
+        "borderStyle": {
+          "color": "#333333",
+          "size": 0,
+          "isDash": false
+        },
+        "editable": true
+      }
+    },
+    {
+      "type": "protein",
+      "length": 457,
+      "option": {
+        "id": "Protein_032",
+        "displayName": "MCE-2014 (458 aa) | AII26956.1",
+        "position": {
+          "start": {
+            "site": 1,
+            "display": "hide"
+          },
+          "end": {
+            "site": 458,
+            "display": "hide"
+          }
+        },
+        "coordinate": {
+          "horizontal": {
+            "start": 260,
+            "end": 717,
+            "isLocked": false
+          },
+          "vertical": {
+            "start": 598,
+            "isLocked": false
+          }
+        },
+        "style": {
+          "align": "custom",
+          "height": 16,
+          "fontSize": 12,
+          "color": "#E0E4E8",
+          "gradient": "none",
+          "texture": {
+            "type": "none",
+            "color": "#333333"
+          }
+        },
+        "borderStyle": {
+          "color": "#71808D",
+          "size": 1,
+          "isDash": false
+        }
+      },
+      "children": [
+        {
+          "type": "domain",
+          "option": {
+            "id": "Domain_032_00",
+            "position": {
+              "isLocked": false,
+              "start": {
+                "site": 64,
+                "display": "hide"
+              },
+              "end": {
+                "site": 145,
+                "display": "hide"
+              }
+            },
+            "displayName": "Phi11-like tower",
+            "text": "Phi11-like tower",
+            "nameTextStyle": {
+              "fontFamily": "Arial",
+              "fontStyle": "normal",
+              "fontSize": 11,
+              "color": "#202124",
+              "rotate": 0,
+              "location": "center",
+              "fontWeight": "normal"
+            },
+            "style": {
+              "color": "#A9A0DB",
+              "texture": {
+                "type": "none",
+                "color": "#4389b4"
+              },
+              "gradient": "none"
+            },
+            "borderStyle": {
+              "color": "#475569",
+              "size": 0.75,
+              "isDash": false
+            }
+          }
+        },
+        {
+          "type": "domain",
+          "option": {
+            "id": "Domain_032_01",
+            "position": {
+              "isLocked": false,
+              "start": {
+                "site": 340,
+                "display": "hide"
+              },
+              "end": {
+                "site": 457,
+                "display": "hide"
+              }
+            },
+            "displayName": "ORF68 C-terminal",
+            "text": "ORF68 C-terminal",
+            "nameTextStyle": {
+              "fontFamily": "Arial",
+              "fontStyle": "normal",
+              "fontSize": 11,
+              "color": "#202124",
+              "rotate": 0,
+              "location": "center",
+              "fontWeight": "normal"
+            },
+            "style": {
+              "color": "#DD907D",
+              "texture": {
+                "type": "none",
+                "color": "#4389b4"
+              },
+              "gradient": "none"
+            },
+            "borderStyle": {
+              "color": "#475569",
+              "size": 0.75,
+              "isDash": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "option": {
+        "content": "MCE-2014 (458 aa)",
+        "position": {
+          "x": 20,
+          "y": 606
+        },
+        "displayName": "MCE-2014 (458 aa)",
+        "id": "Text_033",
+        "style": {
+          "fontSize": 14,
+          "fontFamily": "Arial",
+          "color": "#202124",
+          "fontStyle": "normal",
+          "fontWeight": "normal",
+          "textDecoration": "none",
+          "horizontalAlign": "left",
+          "verticalAlign": "center",
+          "rotate": 0,
+          "textDirection": "horizontal"
+        },
+        "borderStyle": {
+          "color": "#333333",
+          "size": 0,
+          "isDash": false
+        },
+        "editable": true
+      }
+    },
+    {
+      "type": "protein",
+      "length": 457,
+      "option": {
+        "id": "Protein_034",
+        "displayName": "vB_SauM_LM12 (458 aa) | AUV56907.1",
+        "position": {
+          "start": {
+            "site": 1,
+            "display": "hide"
+          },
+          "end": {
+            "site": 458,
+            "display": "hide"
+          }
+        },
+        "coordinate": {
+          "horizontal": {
+            "start": 260,
+            "end": 717,
+            "isLocked": false
+          },
+          "vertical": {
+            "start": 631,
+            "isLocked": false
+          }
+        },
+        "style": {
+          "align": "custom",
+          "height": 16,
+          "fontSize": 12,
+          "color": "#E0E4E8",
+          "gradient": "none",
+          "texture": {
+            "type": "none",
+            "color": "#333333"
+          }
+        },
+        "borderStyle": {
+          "color": "#71808D",
+          "size": 1,
+          "isDash": false
+        }
+      },
+      "children": [
+        {
+          "type": "domain",
+          "option": {
+            "id": "Domain_034_00",
+            "position": {
+              "isLocked": false,
+              "start": {
+                "site": 65,
+                "display": "hide"
+              },
+              "end": {
+                "site": 144,
+                "display": "hide"
+              }
+            },
+            "displayName": "Phi11-like tower",
+            "text": "Phi11-like tower",
+            "nameTextStyle": {
+              "fontFamily": "Arial",
+              "fontStyle": "normal",
+              "fontSize": 11,
+              "color": "#202124",
+              "rotate": 0,
+              "location": "center",
+              "fontWeight": "normal"
+            },
+            "style": {
+              "color": "#A9A0DB",
+              "texture": {
+                "type": "none",
+                "color": "#4389b4"
+              },
+              "gradient": "none"
+            },
+            "borderStyle": {
+              "color": "#475569",
+              "size": 0.75,
+              "isDash": false
+            }
+          }
+        },
+        {
+          "type": "domain",
+          "option": {
+            "id": "Domain_034_01",
+            "position": {
+              "isLocked": false,
+              "start": {
+                "site": 340,
+                "display": "hide"
+              },
+              "end": {
+                "site": 457,
+                "display": "hide"
+              }
+            },
+            "displayName": "ORF68 C-terminal",
+            "text": "ORF68 C-terminal",
+            "nameTextStyle": {
+              "fontFamily": "Arial",
+              "fontStyle": "normal",
+              "fontSize": 11,
+              "color": "#202124",
+              "rotate": 0,
+              "location": "center",
+              "fontWeight": "normal"
+            },
+            "style": {
+              "color": "#DD907D",
+              "texture": {
+                "type": "none",
+                "color": "#4389b4"
+              },
+              "gradient": "none"
+            },
+            "borderStyle": {
+              "color": "#475569",
+              "size": 0.75,
+              "isDash": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "option": {
+        "content": "vB_SauM_LM12 (458 aa)",
+        "position": {
+          "x": 20,
+          "y": 639
+        },
+        "displayName": "vB_SauM_LM12 (458 aa)",
+        "id": "Text_035",
+        "style": {
+          "fontSize": 14,
+          "fontFamily": "Arial",
+          "color": "#202124",
+          "fontStyle": "normal",
+          "fontWeight": "normal",
+          "textDecoration": "none",
+          "horizontalAlign": "left",
+          "verticalAlign": "center",
+          "rotate": 0,
+          "textDirection": "horizontal"
+        },
+        "borderStyle": {
+          "color": "#333333",
+          "size": 0,
+          "isDash": false
+        },
+        "editable": true
+      }
+    },
+    {
+      "type": "protein",
+      "length": 457,
+      "option": {
+        "id": "Protein_036",
+        "displayName": "phiIPLA-RODI (458 aa) | YP_009195944.1",
+        "position": {
+          "start": {
+            "site": 1,
+            "display": "hide"
+          },
+          "end": {
+            "site": 458,
+            "display": "hide"
+          }
+        },
+        "coordinate": {
+          "horizontal": {
+            "start": 260,
+            "end": 717,
+            "isLocked": false
+          },
+          "vertical": {
+            "start": 664,
+            "isLocked": false
+          }
+        },
+        "style": {
+          "align": "custom",
+          "height": 16,
+          "fontSize": 12,
+          "color": "#E0E4E8",
+          "gradient": "none",
+          "texture": {
+            "type": "none",
+            "color": "#333333"
+          }
+        },
+        "borderStyle": {
+          "color": "#71808D",
+          "size": 1,
+          "isDash": false
+        }
+      },
+      "children": [
+        {
+          "type": "domain",
+          "option": {
+            "id": "Domain_036_00",
+            "position": {
+              "isLocked": false,
+              "start": {
+                "site": 65,
+                "display": "hide"
+              },
+              "end": {
+                "site": 145,
+                "display": "hide"
+              }
+            },
+            "displayName": "Phi11-like tower",
+            "text": "Phi11-like tower",
+            "nameTextStyle": {
+              "fontFamily": "Arial",
+              "fontStyle": "normal",
+              "fontSize": 11,
+              "color": "#202124",
+              "rotate": 0,
+              "location": "center",
+              "fontWeight": "normal"
+            },
+            "style": {
+              "color": "#A9A0DB",
+              "texture": {
+                "type": "none",
+                "color": "#4389b4"
+              },
+              "gradient": "none"
+            },
+            "borderStyle": {
+              "color": "#475569",
+              "size": 0.75,
+              "isDash": false
+            }
+          }
+        },
+        {
+          "type": "domain",
+          "option": {
+            "id": "Domain_036_01",
+            "position": {
+              "isLocked": false,
+              "start": {
+                "site": 340,
+                "display": "hide"
+              },
+              "end": {
+                "site": 457,
+                "display": "hide"
+              }
+            },
+            "displayName": "ORF68 C-terminal",
+            "text": "ORF68 C-terminal",
+            "nameTextStyle": {
+              "fontFamily": "Arial",
+              "fontStyle": "normal",
+              "fontSize": 11,
+              "color": "#202124",
+              "rotate": 0,
+              "location": "center",
+              "fontWeight": "normal"
+            },
+            "style": {
+              "color": "#DD907D",
+              "texture": {
+                "type": "none",
+                "color": "#4389b4"
+              },
+              "gradient": "none"
+            },
+            "borderStyle": {
+              "color": "#475569",
+              "size": 0.75,
+              "isDash": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "option": {
+        "content": "phiIPLA-RODI (458 aa)",
+        "position": {
+          "x": 20,
+          "y": 672
+        },
+        "displayName": "phiIPLA-RODI (458 aa)",
+        "id": "Text_037",
+        "style": {
+          "fontSize": 14,
+          "fontFamily": "Arial",
+          "color": "#202124",
+          "fontStyle": "normal",
+          "fontWeight": "normal",
+          "textDecoration": "none",
+          "horizontalAlign": "left",
+          "verticalAlign": "center",
+          "rotate": 0,
+          "textDirection": "horizontal"
+        },
+        "borderStyle": {
+          "color": "#333333",
+          "size": 0,
+          "isDash": false
+        },
+        "editable": true
+      }
+    },
+    {
+      "type": "protein",
+      "length": 457,
+      "option": {
+        "id": "Protein_038",
+        "displayName": "RuSa1 (458 aa) | WEU67506.1",
+        "position": {
+          "start": {
+            "site": 1,
+            "display": "hide"
+          },
+          "end": {
+            "site": 458,
+            "display": "hide"
+          }
+        },
+        "coordinate": {
+          "horizontal": {
+            "start": 260,
+            "end": 717,
+            "isLocked": false
+          },
+          "vertical": {
+            "start": 697,
+            "isLocked": false
+          }
+        },
+        "style": {
+          "align": "custom",
+          "height": 16,
+          "fontSize": 12,
+          "color": "#E0E4E8",
+          "gradient": "none",
+          "texture": {
+            "type": "none",
+            "color": "#333333"
+          }
+        },
+        "borderStyle": {
+          "color": "#71808D",
+          "size": 1,
+          "isDash": false
+        }
+      },
+      "children": [
+        {
+          "type": "domain",
+          "option": {
+            "id": "Domain_038_00",
+            "position": {
+              "isLocked": false,
+              "start": {
+                "site": 65,
+                "display": "hide"
+              },
+              "end": {
+                "site": 144,
+                "display": "hide"
+              }
+            },
+            "displayName": "Phi11-like tower",
+            "text": "Phi11-like tower",
+            "nameTextStyle": {
+              "fontFamily": "Arial",
+              "fontStyle": "normal",
+              "fontSize": 11,
+              "color": "#202124",
+              "rotate": 0,
+              "location": "center",
+              "fontWeight": "normal"
+            },
+            "style": {
+              "color": "#A9A0DB",
+              "texture": {
+                "type": "none",
+                "color": "#4389b4"
+              },
+              "gradient": "none"
+            },
+            "borderStyle": {
+              "color": "#475569",
+              "size": 0.75,
+              "isDash": false
+            }
+          }
+        },
+        {
+          "type": "domain",
+          "option": {
+            "id": "Domain_038_01",
+            "position": {
+              "isLocked": false,
+              "start": {
+                "site": 340,
+                "display": "hide"
+              },
+              "end": {
+                "site": 457,
+                "display": "hide"
+              }
+            },
+            "displayName": "ORF68 C-terminal",
+            "text": "ORF68 C-terminal",
+            "nameTextStyle": {
+              "fontFamily": "Arial",
+              "fontStyle": "normal",
+              "fontSize": 11,
+              "color": "#202124",
+              "rotate": 0,
+              "location": "center",
+              "fontWeight": "normal"
+            },
+            "style": {
+              "color": "#DD907D",
+              "texture": {
+                "type": "none",
+                "color": "#4389b4"
+              },
+              "gradient": "none"
+            },
+            "borderStyle": {
+              "color": "#475569",
+              "size": 0.75,
+              "isDash": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "option": {
+        "content": "RuSa1 (458 aa)",
+        "position": {
+          "x": 20,
+          "y": 705
+        },
+        "displayName": "RuSa1 (458 aa)",
+        "id": "Text_039",
+        "style": {
+          "fontSize": 14,
+          "fontFamily": "Arial",
+          "color": "#202124",
+          "fontStyle": "normal",
+          "fontWeight": "normal",
+          "textDecoration": "none",
+          "horizontalAlign": "left",
+          "verticalAlign": "center",
+          "rotate": 0,
+          "textDirection": "horizontal"
+        },
+        "borderStyle": {
+          "color": "#333333",
+          "size": 0,
+          "isDash": false
+        },
+        "editable": true
+      }
+    },
+    {
+      "type": "protein",
+      "length": 457,
+      "option": {
+        "id": "Protein_040",
+        "displayName": "vB_SauM-D (458 aa) | HASYPYXV_CDS_0149",
+        "position": {
+          "start": {
+            "site": 1,
+            "display": "hide"
+          },
+          "end": {
+            "site": 458,
+            "display": "hide"
+          }
+        },
+        "coordinate": {
+          "horizontal": {
+            "start": 260,
+            "end": 717,
+            "isLocked": false
+          },
+          "vertical": {
+            "start": 730,
+            "isLocked": false
+          }
+        },
+        "style": {
+          "align": "custom",
+          "height": 16,
+          "fontSize": 12,
+          "color": "#E0E4E8",
+          "gradient": "none",
+          "texture": {
+            "type": "none",
+            "color": "#333333"
+          }
+        },
+        "borderStyle": {
+          "color": "#71808D",
+          "size": 1,
+          "isDash": false
+        }
+      },
+      "children": [
+        {
+          "type": "domain",
+          "option": {
+            "id": "Domain_040_00",
+            "position": {
+              "isLocked": false,
+              "start": {
+                "site": 65,
+                "display": "hide"
+              },
+              "end": {
+                "site": 145,
+                "display": "hide"
+              }
+            },
+            "displayName": "Phi11-like tower",
+            "text": "Phi11-like tower",
+            "nameTextStyle": {
+              "fontFamily": "Arial",
+              "fontStyle": "normal",
+              "fontSize": 11,
+              "color": "#202124",
+              "rotate": 0,
+              "location": "center",
+              "fontWeight": "normal"
+            },
+            "style": {
+              "color": "#A9A0DB",
+              "texture": {
+                "type": "none",
+                "color": "#4389b4"
+              },
+              "gradient": "none"
+            },
+            "borderStyle": {
+              "color": "#475569",
+              "size": 0.75,
+              "isDash": false
+            }
+          }
+        },
+        {
+          "type": "domain",
+          "option": {
+            "id": "Domain_040_01",
+            "position": {
+              "isLocked": false,
+              "start": {
+                "site": 340,
+                "display": "hide"
+              },
+              "end": {
+                "site": 457,
+                "display": "hide"
+              }
+            },
+            "displayName": "ORF68 C-terminal",
+            "text": "ORF68 C-terminal",
+            "nameTextStyle": {
+              "fontFamily": "Arial",
+              "fontStyle": "normal",
+              "fontSize": 11,
+              "color": "#202124",
+              "rotate": 0,
+              "location": "center",
+              "fontWeight": "normal"
+            },
+            "style": {
+              "color": "#DD907D",
+              "texture": {
+                "type": "none",
+                "color": "#4389b4"
+              },
+              "gradient": "none"
+            },
+            "borderStyle": {
+              "color": "#475569",
+              "size": 0.75,
+              "isDash": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "option": {
+        "content": "vB_SauM-D (458 aa)",
+        "position": {
+          "x": 20,
+          "y": 738
+        },
+        "displayName": "vB_SauM-D (458 aa)",
+        "id": "Text_041",
+        "style": {
+          "fontSize": 14,
+          "fontFamily": "Arial",
+          "color": "#202124",
+          "fontStyle": "normal",
+          "fontWeight": "normal",
+          "textDecoration": "none",
+          "horizontalAlign": "left",
+          "verticalAlign": "center",
+          "rotate": 0,
+          "textDirection": "horizontal"
+        },
+        "borderStyle": {
+          "color": "#333333",
+          "size": 0,
+          "isDash": false
+        },
+        "editable": true
+      }
+    },
+    {
+      "type": "protein",
+      "length": 457,
+      "option": {
+        "id": "Protein_042",
+        "displayName": "vB_SauM-515A1 (458 aa) | QEA03005.1",
+        "position": {
+          "start": {
+            "site": 1,
+            "display": "hide"
+          },
+          "end": {
+            "site": 458,
+            "display": "hide"
+          }
+        },
+        "coordinate": {
+          "horizontal": {
+            "start": 260,
+            "end": 717,
+            "isLocked": false
+          },
+          "vertical": {
+            "start": 763,
+            "isLocked": false
+          }
+        },
+        "style": {
+          "align": "custom",
+          "height": 16,
+          "fontSize": 12,
+          "color": "#E0E4E8",
+          "gradient": "none",
+          "texture": {
+            "type": "none",
+            "color": "#333333"
+          }
+        },
+        "borderStyle": {
+          "color": "#71808D",
+          "size": 1,
+          "isDash": false
+        }
+      },
+      "children": [
+        {
+          "type": "domain",
+          "option": {
+            "id": "Domain_042_00",
+            "position": {
+              "isLocked": false,
+              "start": {
+                "site": 65,
+                "display": "hide"
+              },
+              "end": {
+                "site": 145,
+                "display": "hide"
+              }
+            },
+            "displayName": "Phi11-like tower",
+            "text": "Phi11-like tower",
+            "nameTextStyle": {
+              "fontFamily": "Arial",
+              "fontStyle": "normal",
+              "fontSize": 11,
+              "color": "#202124",
+              "rotate": 0,
+              "location": "center",
+              "fontWeight": "normal"
+            },
+            "style": {
+              "color": "#A9A0DB",
+              "texture": {
+                "type": "none",
+                "color": "#4389b4"
+              },
+              "gradient": "none"
+            },
+            "borderStyle": {
+              "color": "#475569",
+              "size": 0.75,
+              "isDash": false
+            }
+          }
+        },
+        {
+          "type": "domain",
+          "option": {
+            "id": "Domain_042_01",
+            "position": {
+              "isLocked": false,
+              "start": {
+                "site": 340,
+                "display": "hide"
+              },
+              "end": {
+                "site": 457,
+                "display": "hide"
+              }
+            },
+            "displayName": "ORF68 C-terminal",
+            "text": "ORF68 C-terminal",
+            "nameTextStyle": {
+              "fontFamily": "Arial",
+              "fontStyle": "normal",
+              "fontSize": 11,
+              "color": "#202124",
+              "rotate": 0,
+              "location": "center",
+              "fontWeight": "normal"
+            },
+            "style": {
+              "color": "#DD907D",
+              "texture": {
+                "type": "none",
+                "color": "#4389b4"
+              },
+              "gradient": "none"
+            },
+            "borderStyle": {
+              "color": "#475569",
+              "size": 0.75,
+              "isDash": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "option": {
+        "content": "vB_SauM-515A1 (458 aa)",
+        "position": {
+          "x": 20,
+          "y": 771
+        },
+        "displayName": "vB_SauM-515A1 (458 aa)",
+        "id": "Text_043",
+        "style": {
+          "fontSize": 14,
+          "fontFamily": "Arial",
+          "color": "#202124",
+          "fontStyle": "normal",
+          "fontWeight": "normal",
+          "textDecoration": "none",
+          "horizontalAlign": "left",
+          "verticalAlign": "center",
+          "rotate": 0,
+          "textDirection": "horizontal"
+        },
+        "borderStyle": {
+          "color": "#333333",
+          "size": 0,
+          "isDash": false
+        },
+        "editable": true
+      }
+    },
+    {
+      "type": "protein",
+      "length": 457,
+      "option": {
+        "id": "Protein_044",
+        "displayName": "vB_SauM-A (458 aa) | MXZZTURQ_CDS_0050",
+        "position": {
+          "start": {
+            "site": 1,
+            "display": "hide"
+          },
+          "end": {
+            "site": 458,
+            "display": "hide"
+          }
+        },
+        "coordinate": {
+          "horizontal": {
+            "start": 260,
+            "end": 717,
+            "isLocked": false
+          },
+          "vertical": {
+            "start": 796,
+            "isLocked": false
+          }
+        },
+        "style": {
+          "align": "custom",
+          "height": 16,
+          "fontSize": 12,
+          "color": "#E0E4E8",
+          "gradient": "none",
+          "texture": {
+            "type": "none",
+            "color": "#333333"
+          }
+        },
+        "borderStyle": {
+          "color": "#71808D",
+          "size": 1,
+          "isDash": false
+        }
+      },
+      "children": [
+        {
+          "type": "domain",
+          "option": {
+            "id": "Domain_044_00",
+            "position": {
+              "isLocked": false,
+              "start": {
+                "site": 65,
+                "display": "hide"
+              },
+              "end": {
+                "site": 145,
+                "display": "hide"
+              }
+            },
+            "displayName": "Phi11-like tower",
+            "text": "Phi11-like tower",
+            "nameTextStyle": {
+              "fontFamily": "Arial",
+              "fontStyle": "normal",
+              "fontSize": 11,
+              "color": "#202124",
+              "rotate": 0,
+              "location": "center",
+              "fontWeight": "normal"
+            },
+            "style": {
+              "color": "#A9A0DB",
+              "texture": {
+                "type": "none",
+                "color": "#4389b4"
+              },
+              "gradient": "none"
+            },
+            "borderStyle": {
+              "color": "#475569",
+              "size": 0.75,
+              "isDash": false
+            }
+          }
+        },
+        {
+          "type": "domain",
+          "option": {
+            "id": "Domain_044_01",
+            "position": {
+              "isLocked": false,
+              "start": {
+                "site": 340,
+                "display": "hide"
+              },
+              "end": {
+                "site": 457,
+                "display": "hide"
+              }
+            },
+            "displayName": "ORF68 C-terminal",
+            "text": "ORF68 C-terminal",
+            "nameTextStyle": {
+              "fontFamily": "Arial",
+              "fontStyle": "normal",
+              "fontSize": 11,
+              "color": "#202124",
+              "rotate": 0,
+              "location": "center",
+              "fontWeight": "normal"
+            },
+            "style": {
+              "color": "#DD907D",
+              "texture": {
+                "type": "none",
+                "color": "#4389b4"
+              },
+              "gradient": "none"
+            },
+            "borderStyle": {
+              "color": "#475569",
+              "size": 0.75,
+              "isDash": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "option": {
+        "content": "vB_SauM-A (458 aa)",
+        "position": {
+          "x": 20,
+          "y": 804
+        },
+        "displayName": "vB_SauM-A (458 aa)",
+        "id": "Text_045",
+        "style": {
+          "fontSize": 14,
+          "fontFamily": "Arial",
+          "color": "#202124",
+          "fontStyle": "normal",
+          "fontWeight": "normal",
+          "textDecoration": "none",
+          "horizontalAlign": "left",
+          "verticalAlign": "center",
+          "rotate": 0,
+          "textDirection": "horizontal"
+        },
+        "borderStyle": {
+          "color": "#333333",
+          "size": 0,
+          "isDash": false
+        },
+        "editable": true
+      }
+    },
+    {
+      "type": "protein",
+      "length": 457,
+      "option": {
+        "id": "Protein_046",
+        "displayName": "vB_SauM-C (458 aa) | UUCZPGRO_CDS_0050",
+        "position": {
+          "start": {
+            "site": 1,
+            "display": "hide"
+          },
+          "end": {
+            "site": 458,
+            "display": "hide"
+          }
+        },
+        "coordinate": {
+          "horizontal": {
+            "start": 260,
+            "end": 717,
+            "isLocked": false
+          },
+          "vertical": {
+            "start": 829,
+            "isLocked": false
+          }
+        },
+        "style": {
+          "align": "custom",
+          "height": 16,
+          "fontSize": 12,
+          "color": "#E0E4E8",
+          "gradient": "none",
+          "texture": {
+            "type": "none",
+            "color": "#333333"
+          }
+        },
+        "borderStyle": {
+          "color": "#71808D",
+          "size": 1,
+          "isDash": false
+        }
+      },
+      "children": [
+        {
+          "type": "domain",
+          "option": {
+            "id": "Domain_046_00",
+            "position": {
+              "isLocked": false,
+              "start": {
+                "site": 65,
+                "display": "hide"
+              },
+              "end": {
+                "site": 145,
+                "display": "hide"
+              }
+            },
+            "displayName": "Phi11-like tower",
+            "text": "Phi11-like tower",
+            "nameTextStyle": {
+              "fontFamily": "Arial",
+              "fontStyle": "normal",
+              "fontSize": 11,
+              "color": "#202124",
+              "rotate": 0,
+              "location": "center",
+              "fontWeight": "normal"
+            },
+            "style": {
+              "color": "#A9A0DB",
+              "texture": {
+                "type": "none",
+                "color": "#4389b4"
+              },
+              "gradient": "none"
+            },
+            "borderStyle": {
+              "color": "#475569",
+              "size": 0.75,
+              "isDash": false
+            }
+          }
+        },
+        {
+          "type": "domain",
+          "option": {
+            "id": "Domain_046_01",
+            "position": {
+              "isLocked": false,
+              "start": {
+                "site": 340,
+                "display": "hide"
+              },
+              "end": {
+                "site": 457,
+                "display": "hide"
+              }
+            },
+            "displayName": "ORF68 C-terminal",
+            "text": "ORF68 C-terminal",
+            "nameTextStyle": {
+              "fontFamily": "Arial",
+              "fontStyle": "normal",
+              "fontSize": 11,
+              "color": "#202124",
+              "rotate": 0,
+              "location": "center",
+              "fontWeight": "normal"
+            },
+            "style": {
+              "color": "#DD907D",
+              "texture": {
+                "type": "none",
+                "color": "#4389b4"
+              },
+              "gradient": "none"
+            },
+            "borderStyle": {
+              "color": "#475569",
+              "size": 0.75,
+              "isDash": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "option": {
+        "content": "vB_SauM-C (458 aa)",
+        "position": {
+          "x": 20,
+          "y": 837
+        },
+        "displayName": "vB_SauM-C (458 aa)",
+        "id": "Text_047",
+        "style": {
+          "fontSize": 14,
+          "fontFamily": "Arial",
+          "color": "#202124",
+          "fontStyle": "normal",
+          "fontWeight": "normal",
+          "textDecoration": "none",
+          "horizontalAlign": "left",
+          "verticalAlign": "center",
+          "rotate": 0,
+          "textDirection": "horizontal"
+        },
+        "borderStyle": {
+          "color": "#333333",
+          "size": 0,
+          "isDash": false
+        },
+        "editable": true
+      }
+    },
+    {
+      "type": "protein",
+      "length": 457,
+      "option": {
+        "id": "Protein_048",
+        "displayName": "K (458 aa) | YP_009041344.1",
+        "position": {
+          "start": {
+            "site": 1,
+            "display": "hide"
+          },
+          "end": {
+            "site": 458,
+            "display": "hide"
+          }
+        },
+        "coordinate": {
+          "horizontal": {
+            "start": 260,
+            "end": 717,
+            "isLocked": false
+          },
+          "vertical": {
+            "start": 862,
+            "isLocked": false
+          }
+        },
+        "style": {
+          "align": "custom",
+          "height": 16,
+          "fontSize": 12,
+          "color": "#E0E4E8",
+          "gradient": "none",
+          "texture": {
+            "type": "none",
+            "color": "#333333"
+          }
+        },
+        "borderStyle": {
+          "color": "#71808D",
+          "size": 1,
+          "isDash": false
+        }
+      },
+      "children": [
+        {
+          "type": "domain",
+          "option": {
+            "id": "Domain_048_00",
+            "position": {
+              "isLocked": false,
+              "start": {
+                "site": 65,
+                "display": "hide"
+              },
+              "end": {
+                "site": 145,
+                "display": "hide"
+              }
+            },
+            "displayName": "Phi11-like tower",
+            "text": "Phi11-like tower",
+            "nameTextStyle": {
+              "fontFamily": "Arial",
+              "fontStyle": "normal",
+              "fontSize": 11,
+              "color": "#202124",
+              "rotate": 0,
+              "location": "center",
+              "fontWeight": "normal"
+            },
+            "style": {
+              "color": "#A9A0DB",
+              "texture": {
+                "type": "none",
+                "color": "#4389b4"
+              },
+              "gradient": "none"
+            },
+            "borderStyle": {
+              "color": "#475569",
+              "size": 0.75,
+              "isDash": false
+            }
+          }
+        },
+        {
+          "type": "domain",
+          "option": {
+            "id": "Domain_048_01",
+            "position": {
+              "isLocked": false,
+              "start": {
+                "site": 340,
+                "display": "hide"
+              },
+              "end": {
+                "site": 457,
+                "display": "hide"
+              }
+            },
+            "displayName": "ORF68 C-terminal",
+            "text": "ORF68 C-terminal",
+            "nameTextStyle": {
+              "fontFamily": "Arial",
+              "fontStyle": "normal",
+              "fontSize": 11,
+              "color": "#202124",
+              "rotate": 0,
+              "location": "center",
+              "fontWeight": "normal"
+            },
+            "style": {
+              "color": "#DD907D",
+              "texture": {
+                "type": "none",
+                "color": "#4389b4"
+              },
+              "gradient": "none"
+            },
+            "borderStyle": {
+              "color": "#475569",
+              "size": 0.75,
+              "isDash": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "option": {
+        "content": "K (458 aa)",
+        "position": {
+          "x": 20,
+          "y": 870
+        },
+        "displayName": "K (458 aa)",
+        "id": "Text_049",
+        "style": {
+          "fontSize": 14,
+          "fontFamily": "Arial",
+          "color": "#202124",
+          "fontStyle": "normal",
+          "fontWeight": "normal",
+          "textDecoration": "none",
+          "horizontalAlign": "left",
+          "verticalAlign": "center",
+          "rotate": 0,
+          "textDirection": "horizontal"
+        },
+        "borderStyle": {
+          "color": "#333333",
+          "size": 0,
+          "isDash": false
+        },
+        "editable": true
+      }
+    },
+    {
+      "type": "protein",
+      "length": 457,
+      "option": {
+        "id": "Protein_050",
+        "displayName": "ISP (458 aa) | YP_009780102.1",
+        "position": {
+          "start": {
+            "site": 1,
+            "display": "hide"
+          },
+          "end": {
+            "site": 458,
+            "display": "hide"
+          }
+        },
+        "coordinate": {
+          "horizontal": {
+            "start": 260,
+            "end": 717,
+            "isLocked": false
+          },
+          "vertical": {
+            "start": 895,
+            "isLocked": false
+          }
+        },
+        "style": {
+          "align": "custom",
+          "height": 16,
+          "fontSize": 12,
+          "color": "#E0E4E8",
+          "gradient": "none",
+          "texture": {
+            "type": "none",
+            "color": "#333333"
+          }
+        },
+        "borderStyle": {
+          "color": "#71808D",
+          "size": 1,
+          "isDash": false
+        }
+      },
+      "children": [
+        {
+          "type": "domain",
+          "option": {
+            "id": "Domain_050_00",
+            "position": {
+              "isLocked": false,
+              "start": {
+                "site": 65,
+                "display": "hide"
+              },
+              "end": {
+                "site": 145,
+                "display": "hide"
+              }
+            },
+            "displayName": "Phi11-like tower",
+            "text": "Phi11-like tower",
+            "nameTextStyle": {
+              "fontFamily": "Arial",
+              "fontStyle": "normal",
+              "fontSize": 11,
+              "color": "#202124",
+              "rotate": 0,
+              "location": "center",
+              "fontWeight": "normal"
+            },
+            "style": {
+              "color": "#A9A0DB",
+              "texture": {
+                "type": "none",
+                "color": "#4389b4"
+              },
+              "gradient": "none"
+            },
+            "borderStyle": {
+              "color": "#475569",
+              "size": 0.75,
+              "isDash": false
+            }
+          }
+        },
+        {
+          "type": "domain",
+          "option": {
+            "id": "Domain_050_01",
+            "position": {
+              "isLocked": false,
+              "start": {
+                "site": 340,
+                "display": "hide"
+              },
+              "end": {
+                "site": 457,
+                "display": "hide"
+              }
+            },
+            "displayName": "ORF68 C-terminal",
+            "text": "ORF68 C-terminal",
+            "nameTextStyle": {
+              "fontFamily": "Arial",
+              "fontStyle": "normal",
+              "fontSize": 11,
+              "color": "#202124",
+              "rotate": 0,
+              "location": "center",
+              "fontWeight": "normal"
+            },
+            "style": {
+              "color": "#DD907D",
+              "texture": {
+                "type": "none",
+                "color": "#4389b4"
+              },
+              "gradient": "none"
+            },
+            "borderStyle": {
+              "color": "#475569",
+              "size": 0.75,
+              "isDash": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "option": {
+        "content": "ISP (458 aa)",
+        "position": {
+          "x": 20,
+          "y": 903
+        },
+        "displayName": "ISP (458 aa)",
+        "id": "Text_051",
+        "style": {
+          "fontSize": 14,
+          "fontFamily": "Arial",
+          "color": "#202124",
+          "fontStyle": "normal",
+          "fontWeight": "normal",
+          "textDecoration": "none",
+          "horizontalAlign": "left",
+          "verticalAlign": "center",
+          "rotate": 0,
+          "textDirection": "horizontal"
+        },
+        "borderStyle": {
+          "color": "#333333",
+          "size": 0,
+          "isDash": false
+        },
+        "editable": true
+      }
+    },
+    {
+      "type": "protein",
+      "length": 457,
+      "option": {
+        "id": "Protein_052",
+        "displayName": "vB_SaS_GE1 (458 aa) | UPO38669.1",
+        "position": {
+          "start": {
+            "site": 1,
+            "display": "hide"
+          },
+          "end": {
+            "site": 458,
+            "display": "hide"
+          }
+        },
+        "coordinate": {
+          "horizontal": {
+            "start": 260,
+            "end": 717,
+            "isLocked": false
+          },
+          "vertical": {
+            "start": 928,
+            "isLocked": false
+          }
+        },
+        "style": {
+          "align": "custom",
+          "height": 16,
+          "fontSize": 12,
+          "color": "#E0E4E8",
+          "gradient": "none",
+          "texture": {
+            "type": "none",
+            "color": "#333333"
+          }
+        },
+        "borderStyle": {
+          "color": "#71808D",
+          "size": 1,
+          "isDash": false
+        }
+      },
+      "children": [
+        {
+          "type": "domain",
+          "option": {
+            "id": "Domain_052_00",
+            "position": {
+              "isLocked": false,
+              "start": {
+                "site": 65,
+                "display": "hide"
+              },
+              "end": {
+                "site": 145,
+                "display": "hide"
+              }
+            },
+            "displayName": "Phi11-like tower",
+            "text": "Phi11-like tower",
+            "nameTextStyle": {
+              "fontFamily": "Arial",
+              "fontStyle": "normal",
+              "fontSize": 11,
+              "color": "#202124",
+              "rotate": 0,
+              "location": "center",
+              "fontWeight": "normal"
+            },
+            "style": {
+              "color": "#A9A0DB",
+              "texture": {
+                "type": "none",
+                "color": "#4389b4"
+              },
+              "gradient": "none"
+            },
+            "borderStyle": {
+              "color": "#475569",
+              "size": 0.75,
+              "isDash": false
+            }
+          }
+        },
+        {
+          "type": "domain",
+          "option": {
+            "id": "Domain_052_01",
+            "position": {
+              "isLocked": false,
+              "start": {
+                "site": 340,
+                "display": "hide"
+              },
+              "end": {
+                "site": 457,
+                "display": "hide"
+              }
+            },
+            "displayName": "ORF68 C-terminal",
+            "text": "ORF68 C-terminal",
+            "nameTextStyle": {
+              "fontFamily": "Arial",
+              "fontStyle": "normal",
+              "fontSize": 11,
+              "color": "#202124",
+              "rotate": 0,
+              "location": "center",
+              "fontWeight": "normal"
+            },
+            "style": {
+              "color": "#DD907D",
+              "texture": {
+                "type": "none",
+                "color": "#4389b4"
+              },
+              "gradient": "none"
+            },
+            "borderStyle": {
+              "color": "#475569",
+              "size": 0.75,
+              "isDash": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "option": {
+        "content": "vB_SaS_GE1 (458 aa)",
+        "position": {
+          "x": 20,
+          "y": 936
+        },
+        "displayName": "vB_SaS_GE1 (458 aa)",
+        "id": "Text_053",
+        "style": {
+          "fontSize": 14,
+          "fontFamily": "Arial",
+          "color": "#202124",
+          "fontStyle": "normal",
+          "fontWeight": "normal",
+          "textDecoration": "none",
+          "horizontalAlign": "left",
+          "verticalAlign": "center",
+          "rotate": 0,
+          "textDirection": "horizontal"
+        },
+        "borderStyle": {
+          "color": "#333333",
+          "size": 0,
+          "isDash": false
+        },
+        "editable": true
+      }
+    },
+    {
+      "type": "protein",
+      "length": 453,
+      "option": {
+        "id": "Protein_054",
+        "displayName": "vB_SauM_VL10 (454 aa) | WAX23314.1",
+        "position": {
+          "start": {
+            "site": 1,
+            "display": "hide"
+          },
+          "end": {
+            "site": 454,
+            "display": "hide"
+          }
+        },
+        "coordinate": {
+          "horizontal": {
+            "start": 260,
+            "end": 713,
+            "isLocked": false
+          },
+          "vertical": {
+            "start": 961,
+            "isLocked": false
+          }
+        },
+        "style": {
+          "align": "custom",
+          "height": 16,
+          "fontSize": 12,
+          "color": "#E0E4E8",
+          "gradient": "none",
+          "texture": {
+            "type": "none",
+            "color": "#333333"
+          }
+        },
+        "borderStyle": {
+          "color": "#71808D",
+          "size": 1,
+          "isDash": false
+        }
+      },
+      "children": [
+        {
+          "type": "domain",
+          "option": {
+            "id": "Domain_054_00",
+            "position": {
+              "isLocked": false,
+              "start": {
+                "site": 64,
+                "display": "hide"
+              },
+              "end": {
+                "site": 145,
+                "display": "hide"
+              }
+            },
+            "displayName": "Phi11-like tower",
+            "text": "Phi11-like tower",
+            "nameTextStyle": {
+              "fontFamily": "Arial",
+              "fontStyle": "normal",
+              "fontSize": 11,
+              "color": "#202124",
+              "rotate": 0,
+              "location": "center",
+              "fontWeight": "normal"
+            },
+            "style": {
+              "color": "#A9A0DB",
+              "texture": {
+                "type": "none",
+                "color": "#4389b4"
+              },
+              "gradient": "none"
+            },
+            "borderStyle": {
+              "color": "#475569",
+              "size": 0.75,
+              "isDash": false
+            }
+          }
+        },
+        {
+          "type": "domain",
+          "option": {
+            "id": "Domain_054_01",
+            "position": {
+              "isLocked": false,
+              "start": {
+                "site": 342,
+                "display": "hide"
+              },
+              "end": {
+                "site": 452,
+                "display": "hide"
+              }
+            },
+            "displayName": "ORF68 C-terminal",
+            "text": "ORF68 C-terminal",
+            "nameTextStyle": {
+              "fontFamily": "Arial",
+              "fontStyle": "normal",
+              "fontSize": 11,
+              "color": "#202124",
+              "rotate": 0,
+              "location": "center",
+              "fontWeight": "normal"
+            },
+            "style": {
+              "color": "#DD907D",
+              "texture": {
+                "type": "none",
+                "color": "#4389b4"
+              },
+              "gradient": "none"
+            },
+            "borderStyle": {
+              "color": "#475569",
+              "size": 0.75,
+              "isDash": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "option": {
+        "content": "vB_SauM_VL10 (454 aa)",
+        "position": {
+          "x": 20,
+          "y": 969
+        },
+        "displayName": "vB_SauM_VL10 (454 aa)",
+        "id": "Text_055",
+        "style": {
+          "fontSize": 14,
+          "fontFamily": "Arial",
+          "color": "#202124",
+          "fontStyle": "normal",
+          "fontWeight": "normal",
+          "textDecoration": "none",
+          "horizontalAlign": "left",
+          "verticalAlign": "center",
+          "rotate": 0,
+          "textDirection": "horizontal"
+        },
+        "borderStyle": {
+          "color": "#333333",
+          "size": 0,
+          "isDash": false
+        },
+        "editable": true
+      }
+    },
+    {
+      "type": "protein",
+      "length": 453,
+      "option": {
+        "id": "Protein_056",
+        "displayName": "Romulus (454 aa) | QVD58913.1",
+        "position": {
+          "start": {
+            "site": 1,
+            "display": "hide"
+          },
+          "end": {
+            "site": 454,
+            "display": "hide"
+          }
+        },
+        "coordinate": {
+          "horizontal": {
+            "start": 260,
+            "end": 713,
+            "isLocked": false
+          },
+          "vertical": {
+            "start": 994,
+            "isLocked": false
+          }
+        },
+        "style": {
+          "align": "custom",
+          "height": 16,
+          "fontSize": 12,
+          "color": "#E0E4E8",
+          "gradient": "none",
+          "texture": {
+            "type": "none",
+            "color": "#333333"
+          }
+        },
+        "borderStyle": {
+          "color": "#71808D",
+          "size": 1,
+          "isDash": false
+        }
+      },
+      "children": [
+        {
+          "type": "domain",
+          "option": {
+            "id": "Domain_056_00",
+            "position": {
+              "isLocked": false,
+              "start": {
+                "site": 66,
+                "display": "hide"
+              },
+              "end": {
+                "site": 145,
+                "display": "hide"
+              }
+            },
+            "displayName": "Phi11-like tower",
+            "text": "Phi11-like tower",
+            "nameTextStyle": {
+              "fontFamily": "Arial",
+              "fontStyle": "normal",
+              "fontSize": 11,
+              "color": "#202124",
+              "rotate": 0,
+              "location": "center",
+              "fontWeight": "normal"
+            },
+            "style": {
+              "color": "#A9A0DB",
+              "texture": {
+                "type": "none",
+                "color": "#4389b4"
+              },
+              "gradient": "none"
+            },
+            "borderStyle": {
+              "color": "#475569",
+              "size": 0.75,
+              "isDash": false
+            }
+          }
+        },
+        {
+          "type": "domain",
+          "option": {
+            "id": "Domain_056_01",
+            "position": {
+              "isLocked": false,
+              "start": {
+                "site": 342,
+                "display": "hide"
+              },
+              "end": {
+                "site": 452,
+                "display": "hide"
+              }
+            },
+            "displayName": "ORF68 C-terminal",
+            "text": "ORF68 C-terminal",
+            "nameTextStyle": {
+              "fontFamily": "Arial",
+              "fontStyle": "normal",
+              "fontSize": 11,
+              "color": "#202124",
+              "rotate": 0,
+              "location": "center",
+              "fontWeight": "normal"
+            },
+            "style": {
+              "color": "#DD907D",
+              "texture": {
+                "type": "none",
+                "color": "#4389b4"
+              },
+              "gradient": "none"
+            },
+            "borderStyle": {
+              "color": "#475569",
+              "size": 0.75,
+              "isDash": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "option": {
+        "content": "Romulus (454 aa)",
+        "position": {
+          "x": 20,
+          "y": 1002
+        },
+        "displayName": "Romulus (454 aa)",
+        "id": "Text_057",
+        "style": {
+          "fontSize": 14,
+          "fontFamily": "Arial",
+          "color": "#202124",
+          "fontStyle": "normal",
+          "fontWeight": "normal",
+          "textDecoration": "none",
+          "horizontalAlign": "left",
+          "verticalAlign": "center",
+          "rotate": 0,
+          "textDirection": "horizontal"
+        },
+        "borderStyle": {
+          "color": "#333333",
+          "size": 0,
+          "isDash": false
+        },
+        "editable": true
+      }
+    }
+  ]
+}

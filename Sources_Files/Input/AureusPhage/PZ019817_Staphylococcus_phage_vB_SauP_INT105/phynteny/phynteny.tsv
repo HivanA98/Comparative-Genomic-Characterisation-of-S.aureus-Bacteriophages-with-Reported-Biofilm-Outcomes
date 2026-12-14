@@ -1,0 +1,27 @@
+ID	start	end	strand	phrog_id	phrog_category	phynteny_category	phynteny_score	phynteny_confidence	phage
+PZ019817.1_0	118	217	+	No_PHROG	unknown function	DNA, RNA and nucleotide metabolism	1.4581	0.2036	PZ019817.1
+PZ019817.1_1	259	448	+	10178	unknown function	DNA, RNA and nucleotide metabolism	2.4487	0.2458	PZ019817.1
+PZ019817.1_2	434	737	+	6274	unknown function	head and packaging	1.5678	0.2630	PZ019817.1
+PZ019817.1_3	754	991	+	6346	unknown function	head and packaging	1.6150	0.2594	PZ019817.1
+PZ019817.1_4	1015	1378	+	378	DNA, RNA and nucleotide metabolism	NA	NA	NA	PZ019817.1
+PZ019817.1_5	1436	1613	+	7019	unknown function	head and packaging	1.2873	0.2240	PZ019817.1
+PZ019817.1_6	1616	2051	+	7529	unknown function	DNA, RNA and nucleotide metabolism	1.6955	0.2416	PZ019817.1
+PZ019817.1_7	2043	2211	+	8543	unknown function	lysis	2.6957	0.2127	PZ019817.1
+PZ019817.1_8	2216	2699	+	6099	unknown function	head and packaging	2.4047	0.2422	PZ019817.1
+PZ019817.1_9	2746	3994	+	2150	head and packaging	NA	NA	NA	PZ019817.1
+PZ019817.1_10	4026	6294	+	1907	DNA, RNA and nucleotide metabolism	NA	NA	NA	PZ019817.1
+PZ019817.1_11	6290	6386	-	No_PHROG	unknown function	lysis	5.5081	0.2305	PZ019817.1
+PZ019817.1_12	6408	7845	-	34646	lysis	NA	NA	NA	PZ019817.1
+PZ019817.1_13	7819	8242	-	199	lysis	NA	NA	NA	PZ019817.1
+PZ019817.1_14	8243	10007	-	2248	tail	NA	NA	NA	PZ019817.1
+PZ019817.1_15	10064	10190	-	9604	tail	NA	NA	NA	PZ019817.1
+PZ019817.1_16	10297	10387	-	No_PHROG	unknown function	connector	2.2029	0.2359	PZ019817.1
+PZ019817.1_17	10464	10554	+	No_PHROG	unknown function	connector	2.8333	0.2721	PZ019817.1
+PZ019817.1_18	10600	10897	-	17481	tail	NA	NA	NA	PZ019817.1
+PZ019817.1_19	10933	11710	-	635	lysis	NA	NA	NA	PZ019817.1
+PZ019817.1_20	11727	13665	-	287	tail	NA	NA	NA	PZ019817.1
+PZ019817.1_21	13677	14433	-	3225	connector	NA	NA	NA	PZ019817.1
+PZ019817.1_22	14425	15409	-	2038	connector	NA	NA	NA	PZ019817.1
+PZ019817.1_23	15424	16651	-	2006	head and packaging	NA	NA	NA	PZ019817.1
+PZ019817.1_24	16657	16840	-	6289	unknown function	connector	5.3932	0.1891	PZ019817.1
+PZ019817.1_25	16852	17221	-	7102	unknown function	head and packaging	2.8550	0.2279	PZ019817.1

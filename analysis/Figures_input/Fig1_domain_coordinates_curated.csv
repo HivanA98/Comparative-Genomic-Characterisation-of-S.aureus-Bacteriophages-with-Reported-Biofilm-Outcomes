@@ -1,0 +1,59 @@
+﻿Panel,Phage,Accession,Protein ID,Protein length (aa),Domain to draw,Signature / entry used,Start residue,End residue,Analysis,Evidence class
+a. Endolysin,ISP,NC_047720.1,YP_009780264.1,209,Amidase-2,G3DSA:3.40.80.10 (IPR036505) / Peptidoglycan recognition protein-like,1,87,CATH-Gene3D,profile match
+a. Endolysin,ISP,NC_047720.1,YP_009780264.1,209,SH3b,SM00287 (IPR003646) / Bacterial SH3 domain homologues,126,195,SMART,profile match
+a. Endolysin,K,NC_005880.2,LYFZCCKK_CDS_0088,209,Amidase-2,G3DSA:3.40.80.10 (IPR036505) / Peptidoglycan recognition protein-like,1,87,CATH-Gene3D,profile match
+a. Endolysin,K,NC_005880.2,LYFZCCKK_CDS_0088,209,SH3b,SM00287 (IPR003646) / Bacterial SH3 domain homologues,126,195,SMART,profile match
+a. Endolysin,MCE-2014,KJ888149.1,AII26905.1,496,CHAP,PS50911 (IPR007921) / CHAP domain profile,29,160,PROSITE profiles,profile match
+a. Endolysin,MCE-2014,KJ888149.1,AII26905.1,496,Amidase-2,G3DSA:3.40.80.10 (IPR036505) / Peptidoglycan recognition protein-like,189,373,CATH-Gene3D,profile match
+a. Endolysin,MCE-2014,KJ888149.1,AII26905.1,496,SH3b,SM00287 (IPR003646) / Bacterial SH3 domain homologues,412,481,SMART,profile match
+a. Endolysin,Romulus,MW546077.1,QVD58928.1,289,GH73 / lysozyme sf2,SM00047 (IPR002901) / Lysozyme subfamily 2,106,242,SMART,profile match
+a. Endolysin,RuSa1,OQ434248.1,WEU67502.1,495,CHAP,PS50911 (IPR007921) / CHAP domain profile,29,160,PROSITE profiles,profile match
+a. Endolysin,RuSa1,OQ434248.1,WEU67502.1,495,Amidase-2,G3DSA:3.40.80.10 (IPR036505) / Peptidoglycan recognition protein-like,189,373,CATH-Gene3D,profile match
+a. Endolysin,RuSa1,OQ434248.1,WEU67502.1,495,SH3b,SM00287 (IPR003646) / Bacterial SH3 domain homologues,412,481,SMART,profile match
+a. Endolysin,phiIPLA-RODI,NC_028765.1,YP_009195893.1,496,CHAP,PS50911 (IPR007921) / CHAP domain profile,29,160,PROSITE profiles,profile match
+a. Endolysin,phiIPLA-RODI,NC_028765.1,YP_009195893.1,496,Amidase-2,G3DSA:3.40.80.10 (IPR036505) / Peptidoglycan recognition protein-like,189,373,CATH-Gene3D,profile match
+a. Endolysin,phiIPLA-RODI,NC_028765.1,YP_009195893.1,496,SH3b,SM00287 (IPR003646) / Bacterial SH3 domain homologues,412,481,SMART,profile match
+a. Endolysin,vB_SaS_GE1,OM030343.1,UPO38608.1,209,Amidase-2,G3DSA:3.40.80.10 (IPR036505) / Peptidoglycan recognition protein-like,1,87,CATH-Gene3D,profile match
+a. Endolysin,vB_SaS_GE1,OM030343.1,UPO38608.1,209,SH3b,SM00287 (IPR003646) / Bacterial SH3 domain homologues,126,195,SMART,profile match
+a. Endolysin,vB_SauM-515A1,MN047438.1,QEA02953.1,209,Amidase-2,G3DSA:3.40.80.10 (IPR036505) / Peptidoglycan recognition protein-like,1,87,CATH-Gene3D,profile match
+a. Endolysin,vB_SauM-515A1,MN047438.1,QEA02953.1,209,SH3b,SM00287 (IPR003646) / Bacterial SH3 domain homologues,126,195,SMART,profile match
+a. Endolysin,vB_SauM-A,MN539736.1,MXZZTURQ_CDS_0228,209,Amidase-2,G3DSA:3.40.80.10 (IPR036505) / Peptidoglycan recognition protein-like,1,87,CATH-Gene3D,profile match
+a. Endolysin,vB_SauM-A,MN539736.1,MXZZTURQ_CDS_0228,209,SH3b,SM00287 (IPR003646) / Bacterial SH3 domain homologues,126,195,SMART,profile match
+a. Endolysin,vB_SauM-C,MN539737.1,UUCZPGRO_CDS_0232,209,Amidase-2,G3DSA:3.40.80.10 (IPR036505) / Peptidoglycan recognition protein-like,1,87,CATH-Gene3D,profile match
+a. Endolysin,vB_SauM-C,MN539737.1,UUCZPGRO_CDS_0232,209,SH3b,SM00287 (IPR003646) / Bacterial SH3 domain homologues,126,195,SMART,profile match
+a. Endolysin,vB_SauM-D,MN539738.1,HASYPYXV_CDS_0208,267,CHAP,PS50911 (IPR007921) / CHAP domain profile,29,160,PROSITE profiles,profile match
+a. Endolysin,vB_SauM-D,MN539738.1,HASYPYXV_CDS_0208,267,Amidase-2,G3DSA:3.40.80.10 (IPR036505) / Peptidoglycan recognition protein-like,189,267,CATH-Gene3D,profile match
+a. Endolysin,vB_SauM_LM12,MG721208.1,AUV56903.1,496,CHAP,PS50911 (IPR007921) / CHAP domain profile,29,160,PROSITE profiles,profile match
+a. Endolysin,vB_SauM_LM12,MG721208.1,AUV56903.1,496,Amidase-2,G3DSA:3.40.80.10 (IPR036505) / Peptidoglycan recognition protein-like,189,373,CATH-Gene3D,profile match
+a. Endolysin,vB_SauM_LM12,MG721208.1,AUV56903.1,496,SH3b,SM00287 (IPR003646) / Bacterial SH3 domain homologues,412,481,SMART,profile match
+a. Endolysin,vB_SauM_VL10,OP940114.1,WAX23249.1,248,CHAP,PS50911 (IPR007921) / CHAP domain profile,3,147,PROSITE profiles,profile match
+a. Endolysin,vB_SauM_VL10,OP940114.1,WAX23249.1,248,SH3b_P2,PF25606 (IPR057958) / SH3b_P2 domain,155,248,Pfam,profile match
+a. Endolysin,vB_SauP-436A1,MN150710.1,QEA03128.1,250,CHAP,PS50911 (IPR007921) / CHAP domain profile,4,134,PROSITE profiles,profile match
+a. Endolysin,vB_SauP-436A1,MN150710.1,QEA03128.1,250,SH3b,PF08460 (IPR003646) / Bacterial SH3 domain,164,229,Pfam,profile match
+a. Endolysin,vB_SauP-INT105,PZ019817.1,YDD34525.1,478,CHAP,PF05257 (IPR007921) / CHAP domain,353,444,Pfam,profile match
+b. Tail fibre / RBP,ISP,NC_047720.1,YP_009780102.1,458,Phi11-like tower,PF46058 / Phi11-like receptor-binding protein C-terminal tower domain,65,145,Pfam,profile match
+b. Tail fibre / RBP,ISP,NC_047720.1,YP_009780102.1,458,ORF68 C-terminal,"PF23624 (IPR057110) / ORF68-like, C-terminal domain",340,457,Pfam,profile match
+b. Tail fibre / RBP,K,NC_005880.2,YP_009041344.1,458,Phi11-like tower,PF46058 / Phi11-like receptor-binding protein C-terminal tower domain,65,145,Pfam,profile match
+b. Tail fibre / RBP,K,NC_005880.2,YP_009041344.1,458,ORF68 C-terminal,"PF23624 (IPR057110) / ORF68-like, C-terminal domain",340,457,Pfam,profile match
+b. Tail fibre / RBP,MCE-2014,KJ888149.1,AII26956.1,458,Phi11-like tower,PF46058 / Phi11-like receptor-binding protein C-terminal tower domain,64,145,Pfam,profile match
+b. Tail fibre / RBP,MCE-2014,KJ888149.1,AII26956.1,458,ORF68 C-terminal,"PF23624 (IPR057110) / ORF68-like, C-terminal domain",340,457,Pfam,profile match
+b. Tail fibre / RBP,Romulus,MW546077.1,QVD58913.1,454,Phi11-like tower,PF46058 / Phi11-like receptor-binding protein C-terminal tower domain,66,145,Pfam,profile match
+b. Tail fibre / RBP,Romulus,MW546077.1,QVD58913.1,454,ORF68 C-terminal,"PF23624 (IPR057110) / ORF68-like, C-terminal domain",342,452,Pfam,profile match
+b. Tail fibre / RBP,RuSa1,OQ434248.1,WEU67506.1,458,Phi11-like tower,PF46058 / Phi11-like receptor-binding protein C-terminal tower domain,65,144,Pfam,profile match
+b. Tail fibre / RBP,RuSa1,OQ434248.1,WEU67506.1,458,ORF68 C-terminal,"PF23624 (IPR057110) / ORF68-like, C-terminal domain",340,457,Pfam,profile match
+b. Tail fibre / RBP,phiIPLA-RODI,NC_028765.1,YP_009195944.1,458,Phi11-like tower,PF46058 / Phi11-like receptor-binding protein C-terminal tower domain,65,145,Pfam,profile match
+b. Tail fibre / RBP,phiIPLA-RODI,NC_028765.1,YP_009195944.1,458,ORF68 C-terminal,"PF23624 (IPR057110) / ORF68-like, C-terminal domain",340,457,Pfam,profile match
+b. Tail fibre / RBP,vB_SaS_GE1,OM030343.1,UPO38669.1,458,Phi11-like tower,PF46058 / Phi11-like receptor-binding protein C-terminal tower domain,65,145,Pfam,profile match
+b. Tail fibre / RBP,vB_SaS_GE1,OM030343.1,UPO38669.1,458,ORF68 C-terminal,"PF23624 (IPR057110) / ORF68-like, C-terminal domain",340,457,Pfam,profile match
+b. Tail fibre / RBP,vB_SauM-515A1,MN047438.1,QEA03005.1,458,Phi11-like tower,PF46058 / Phi11-like receptor-binding protein C-terminal tower domain,65,145,Pfam,profile match
+b. Tail fibre / RBP,vB_SauM-515A1,MN047438.1,QEA03005.1,458,ORF68 C-terminal,"PF23624 (IPR057110) / ORF68-like, C-terminal domain",340,457,Pfam,profile match
+b. Tail fibre / RBP,vB_SauM-A,MN539736.1,MXZZTURQ_CDS_0050,458,Phi11-like tower,PF46058 / Phi11-like receptor-binding protein C-terminal tower domain,65,145,Pfam,profile match
+b. Tail fibre / RBP,vB_SauM-A,MN539736.1,MXZZTURQ_CDS_0050,458,ORF68 C-terminal,"PF23624 (IPR057110) / ORF68-like, C-terminal domain",340,457,Pfam,profile match
+b. Tail fibre / RBP,vB_SauM-C,MN539737.1,UUCZPGRO_CDS_0050,458,Phi11-like tower,PF46058 / Phi11-like receptor-binding protein C-terminal tower domain,65,145,Pfam,profile match
+b. Tail fibre / RBP,vB_SauM-C,MN539737.1,UUCZPGRO_CDS_0050,458,ORF68 C-terminal,"PF23624 (IPR057110) / ORF68-like, C-terminal domain",340,457,Pfam,profile match
+b. Tail fibre / RBP,vB_SauM-D,MN539738.1,HASYPYXV_CDS_0149,458,Phi11-like tower,PF46058 / Phi11-like receptor-binding protein C-terminal tower domain,65,145,Pfam,profile match
+b. Tail fibre / RBP,vB_SauM-D,MN539738.1,HASYPYXV_CDS_0149,458,ORF68 C-terminal,"PF23624 (IPR057110) / ORF68-like, C-terminal domain",340,457,Pfam,profile match
+b. Tail fibre / RBP,vB_SauM_LM12,MG721208.1,AUV56907.1,458,Phi11-like tower,PF46058 / Phi11-like receptor-binding protein C-terminal tower domain,65,144,Pfam,profile match
+b. Tail fibre / RBP,vB_SauM_LM12,MG721208.1,AUV56907.1,458,ORF68 C-terminal,"PF23624 (IPR057110) / ORF68-like, C-terminal domain",340,457,Pfam,profile match
+b. Tail fibre / RBP,vB_SauM_VL10,OP940114.1,WAX23314.1,454,Phi11-like tower,PF46058 / Phi11-like receptor-binding protein C-terminal tower domain,64,145,Pfam,profile match
+b. Tail fibre / RBP,vB_SauM_VL10,OP940114.1,WAX23314.1,454,ORF68 C-terminal,"PF23624 (IPR057110) / ORF68-like, C-terminal domain",342,452,Pfam,profile match

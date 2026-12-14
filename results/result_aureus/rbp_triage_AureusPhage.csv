@@ -1,0 +1,14 @@
+Accession,Organism,N_RBP_Candidates,Largest_Carrier_aa,Has_Enzyme_Term,Has_Depol_Verdict,Needs_Pharokka,Trigger,Detail
+KJ888149.1,Staphylococcus phage MCE-2014,4,697,No,No,No,—,RBP annotation looks usable
+MG721208.1,Staphylococcus phage vB_SauM_LM12,3,458,No,No,No,—,RBP annotation looks usable
+MN047438.1,Staphylococcus phage vB_SauM-515A1,3,458,No,No,No,—,RBP annotation looks usable
+MN539736.1,Staphylococcus phage vB_SauM-A,3,458,No,No,No,—,RBP annotation looks usable
+MN539737.1,Staphylococcus phage vB_SauM-C,3,458,No,No,No,—,RBP annotation looks usable
+MN539738.1,Staphylococcus phage vB_SauM-D,3,458,No,No,No,—,RBP annotation looks usable
+MW546077.1,Staphylococcus phage Romulus,3,454,No,No,No,—,RBP annotation looks usable
+NC_005880.2,Staphylococcus phage K,3,458,No,No,No,—,RBP annotation looks usable
+NC_028765.1,Staphylococcus phage phiIPLA-RODI,3,458,No,No,No,—,RBP annotation looks usable
+NC_047720.1,Staphylococcus phage ISP,3,458,No,No,No,—,RBP annotation looks usable
+OM030343.1,Staphylococcus phage vB_SaS_GE1,3,458,No,No,No,—,RBP annotation looks usable
+OP940114.1,Staphylococcus phage vB_SauM_VL10,3,454,No,No,No,—,RBP annotation looks usable
+OQ434248.1,Staphylococcus phage RuSa1,3,458,No,No,No,—,RBP annotation looks usable

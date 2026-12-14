@@ -1,0 +1,16 @@
+Accession,Organism,Genome_Size_bp,CDS_Count,Has_Structural,Has_Lysis,Needs_Pharokka,Trigger,Detail
+KJ888149.1,Staphylococcus phage MCE-2014,141907,204,Yes,Yes,No,—,annotation looks complete
+MG721208.1,Staphylococcus phage vB_SauM_LM12,143652,227,Yes,Yes,No,—,annotation looks complete
+MN047438.1,Staphylococcus phage vB_SauM-515A1,148511,236,Yes,Yes,No,—,annotation looks complete
+MN150710.1,Staphylococcus phage vB_SauP-436A1,18028,21,Yes,Yes,No,—,annotation looks complete
+MN539736.1,Staphylococcus phage vB_SauM-A,139088,0,No,No,Yes,T1_no_CDS_large_genome,"139,088 bp but 0 CDS (biologically impossible)"
+MN539737.1,Staphylococcus phage vB_SauM-C,140086,0,No,No,Yes,T1_no_CDS_large_genome,"140,086 bp but 0 CDS (biologically impossible)"
+MN539738.1,Staphylococcus phage vB_SauM-D,139031,0,No,No,Yes,T1_no_CDS_large_genome,"139,031 bp but 0 CDS (biologically impossible)"
+MW546077.1,Staphylococcus phage Romulus,136651,185,Yes,Yes,No,—,annotation looks complete
+NC_005880.2,Staphylococcus phage K,148317,233,Yes,Yes,No,—,annotation looks complete
+NC_028765.1,Staphylococcus phage phiIPLA-RODI,142348,213,Yes,Yes,No,—,annotation looks complete
+NC_047720.1,Staphylococcus phage ISP,138339,215,No,No,Yes,T3_only_accessory,CDS present but no structural or lysis module (accessory-only)
+OM030343.1,Staphylococcus phage vB_SaS_GE1,138106,243,Yes,Yes,No,—,annotation looks complete
+OP940114.1,Staphylococcus phage vB_SauM_VL10,141746,193,Yes,Yes,No,—,annotation looks complete
+OQ434248.1,Staphylococcus phage RuSa1,141098,248,Yes,Yes,No,—,annotation looks complete
+PZ019817.1,Staphylococcus phage vB_SauP-INT105,17450,26,Yes,Yes,No,—,annotation looks complete

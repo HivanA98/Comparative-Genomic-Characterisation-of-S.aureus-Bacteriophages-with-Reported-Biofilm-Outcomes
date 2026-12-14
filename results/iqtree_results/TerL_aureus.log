@@ -1,0 +1,272 @@
+IQ-TREE version 3.1.4 for Windows 64-bit built Sep 10 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    DESKTOP-5EHBKLJ (AVX2, FMA3, 15 GB RAM)
+Command: C:\Bacteriophage\iqtree-3.1.4-Windows\bin\iqtree3.exe -s C:\Bacteriophage\Mafft\result_aureus\TerL_aligned_L-INS-i.fasta --prefix C:\Bacteriophage\Mafft\iqtree_results\TerL_aureus -B 1000 -alrt 1000 -T AUTO
+Seed:    949779 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Mon Dec 07 13:16:05 2026
+Kernel:  AVX+FMA - auto-detect threads (12 CPU cores detected)
+
+Reading alignment file C:\Bacteriophage\Mafft\result_aureus\TerL_aligned_L-INS-i.fasta ... Fasta format detected
+Reading fasta file: done in 0.0009176 secs
+Alignment most likely contains protein sequences
+Constructing alignment: done in 0.0010175 secs
+Alignment has 13 sequences with 608 columns, 218 distinct patterns
+31 parsimony-informative, 92 singleton sites, 485 constant sites
+                          Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 0.0001763 secs
+   1  KJ888149.1_MCE_2014        20.07%    passed    100.00%
+   2  MG721208.1_vB_SauM_LM12     0.49%    passed    100.00%
+   3  MN047438.1_vB_SauM_515A1   15.30%    passed    100.00%
+   4  MN539736.1_vB_SauM_A        0.49%    passed    100.00%
+   5  MN539737.1_vB_SauM_C        0.49%    passed    100.00%
+   6  MN539738.1_vB_SauM_D        0.49%    passed    100.00%
+   7  MW546077.1_Romulus         38.65%    passed     85.86%
+   8  NC_005880.2_K               0.49%    passed    100.00%
+   9  NC_028765.1_phiIPLA_RODI   20.07%    passed    100.00%
+  10  NC_047720.1_ISP             0.49%    passed    100.00%
+  11  OM030343.1_vB_SaS_GE1       0.49%    passed    100.00%
+  12  OP940114.1_vB_SauM_VL10    64.31%    passed     99.03%
+  13  OQ434248.1_RuSa1            0.49%    passed    100.00%
+WARNING: 1 sequences contain more than 50% gaps/ambiguity
+****  TOTAL                      12.49%  0 sequences failed composition chi2 test (p-value<5%; df=19)
+NOTE: NC_028765.1_phiIPLA_RODI is identical to KJ888149.1_MCE_2014 but kept for subsequent analysis
+NOTE: MN539736.1_vB_SauM_A is identical to MG721208.1_vB_SauM_LM12 but kept for subsequent analysis
+Checking for duplicate sequences: done in 0.0060529 secs
+Identifying sites to remove: done in 0.0002621 secs
+NOTE: 5 identical sequences (see below) will be ignored for subsequent analysis
+NOTE: MN539737.1_vB_SauM_C (identical to MG721208.1_vB_SauM_LM12) is ignored but added at the end
+NOTE: MN539738.1_vB_SauM_D (identical to MG721208.1_vB_SauM_LM12) is ignored but added at the end
+NOTE: NC_005880.2_K (identical to MG721208.1_vB_SauM_LM12) is ignored but added at the end
+NOTE: NC_047720.1_ISP (identical to MG721208.1_vB_SauM_LM12) is ignored but added at the end
+NOTE: OM030343.1_vB_SaS_GE1 (identical to MG721208.1_vB_SauM_LM12) is ignored but added at the end
+Alignment was printed to C:\Bacteriophage\Mafft\iqtree_results\TerL_aureus.uniqueseq.phy
+
+For your convenience alignment with unique sequences printed to C:\Bacteriophage\Mafft\iqtree_results\TerL_aureus.uniqueseq.phy
+
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.004 seconds
+Measuring multi-threading efficiency up to 12 CPU cores
+Increase to 10 rounds for branch lengths
+2242 trees examined
+Threads: 1 / Time: 12.002 sec / Speedup: 1.000 / Efficiency: 100% / LogL: -2493
+Threads: 2 / Time: 9.090 sec / Speedup: 1.320 / Efficiency: 66% / LogL: -2493
+Threads: 3 / Time: 4.931 sec / Speedup: 2.434 / Efficiency: 81% / LogL: -2493
+Threads: 4 / Time: 5.056 sec / Speedup: 2.374 / Efficiency: 59% / LogL: -2493
+Threads: 5 / Time: 4.305 sec / Speedup: 2.788 / Efficiency: 56% / LogL: -2493
+Threads: 6 / Time: 4.402 sec / Speedup: 2.726 / Efficiency: 45% / LogL: -2493
+Determining AUTO threadcount: done in 39.809 secs using 257.9% CPU
+BEST NUMBER OF THREADS: 5
+
+Perform fast likelihood tree search using LG+I+G model...
+Estimate model parameters (epsilon = 5.000)
+Perform nearest neighbor interchange...
+Estimate model parameters (epsilon = 1.000)
+1. Initial log-likelihood: -2415.118
+Optimal log-likelihood: -2415.093
+Proportion of invariable sites: 0.404
+Gamma shape alpha: 998.497
+Parameters optimization took 1 rounds (0.009 sec)
+Time for fast ML tree search: 0.034 seconds
+
+NOTE: ModelFinder requires 3 MB RAM!
+ModelFinder will test up to 1232 protein models (sample size: 608 epsilon: 0.100) ...
+Akaike Information Criterion:           RTREV+F+G4
+Corrected Akaike Information Criterion: RTREV+F+G4
+Bayesian Information Criterion:         Q.YEAST
+Best-fit model: Q.YEAST chosen according to BIC
+
+All model information printed to C:\Bacteriophage\Mafft\iqtree_results\TerL_aureus.model.gz
+CPU time for ModelFinder: 109.359 seconds (0h:1m:49s)
+Wall-clock time for ModelFinder: 41.290 seconds (0h:0m:41s)
+Generating 1000 samples for ultrafast bootstrap (seed: 949779)...
+
+NOTE: 1 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -2422.208
+Optimal log-likelihood: -2415.838
+Parameters optimization took 1 rounds (0.004 sec)
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 0.001744 secs using 895.9% CPU
+Computing ML distances took 0.008629 sec (of wall-clock time) 0.062500 sec (of CPU time)
+Setting up auxiliary I and S matrices: done in 0.0002853 secs
+Constructing RapidNJ tree: done in 0.0002697 secs
+Computing RapidNJ tree took 0.004471 sec (of wall-clock time) 0.000000 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -2415.837
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 0.027 second
+Computing log-likelihood of 82 initial trees ... 0.027 seconds
+Current best score: -2415.837
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -2415.837
+UPDATE BEST LOG-LIKELIHOOD: -2415.831
+Iteration 10 / LogL: -2416.609 / Time: 0h:0m:41s
+UPDATE BEST LOG-LIKELIHOOD: -2415.831
+Iteration 20 / LogL: -2415.831 / Time: 0h:0m:41s
+Finish initializing candidate tree set (5)
+Current best tree score: -2415.831 / CPU time: 0.132
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+UPDATE BEST LOG-LIKELIHOOD: -2415.831
+UPDATE BEST LOG-LIKELIHOOD: -2415.831
+Iteration 30 / LogL: -2415.831 / Time: 0h:0m:41s (0h:0m:0s left)
+UPDATE BEST LOG-LIKELIHOOD: -2415.831
+Iteration 40 / LogL: -2415.852 / Time: 0h:0m:41s (0h:0m:0s left)
+Iteration 50 / LogL: -2415.853 / Time: 0h:0m:41s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -2423.772
+Iteration 60 / LogL: -2417.349 / Time: 0h:0m:41s (0h:0m:0s left)
+Iteration 70 / LogL: -2415.831 / Time: 0h:0m:41s (0h:0m:0s left)
+Iteration 80 / LogL: -2417.349 / Time: 0h:0m:42s (0h:0m:0s left)
+Iteration 90 / LogL: -2415.831 / Time: 0h:0m:42s (0h:0m:0s left)
+Iteration 100 / LogL: -2415.831 / Time: 0h:0m:42s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -2424.598
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.987
+NOTE: UFBoot does not converge, continue at least 100 more iterations
+Iteration 110 / LogL: -2415.831 / Time: 0h:0m:42s (0h:0m:0s left)
+Iteration 120 / LogL: -2415.831 / Time: 0h:0m:42s (0h:0m:0s left)
+Iteration 130 / LogL: -2415.831 / Time: 0h:0m:42s (0h:0m:0s left)
+Iteration 140 / LogL: -2416.880 / Time: 0h:0m:42s (0h:0m:0s left)
+Iteration 150 / LogL: -2415.831 / Time: 0h:0m:42s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -2424.598
+Iteration 160 / LogL: -2415.831 / Time: 0h:0m:42s (0h:0m:0s left)
+Iteration 170 / LogL: -2415.831 / Time: 0h:0m:42s (0h:0m:0s left)
+Iteration 180 / LogL: -2415.831 / Time: 0h:0m:42s (0h:0m:0s left)
+Iteration 190 / LogL: -2415.831 / Time: 0h:0m:43s (0h:0m:0s left)
+Iteration 200 / LogL: -2415.833 / Time: 0h:0m:43s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -2424.598
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.977
+NOTE: UFBoot does not converge, continue at least 100 more iterations
+Iteration 210 / LogL: -2415.831 / Time: 0h:0m:43s (0h:0m:0s left)
+Iteration 220 / LogL: -2415.831 / Time: 0h:0m:43s (0h:0m:0s left)
+Iteration 230 / LogL: -2415.831 / Time: 0h:0m:43s (0h:0m:0s left)
+Iteration 240 / LogL: -2415.831 / Time: 0h:0m:43s (0h:0m:0s left)
+Iteration 250 / LogL: -2415.831 / Time: 0h:0m:43s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -2424.598
+Iteration 260 / LogL: -2415.833 / Time: 0h:0m:43s (0h:0m:0s left)
+Iteration 270 / LogL: -2415.831 / Time: 0h:0m:43s (0h:0m:0s left)
+Iteration 280 / LogL: -2415.831 / Time: 0h:0m:43s (0h:0m:0s left)
+Iteration 290 / LogL: -2415.831 / Time: 0h:0m:43s (0h:0m:0s left)
+Iteration 300 / LogL: -2415.831 / Time: 0h:0m:44s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -2424.598
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.968
+NOTE: UFBoot does not converge, continue at least 100 more iterations
+Iteration 310 / LogL: -2415.831 / Time: 0h:0m:44s (0h:0m:0s left)
+Iteration 320 / LogL: -2415.831 / Time: 0h:0m:44s (0h:0m:0s left)
+Iteration 330 / LogL: -2415.831 / Time: 0h:0m:44s (0h:0m:0s left)
+Iteration 340 / LogL: -2415.831 / Time: 0h:0m:44s (0h:0m:0s left)
+Iteration 350 / LogL: -2415.833 / Time: 0h:0m:44s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -2424.598
+Iteration 360 / LogL: -2415.852 / Time: 0h:0m:44s (0h:0m:0s left)
+Iteration 370 / LogL: -2415.831 / Time: 0h:0m:44s (0h:0m:0s left)
+Iteration 380 / LogL: -2416.579 / Time: 0h:0m:44s (0h:0m:0s left)
+Iteration 390 / LogL: -2415.831 / Time: 0h:0m:44s (0h:0m:0s left)
+Iteration 400 / LogL: -2415.831 / Time: 0h:0m:45s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -2424.598
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.985
+NOTE: UFBoot does not converge, continue at least 100 more iterations
+Iteration 410 / LogL: -2415.831 / Time: 0h:0m:45s (0h:0m:0s left)
+Iteration 420 / LogL: -2415.831 / Time: 0h:0m:45s (0h:0m:0s left)
+Iteration 430 / LogL: -2415.831 / Time: 0h:0m:45s (0h:0m:0s left)
+Iteration 440 / LogL: -2415.831 / Time: 0h:0m:45s (0h:0m:0s left)
+Iteration 450 / LogL: -2417.349 / Time: 0h:0m:45s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -2424.598
+Iteration 460 / LogL: -2415.831 / Time: 0h:0m:45s (0h:0m:0s left)
+Iteration 470 / LogL: -2415.831 / Time: 0h:0m:45s (0h:0m:0s left)
+Iteration 480 / LogL: -2415.833 / Time: 0h:0m:45s (0h:0m:0s left)
+Iteration 490 / LogL: -2415.831 / Time: 0h:0m:45s (0h:0m:0s left)
+Iteration 500 / LogL: -2415.831 / Time: 0h:0m:45s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -2424.598
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.986
+NOTE: UFBoot does not converge, continue at least 100 more iterations
+Iteration 510 / LogL: -2415.831 / Time: 0h:0m:46s (0h:0m:0s left)
+Iteration 520 / LogL: -2423.733 / Time: 0h:0m:46s (0h:0m:0s left)
+Iteration 530 / LogL: -2415.833 / Time: 0h:0m:46s (0h:0m:0s left)
+Iteration 540 / LogL: -2415.835 / Time: 0h:0m:46s (0h:0m:0s left)
+Iteration 550 / LogL: -2415.831 / Time: 0h:0m:46s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -2424.598
+Iteration 560 / LogL: -2415.831 / Time: 0h:0m:46s (0h:0m:0s left)
+Iteration 570 / LogL: -2415.833 / Time: 0h:0m:46s (0h:0m:0s left)
+Iteration 580 / LogL: -2417.349 / Time: 0h:0m:46s (0h:0m:0s left)
+Iteration 590 / LogL: -2415.831 / Time: 0h:0m:46s (0h:0m:0s left)
+Iteration 600 / LogL: -2415.831 / Time: 0h:0m:46s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -2424.598
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.978
+NOTE: UFBoot does not converge, continue at least 100 more iterations
+Iteration 610 / LogL: -2415.835 / Time: 0h:0m:47s (0h:0m:0s left)
+Iteration 620 / LogL: -2415.831 / Time: 0h:0m:47s (0h:0m:0s left)
+Iteration 630 / LogL: -2415.831 / Time: 0h:0m:47s (0h:0m:0s left)
+Iteration 640 / LogL: -2423.733 / Time: 0h:0m:47s (0h:0m:0s left)
+Iteration 650 / LogL: -2415.831 / Time: 0h:0m:47s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -2424.598
+Iteration 660 / LogL: -2415.831 / Time: 0h:0m:47s (0h:0m:0s left)
+Iteration 670 / LogL: -2415.831 / Time: 0h:0m:47s (0h:0m:0s left)
+Iteration 680 / LogL: -2415.831 / Time: 0h:0m:47s (0h:0m:0s left)
+Iteration 690 / LogL: -2415.852 / Time: 0h:0m:47s (0h:0m:0s left)
+Iteration 700 / LogL: -2530.807 / Time: 0h:0m:48s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -2424.598
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.970
+NOTE: UFBoot does not converge, continue at least 100 more iterations
+Iteration 710 / LogL: -2415.831 / Time: 0h:0m:48s (0h:0m:0s left)
+Iteration 720 / LogL: -2415.831 / Time: 0h:0m:48s (0h:0m:0s left)
+Iteration 730 / LogL: -2415.833 / Time: 0h:0m:48s (0h:0m:0s left)
+Iteration 740 / LogL: -2415.853 / Time: 0h:0m:48s (0h:0m:0s left)
+Iteration 750 / LogL: -2423.733 / Time: 0h:0m:48s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -2424.598
+Iteration 760 / LogL: -2415.834 / Time: 0h:0m:48s (0h:0m:0s left)
+Iteration 770 / LogL: -2415.853 / Time: 0h:0m:48s (0h:0m:0s left)
+Iteration 780 / LogL: -2415.832 / Time: 0h:0m:48s (0h:0m:0s left)
+Iteration 790 / LogL: -2415.831 / Time: 0h:0m:49s (0h:0m:0s left)
+Iteration 800 / LogL: -2415.831 / Time: 0h:0m:49s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -2424.598
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.994
+TREE SEARCH COMPLETED AFTER 800 ITERATIONS / Time: 0h:0m:49s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -2415.831
+Optimal log-likelihood: -2415.831
+Parameters optimization took 1 rounds (0.003 sec)
+BEST SCORE FOUND : -2415.831
+
+Testing tree branches by SH-like aLRT with 1000 replicates...
+0.021 sec.
+Creating bootstrap support values...
+Split supports printed to NEXUS file C:\Bacteriophage\Mafft\iqtree_results\TerL_aureus.splits.nex
+Total tree length: 0.426
+
+Total number of iterations: 800
+CPU time used for tree search: 31.016 sec (0h:0m:31s)
+Wall-clock time used for tree search: 7.772 sec (0h:0m:7s)
+Total CPU time used: 140.953 sec (0h:2m:20s)
+Total wall-clock time used: 49.232 sec (0h:0m:49s)
+
+Computing bootstrap consensus tree...
+Reading input file C:\Bacteriophage\Mafft\iqtree_results\TerL_aureus.splits.nex...
+8 taxa and 55 splits.
+Consensus tree written to C:\Bacteriophage\Mafft\iqtree_results\TerL_aureus.contree
+Reading input trees file C:\Bacteriophage\Mafft\iqtree_results\TerL_aureus.contree
+Log-likelihood of consensus tree: -2415.839
+
+Analysis results written to: 
+  IQ-TREE report:                C:\Bacteriophage\Mafft\iqtree_results\TerL_aureus.iqtree
+  Maximum-likelihood tree:       C:\Bacteriophage\Mafft\iqtree_results\TerL_aureus.treefile
+  Likelihood distances:          C:\Bacteriophage\Mafft\iqtree_results\TerL_aureus.mldist
+
+Ultrafast bootstrap approximation results written to:
+  Split support values:          C:\Bacteriophage\Mafft\iqtree_results\TerL_aureus.splits.nex
+  Consensus tree:                C:\Bacteriophage\Mafft\iqtree_results\TerL_aureus.contree
+  Screen log file:               C:\Bacteriophage\Mafft\iqtree_results\TerL_aureus.log
+
+Date and Time: Mon Dec 07 13:16:55 2026

@@ -1,0 +1,29 @@
+# phage characterization run manifest
+# script,S4_endolysin_extractor.py v3.0.0 [four-source]
+# profile,staphylococcus_aureus
+# phagecore,3.0.0 (phase-2-multihost)
+# python,3.10.9
+# biopython,1.88
+# pandas,2.3.3
+# platform,Windows-10-10.0.26300-SP0
+# run_utc,2026-12-07T06:31:16+00:00
+# selected,15
+# unique_sequences,10
+# genomes_without_endolysin,0
+
+source_file,status,accession,organism,seq_len,n_cds,seq_md5,message
+Input\AureusPhage\KJ888149_Staphylococcus_phage_MCE-2014\deposited\KJ888149_Staphylococcus_phage_MCE-2014.gb,ok,KJ888149.1,Staphylococcus phage MCE-2014,141907,210,8afdd16a7e48761966b9e7001e01fa2a,
+Input\AureusPhage\MG721208_Staphylococcus_phage_vB_SauM_LM12\deposited\MG721208_Staphylococcus_phage_vB_SauM_LM12.gb,ok,MG721208.1,Staphylococcus phage vB_SauM_LM12,143652,228,01ab231354f7a928ca68213c236afd8b,
+Input\AureusPhage\MN047438_Staphylococcus_phage_vB_SauM_515A1\deposited\MN047438_Staphylococcus_phage_vB_SauM_515A1.gb,ok,MN047438.1,Staphylococcus phage vB_SauM-515A1,148511,236,c85cf65dfb3b34844b8fc2c7c0298972,
+Input\AureusPhage\MN150710_Staphylococcus_phage_vB_SauP_436A1\deposited\MN150710_Staphylococcus_phage_vB_SauP_436A1.gb,ok,MN150710.1,Staphylococcus phage vB_SauP-436A1,18028,22,d93430debb1eab13a7de5993b397a9c6,
+Input\AureusPhage\MN539736_Staphylococcus_phage_vB_SauM_A\deposited\MN539736_Staphylococcus_phage_vB_SauM_A.gb,ok,MN539736.1,Staphylococcus phage vB_SauM-A,139088,192,ac3ae1dcc0ceddab991f64f77627d4e3,
+Input\AureusPhage\MN539737_Staphylococcus_phage_vB_SauM_C\deposited\MN539737_Staphylococcus_phage_vB_SauM_C.gb,ok,MN539737.1,Staphylococcus phage vB_SauM-C,140086,192,2d64024e61c70a49d45d335b7a7486e5,
+Input\AureusPhage\MN539738_Staphylococcus_phage_vB_SauM_D\deposited\MN539738_Staphylococcus_phage_vB_SauM_D.gb,ok,MN539738.1,Staphylococcus phage vB_SauM-D,139031,192,33586691180d445a84075d5be2177841,
+Input\AureusPhage\MW546077_Staphylococcus_phage_Romulus\deposited\MW546077_Staphylococcus_phage_Romulus.gb,ok,MW546077.1,Staphylococcus phage Romulus,136651,186,796071e01ac68fc03ee68c6c0d639f57,
+Input\AureusPhage\NC_005880_Staphylococcus_phage_K\deposited\NC_005880_Staphylococcus_phage_K.gb,ok,NC_005880.2,Staphylococcus phage K,148317,236,ae862ea3c4a0dacd0767cf4369c5dc53,
+Input\AureusPhage\NC_028765_Staphylococcus_phage_phiIPLA_RODI\deposited\NC_028765_Staphylococcus_phage_phiIPLA_RODI.gb,ok,NC_028765.1,Staphylococcus phage phiIPLA-RODI,142348,214,65bd9115ebeb8d57183b344734e460e3,
+Input\AureusPhage\NC_047720_Staphylococcus_phage_ISP\deposited\NC_047720_Staphylococcus_phage_ISP.gb,ok,NC_047720.1,Staphylococcus phage ISP,138339,216,7737041b768a8ef6499949744f31fb53,
+Input\AureusPhage\OM030343_Staphylococcus_phage_vB_SaS_GE1\deposited\OM030343_Staphylococcus_phage_vB_SaS_GE1.gb,ok,OM030343.1,Staphylococcus phage vB_SaS_GE1,138106,243,cb343ccdf663a5fe6890f7cea9775ed6,
+Input\AureusPhage\OP940114_Staphylococcus_phage_vB_SauM_VL10\deposited\OP940114_Staphylococcus_phage_vB_SauM_VL10.gb,ok,OP940114.1,Staphylococcus phage vB_SauM_VL10,141746,193,ec9f9cd48ac48ca8721cf8cd0dae0d6d,
+Input\AureusPhage\OQ434248_Staphylococcus_phage_RuSa1\deposited\OQ434248_Staphylococcus_phage_RuSa1.gb,ok,OQ434248.1,Staphylococcus phage RuSa1,141098,248,873e4c33f7d10c97ec12011d417efef0,
+Input\AureusPhage\PZ019817_Staphylococcus_phage_vB_SauP_INT105\deposited\PZ019817_Staphylococcus_phage_vB_SauP_INT105.gb,ok,PZ019817.1,Staphylococcus phage vB_SauP-INT105,17450,26,cc24c523d1e15e663d3429924b792de0,

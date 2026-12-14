@@ -1,0 +1,58 @@
+Phage,Accession,tRNA_Type,Anticodon_Seq,Anticodon_Source,Decoded_Codon,Amino_Acid,Synonymous_Family_Size,Host_RSCU,Is_Rare_in_Host,Coverage_Note
+Staphylococcus phage MCE-2014,KJ888149.1,Asp,GTC,de-novo tRNAscan-SE (S6),GAC,Asp,2,0.4318,Yes,generic wobble decoding from de-novo anticodon
+Staphylococcus phage MCE-2014,KJ888149.1,Asp,GTC,de-novo tRNAscan-SE (S6),GAT,Asp,2,1.5682,No,generic wobble decoding from de-novo anticodon
+Staphylococcus phage MCE-2014,KJ888149.1,Phe,GAA,de-novo tRNAscan-SE (S6),TTC,Phe,2,0.5341,No,generic wobble decoding from de-novo anticodon
+Staphylococcus phage MCE-2014,KJ888149.1,Phe,GAA,de-novo tRNAscan-SE (S6),TTT,Phe,2,1.4659,No,generic wobble decoding from de-novo anticodon
+Staphylococcus phage MCE-2014,KJ888149.1,Ile2,CAT,de-novo tRNAscan-SE (S6),ATA,Ile,3,0.657,No,"Ile2-CAT: lysidine(k2C) modification re-codes C34 to read ATA (Ile), not ATG"
+Staphylococcus phage vB_SauM_LM12,MG721208.1,Asp,GTC,de-novo tRNAscan-SE (S6),GAC,Asp,2,0.4318,Yes,generic wobble decoding from de-novo anticodon
+Staphylococcus phage vB_SauM_LM12,MG721208.1,Asp,GTC,de-novo tRNAscan-SE (S6),GAT,Asp,2,1.5682,No,generic wobble decoding from de-novo anticodon
+Staphylococcus phage vB_SauM_LM12,MG721208.1,Phe,GAA,de-novo tRNAscan-SE (S6),TTC,Phe,2,0.5341,No,generic wobble decoding from de-novo anticodon
+Staphylococcus phage vB_SauM_LM12,MG721208.1,Phe,GAA,de-novo tRNAscan-SE (S6),TTT,Phe,2,1.4659,No,generic wobble decoding from de-novo anticodon
+Staphylococcus phage vB_SauM_LM12,MG721208.1,Ile2,CAT,de-novo tRNAscan-SE (S6),ATA,Ile,3,0.657,No,"Ile2-CAT: lysidine(k2C) modification re-codes C34 to read ATA (Ile), not ATG"
+Staphylococcus phage vB_SauM-515A1,MN047438.1,Asp,GTC,de-novo tRNAscan-SE (S6),GAC,Asp,2,0.4318,Yes,generic wobble decoding from de-novo anticodon
+Staphylococcus phage vB_SauM-515A1,MN047438.1,Asp,GTC,de-novo tRNAscan-SE (S6),GAT,Asp,2,1.5682,No,generic wobble decoding from de-novo anticodon
+Staphylococcus phage vB_SauM-515A1,MN047438.1,Phe,GAA,de-novo tRNAscan-SE (S6),TTC,Phe,2,0.5341,No,generic wobble decoding from de-novo anticodon
+Staphylococcus phage vB_SauM-515A1,MN047438.1,Phe,GAA,de-novo tRNAscan-SE (S6),TTT,Phe,2,1.4659,No,generic wobble decoding from de-novo anticodon
+Staphylococcus phage vB_SauM-515A1,MN047438.1,Ile2,CAT,de-novo tRNAscan-SE (S6),ATA,Ile,3,0.657,No,"Ile2-CAT: lysidine(k2C) modification re-codes C34 to read ATA (Ile), not ATG"
+Staphylococcus phage vB_SauM-A,MN539736.1,Asp,GTC,de-novo tRNAscan-SE (S6),GAC,Asp,2,0.4318,Yes,generic wobble decoding from de-novo anticodon
+Staphylococcus phage vB_SauM-A,MN539736.1,Asp,GTC,de-novo tRNAscan-SE (S6),GAT,Asp,2,1.5682,No,generic wobble decoding from de-novo anticodon
+Staphylococcus phage vB_SauM-A,MN539736.1,Phe,GAA,de-novo tRNAscan-SE (S6),TTC,Phe,2,0.5341,No,generic wobble decoding from de-novo anticodon
+Staphylococcus phage vB_SauM-A,MN539736.1,Phe,GAA,de-novo tRNAscan-SE (S6),TTT,Phe,2,1.4659,No,generic wobble decoding from de-novo anticodon
+Staphylococcus phage vB_SauM-A,MN539736.1,Ile2,CAT,de-novo tRNAscan-SE (S6),ATA,Ile,3,0.657,No,"Ile2-CAT: lysidine(k2C) modification re-codes C34 to read ATA (Ile), not ATG"
+Staphylococcus phage vB_SauM-C,MN539737.1,Asp,GTC,de-novo tRNAscan-SE (S6),GAC,Asp,2,0.4318,Yes,generic wobble decoding from de-novo anticodon
+Staphylococcus phage vB_SauM-C,MN539737.1,Asp,GTC,de-novo tRNAscan-SE (S6),GAT,Asp,2,1.5682,No,generic wobble decoding from de-novo anticodon
+Staphylococcus phage vB_SauM-C,MN539737.1,Phe,GAA,de-novo tRNAscan-SE (S6),TTC,Phe,2,0.5341,No,generic wobble decoding from de-novo anticodon
+Staphylococcus phage vB_SauM-C,MN539737.1,Phe,GAA,de-novo tRNAscan-SE (S6),TTT,Phe,2,1.4659,No,generic wobble decoding from de-novo anticodon
+Staphylococcus phage vB_SauM-C,MN539737.1,Ile2,CAT,de-novo tRNAscan-SE (S6),ATA,Ile,3,0.657,No,"Ile2-CAT: lysidine(k2C) modification re-codes C34 to read ATA (Ile), not ATG"
+Staphylococcus phage vB_SauM-D,MN539738.1,Ile2,CAT,de-novo tRNAscan-SE (S6),ATA,Ile,3,0.657,No,"Ile2-CAT: lysidine(k2C) modification re-codes C34 to read ATA (Ile), not ATG"
+Staphylococcus phage vB_SauM-D,MN539738.1,Asp,GTC,de-novo tRNAscan-SE (S6),GAC,Asp,2,0.4318,Yes,generic wobble decoding from de-novo anticodon
+Staphylococcus phage vB_SauM-D,MN539738.1,Asp,GTC,de-novo tRNAscan-SE (S6),GAT,Asp,2,1.5682,No,generic wobble decoding from de-novo anticodon
+Staphylococcus phage vB_SauM-D,MN539738.1,Phe,GAA,de-novo tRNAscan-SE (S6),TTC,Phe,2,0.5341,No,generic wobble decoding from de-novo anticodon
+Staphylococcus phage vB_SauM-D,MN539738.1,Phe,GAA,de-novo tRNAscan-SE (S6),TTT,Phe,2,1.4659,No,generic wobble decoding from de-novo anticodon
+Staphylococcus phage Romulus,MW546077.1,Ser,GCT,de-novo tRNAscan-SE (S6),AGC,Ser,6,0.5127,No,generic wobble decoding from de-novo anticodon
+Staphylococcus phage Romulus,MW546077.1,Ser,GCT,de-novo tRNAscan-SE (S6),AGT,Ser,6,1.655,No,generic wobble decoding from de-novo anticodon
+Staphylococcus phage K,NC_005880.2,Asp,GTC,de-novo tRNAscan-SE (S6),GAC,Asp,2,0.4318,Yes,generic wobble decoding from de-novo anticodon
+Staphylococcus phage K,NC_005880.2,Asp,GTC,de-novo tRNAscan-SE (S6),GAT,Asp,2,1.5682,No,generic wobble decoding from de-novo anticodon
+Staphylococcus phage K,NC_005880.2,Phe,GAA,de-novo tRNAscan-SE (S6),TTC,Phe,2,0.5341,No,generic wobble decoding from de-novo anticodon
+Staphylococcus phage K,NC_005880.2,Phe,GAA,de-novo tRNAscan-SE (S6),TTT,Phe,2,1.4659,No,generic wobble decoding from de-novo anticodon
+Staphylococcus phage K,NC_005880.2,Ile2,CAT,de-novo tRNAscan-SE (S6),ATA,Ile,3,0.657,No,"Ile2-CAT: lysidine(k2C) modification re-codes C34 to read ATA (Ile), not ATG"
+Staphylococcus phage phiIPLA-RODI,NC_028765.1,Asp,GTC,de-novo tRNAscan-SE (S6),GAC,Asp,2,0.4318,Yes,generic wobble decoding from de-novo anticodon
+Staphylococcus phage phiIPLA-RODI,NC_028765.1,Asp,GTC,de-novo tRNAscan-SE (S6),GAT,Asp,2,1.5682,No,generic wobble decoding from de-novo anticodon
+Staphylococcus phage phiIPLA-RODI,NC_028765.1,Phe,GAA,de-novo tRNAscan-SE (S6),TTC,Phe,2,0.5341,No,generic wobble decoding from de-novo anticodon
+Staphylococcus phage phiIPLA-RODI,NC_028765.1,Phe,GAA,de-novo tRNAscan-SE (S6),TTT,Phe,2,1.4659,No,generic wobble decoding from de-novo anticodon
+Staphylococcus phage phiIPLA-RODI,NC_028765.1,Ile2,CAT,de-novo tRNAscan-SE (S6),ATA,Ile,3,0.657,No,"Ile2-CAT: lysidine(k2C) modification re-codes C34 to read ATA (Ile), not ATG"
+Staphylococcus phage ISP,NC_047720.1,Asp,GTC,de-novo tRNAscan-SE (S6),GAC,Asp,2,0.4318,Yes,generic wobble decoding from de-novo anticodon
+Staphylococcus phage ISP,NC_047720.1,Asp,GTC,de-novo tRNAscan-SE (S6),GAT,Asp,2,1.5682,No,generic wobble decoding from de-novo anticodon
+Staphylococcus phage ISP,NC_047720.1,Phe,GAA,de-novo tRNAscan-SE (S6),TTC,Phe,2,0.5341,No,generic wobble decoding from de-novo anticodon
+Staphylococcus phage ISP,NC_047720.1,Phe,GAA,de-novo tRNAscan-SE (S6),TTT,Phe,2,1.4659,No,generic wobble decoding from de-novo anticodon
+Staphylococcus phage ISP,NC_047720.1,Ile2,CAT,de-novo tRNAscan-SE (S6),ATA,Ile,3,0.657,No,"Ile2-CAT: lysidine(k2C) modification re-codes C34 to read ATA (Ile), not ATG"
+Staphylococcus phage vB_SaS_GE1,OM030343.1,Asp,GTC,de-novo tRNAscan-SE (S6),GAC,Asp,2,0.4318,Yes,generic wobble decoding from de-novo anticodon
+Staphylococcus phage vB_SaS_GE1,OM030343.1,Asp,GTC,de-novo tRNAscan-SE (S6),GAT,Asp,2,1.5682,No,generic wobble decoding from de-novo anticodon
+Staphylococcus phage vB_SaS_GE1,OM030343.1,Phe,GAA,de-novo tRNAscan-SE (S6),TTC,Phe,2,0.5341,No,generic wobble decoding from de-novo anticodon
+Staphylococcus phage vB_SaS_GE1,OM030343.1,Phe,GAA,de-novo tRNAscan-SE (S6),TTT,Phe,2,1.4659,No,generic wobble decoding from de-novo anticodon
+Staphylococcus phage vB_SaS_GE1,OM030343.1,Ile2,CAT,de-novo tRNAscan-SE (S6),ATA,Ile,3,0.657,No,"Ile2-CAT: lysidine(k2C) modification re-codes C34 to read ATA (Ile), not ATG"
+Staphylococcus phage RuSa1,OQ434248.1,Asp,GTC,de-novo tRNAscan-SE (S6),GAC,Asp,2,0.4318,Yes,generic wobble decoding from de-novo anticodon
+Staphylococcus phage RuSa1,OQ434248.1,Asp,GTC,de-novo tRNAscan-SE (S6),GAT,Asp,2,1.5682,No,generic wobble decoding from de-novo anticodon
+Staphylococcus phage RuSa1,OQ434248.1,Phe,GAA,de-novo tRNAscan-SE (S6),TTC,Phe,2,0.5341,No,generic wobble decoding from de-novo anticodon
+Staphylococcus phage RuSa1,OQ434248.1,Phe,GAA,de-novo tRNAscan-SE (S6),TTT,Phe,2,1.4659,No,generic wobble decoding from de-novo anticodon
+Staphylococcus phage RuSa1,OQ434248.1,Ile2,CAT,de-novo tRNAscan-SE (S6),ATA,Ile,3,0.657,No,"Ile2-CAT: lysidine(k2C) modification re-codes C34 to read ATA (Ile), not ATG"

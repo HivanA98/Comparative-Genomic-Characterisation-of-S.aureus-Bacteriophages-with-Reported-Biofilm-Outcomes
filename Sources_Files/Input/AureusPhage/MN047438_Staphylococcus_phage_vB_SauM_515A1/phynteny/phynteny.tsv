@@ -1,0 +1,277 @@
+ID	start	end	strand	phrog_id	phrog_category	phynteny_category	phynteny_score	phynteny_confidence	phage
+MN047438.1_0	84	180	-	No_PHROG	unknown function	head and packaging	1.0441	0.1598	MN047438.1
+MN047438.1_1	273	381	+	No_PHROG	unknown function	DNA, RNA and nucleotide metabolism	1.3349	0.1799	MN047438.1
+MN047438.1_2	485	785	+	654	unknown function	DNA, RNA and nucleotide metabolism	3.4300	0.2122	MN047438.1
+MN047438.1_3	800	986	+	3204	unknown function	moron, auxiliary metabolic gene and host takeover	7.9753	0.3519	MN047438.1
+MN047438.1_4	1092	1383	+	654	unknown function	integration and excision	2.1265	0.2008	MN047438.1
+MN047438.1_5	1382	1670	+	654	unknown function	DNA, RNA and nucleotide metabolism	2.2972	0.2102	MN047438.1
+MN047438.1_6	1669	1963	+	654	unknown function	DNA, RNA and nucleotide metabolism	2.1654	0.2102	MN047438.1
+MN047438.1_7	1966	2224	+	1099	DNA, RNA and nucleotide metabolism	NA	NA	NA	MN047438.1
+MN047438.1_8	2301	2541	+	1099	DNA, RNA and nucleotide metabolism	NA	NA	NA	MN047438.1
+MN047438.1_9	2551	2899	+	3522	unknown function	DNA, RNA and nucleotide metabolism	1.6050	0.1867	MN047438.1
+MN047438.1_10	3107	3446	-	3077	unknown function	DNA, RNA and nucleotide metabolism	1.2345	0.2370	MN047438.1
+MN047438.1_11	3424	3583	+	No_PHROG	unknown function	moron, auxiliary metabolic gene and host takeover	5.4258	0.2952	MN047438.1
+MN047438.1_12	3596	3710	-	No_PHROG	unknown function	DNA, RNA and nucleotide metabolism	1.3390	0.1998	MN047438.1
+MN047438.1_13	3756	4065	+	2601	unknown function	DNA, RNA and nucleotide metabolism	2.5890	0.1892	MN047438.1
+MN047438.1_14	4083	4218	-	No_PHROG	unknown function	DNA, RNA and nucleotide metabolism	1.3250	0.1567	MN047438.1
+MN047438.1_15	4270	4555	+	3164	unknown function	DNA, RNA and nucleotide metabolism	2.1526	0.1874	MN047438.1
+MN047438.1_16	4629	4821	+	3388	other	NA	NA	NA	MN047438.1
+MN047438.1_17	4807	4903	+	No_PHROG	unknown function	moron, auxiliary metabolic gene and host takeover	3.7229	0.1762	MN047438.1
+MN047438.1_18	4929	5070	+	No_PHROG	unknown function	DNA, RNA and nucleotide metabolism	2.8850	0.1633	MN047438.1
+MN047438.1_19	5137	5626	-	59	DNA, RNA and nucleotide metabolism	NA	NA	NA	MN047438.1
+MN047438.1_20	5747	5891	-	No_PHROG	unknown function	DNA, RNA and nucleotide metabolism	1.3090	0.1895	MN047438.1
+MN047438.1_21	5963	6059	-	No_PHROG	unknown function	moron, auxiliary metabolic gene and host takeover	5.8951	0.2716	MN047438.1
+MN047438.1_22	6021	6153	+	3837	unknown function	DNA, RNA and nucleotide metabolism	2.1300	0.1787	MN047438.1
+MN047438.1_23	6311	6557	+	3480	unknown function	DNA, RNA and nucleotide metabolism	1.9466	0.1870	MN047438.1
+MN047438.1_24	6636	7107	+	2543	unknown function	moron, auxiliary metabolic gene and host takeover	7.0324	0.2526	MN047438.1
+MN047438.1_25	7136	7262	+	7733	unknown function	DNA, RNA and nucleotide metabolism	1.6988	0.2022	MN047438.1
+MN047438.1_26	7346	7526	+	4863	DNA, RNA and nucleotide metabolism	NA	NA	NA	MN047438.1
+MN047438.1_27	7609	7711	+	22992	unknown function	moron, auxiliary metabolic gene and host takeover	5.7868	0.2348	MN047438.1
+MN047438.1_28	7780	7876	-	No_PHROG	unknown function	moron, auxiliary metabolic gene and host takeover	6.0460	0.2426	MN047438.1
+MN047438.1_29	7859	8096	-	2884	unknown function	moron, auxiliary metabolic gene and host takeover	8.2613	0.3667	MN047438.1
+MN047438.1_30	8097	8583	-	7534	unknown function	DNA, RNA and nucleotide metabolism	1.2924	0.2495	MN047438.1
+MN047438.1_31	8595	9003	-	5770	unknown function	moron, auxiliary metabolic gene and host takeover	9.1685	0.5480	MN047438.1
+MN047438.1_32	9002	9434	-	4355	unknown function	moron, auxiliary metabolic gene and host takeover	8.5451	0.4091	MN047438.1
+MN047438.1_33	9436	9628	-	4249	unknown function	moron, auxiliary metabolic gene and host takeover	9.5419	0.6872	MN047438.1
+MN047438.1_34	9624	10110	-	3619	unknown function	moron, auxiliary metabolic gene and host takeover	9.5117	0.6732	MN047438.1
+MN047438.1_35	10102	10534	-	2349	unknown function	DNA, RNA and nucleotide metabolism	1.9846	0.1782	MN047438.1
+MN047438.1_36	10547	11090	-	4045	unknown function	DNA, RNA and nucleotide metabolism	5.3142	0.2318	MN047438.1
+MN047438.1_37	11101	11590	-	1017	unknown function	DNA, RNA and nucleotide metabolism	9.6086	0.7242	MN047438.1
+MN047438.1_38	11602	12001	-	3857	unknown function	DNA, RNA and nucleotide metabolism	4.4639	0.2037	MN047438.1
+MN047438.1_39	11997	12705	-	246	other	NA	NA	NA	MN047438.1
+MN047438.1_40	12804	13359	-	2981	unknown function	DNA, RNA and nucleotide metabolism	1.5433	0.1824	MN047438.1
+MN047438.1_41	13374	13692	-	4178	tail	NA	NA	NA	MN047438.1
+MN047438.1_42	13760	13874	+	No_PHROG	unknown function	DNA, RNA and nucleotide metabolism	1.1296	0.1623	MN047438.1
+MN047438.1_43	13882	14059	+	No_PHROG	unknown function	DNA, RNA and nucleotide metabolism	1.4804	0.1645	MN047438.1
+MN047438.1_44	14055	14184	-	No_PHROG	unknown function	DNA, RNA and nucleotide metabolism	1.4055	0.1551	MN047438.1
+MN047438.1_45	14261	14462	-	27748	unknown function	DNA, RNA and nucleotide metabolism	1.1589	0.1871	MN047438.1
+MN047438.1_46	14461	14563	-	No_PHROG	unknown function	DNA, RNA and nucleotide metabolism	2.2004	0.1558	MN047438.1
+MN047438.1_47	14677	15226	-	2948	unknown function	moron, auxiliary metabolic gene and host takeover	7.5247	0.2877	MN047438.1
+MN047438.1_48	15229	15448	-	3686	unknown function	moron, auxiliary metabolic gene and host takeover	7.9658	0.3296	MN047438.1
+MN047438.1_49	15448	15643	-	3950	unknown function	DNA, RNA and nucleotide metabolism	1.5139	0.2116	MN047438.1
+MN047438.1_50	15632	16370	-	3464	DNA, RNA and nucleotide metabolism	NA	NA	NA	MN047438.1
+MN047438.1_51	16432	16642	-	3697	unknown function	DNA, RNA and nucleotide metabolism	1.6962	0.1957	MN047438.1
+MN047438.1_52	16643	17033	-	28554	other	NA	NA	NA	MN047438.1
+MN047438.1_53	17131	17305	-	3504	other	NA	NA	NA	MN047438.1
+MN047438.1_54	17345	17828	-	3319	unknown function	DNA, RNA and nucleotide metabolism	1.7339	0.1891	MN047438.1
+MN047438.1_55	17877	18420	-	3635	unknown function	DNA, RNA and nucleotide metabolism	1.4396	0.1823	MN047438.1
+MN047438.1_56	18419	18953	-	3702	unknown function	DNA, RNA and nucleotide metabolism	1.1395	0.2135	MN047438.1
+MN047438.1_57	18955	19120	-	152	transcription regulation	NA	NA	NA	MN047438.1
+MN047438.1_58	19122	19398	-	3751	moron, auxiliary metabolic gene and host takeover	NA	NA	NA	MN047438.1
+MN047438.1_59	19397	20243	-	1909	head and packaging	NA	NA	NA	MN047438.1
+MN047438.1_60	20254	21373	-	249	moron, auxiliary metabolic gene and host takeover	NA	NA	NA	MN047438.1
+MN047438.1_61	21388	21496	+	No_PHROG	unknown function	head and packaging	1.0159	0.1625	MN047438.1
+MN047438.1_62	21526	21853	-	2861	unknown function	DNA, RNA and nucleotide metabolism	1.2340	0.1795	MN047438.1
+MN047438.1_63	21845	22262	-	2708	other	NA	NA	NA	MN047438.1
+MN047438.1_64	22395	22698	-	715	other	NA	NA	NA	MN047438.1
+MN047438.1_65	22697	22886	-	3048	unknown function	DNA, RNA and nucleotide metabolism	1.2516	0.2107	MN047438.1
+MN047438.1_66	22929	23091	-	2966	unknown function	DNA, RNA and nucleotide metabolism	1.0601	0.2102	MN047438.1
+MN047438.1_67	23090	25139	-	3200	unknown function	DNA, RNA and nucleotide metabolism	2.4763	0.2038	MN047438.1
+MN047438.1_68	25216	25480	-	2811	head and packaging	NA	NA	NA	MN047438.1
+MN047438.1_69	25496	25670	-	1274	lysis	NA	NA	NA	MN047438.1
+MN047438.1_70	25676	26255	-	2642	unknown function	lysis	2.4533	0.3623	MN047438.1
+MN047438.1_71	26247	26874	-	1817	DNA, RNA and nucleotide metabolism	NA	NA	NA	MN047438.1
+MN047438.1_72	26866	27763	-	548	DNA, RNA and nucleotide metabolism	NA	NA	NA	MN047438.1
+MN047438.1_73	27762	27987	-	3093	unknown function	lysis	3.2714	0.2317	MN047438.1
+MN047438.1_74	28055	28796	-	170	other	NA	NA	NA	MN047438.1
+MN047438.1_75	28847	29462	-	2995	unknown function	DNA, RNA and nucleotide metabolism	2.0800	0.2239	MN047438.1
+MN047438.1_76	29477	29903	-	531	DNA, RNA and nucleotide metabolism	NA	NA	NA	MN047438.1
+MN047438.1_77	29892	30084	-	2706	unknown function	moron, auxiliary metabolic gene and host takeover	8.2846	0.3694	MN047438.1
+MN047438.1_78	30106	30748	-	2896	unknown function	DNA, RNA and nucleotide metabolism	2.6847	0.1934	MN047438.1
+MN047438.1_79	30737	30968	-	3	transcription regulation	NA	NA	NA	MN047438.1
+MN047438.1_80	30970	31198	-	2770	unknown function	lysis	1.0864	0.2278	MN047438.1
+MN047438.1_81	31307	32000	-	3310	other	NA	NA	NA	MN047438.1
+MN047438.1_82	32186	32822	-	374	DNA, RNA and nucleotide metabolism	NA	NA	NA	MN047438.1
+MN047438.1_83	32888	33680	-	200	other	NA	NA	NA	MN047438.1
+MN047438.1_84	33679	33988	-	3667	unknown function	lysis	1.1069	0.2452	MN047438.1
+MN047438.1_85	34100	34730	-	833	lysis	NA	NA	NA	MN047438.1
+MN047438.1_86	34965	35055	-	No_PHROG	unknown function	DNA, RNA and nucleotide metabolism	1.1689	0.1735	MN047438.1
+MN047438.1_87	35000	35501	-	59	DNA, RNA and nucleotide metabolism	NA	NA	NA	MN047438.1
+MN047438.1_88	35593	35695	+	No_PHROG	unknown function	lysis	3.0451	0.1841	MN047438.1
+MN047438.1_89	35660	36464	-	635	lysis	NA	NA	NA	MN047438.1
+MN047438.1_90	36463	36967	-	962	lysis	NA	NA	NA	MN047438.1
+MN047438.1_91	37051	37237	-	987	unknown function	DNA, RNA and nucleotide metabolism	3.5831	0.2011	MN047438.1
+MN047438.1_92	37299	37428	+	No_PHROG	unknown function	moron, auxiliary metabolic gene and host takeover	7.0872	0.2556	MN047438.1
+MN047438.1_93	37638	37743	+	No_PHROG	unknown function	moron, auxiliary metabolic gene and host takeover	8.8521	0.4684	MN047438.1
+MN047438.1_94	37912	38035	-	No_PHROG	unknown function	moron, auxiliary metabolic gene and host takeover	8.8068	0.4584	MN047438.1
+MN047438.1_95	38425	38533	+	No_PHROG	unknown function	moron, auxiliary metabolic gene and host takeover	9.3865	0.6226	MN047438.1
+MN047438.1_96	38533	38704	+	No_PHROG	unknown function	moron, auxiliary metabolic gene and host takeover	9.3324	0.6045	MN047438.1
+MN047438.1_97	38783	39002	-	1257	moron, auxiliary metabolic gene and host takeover	NA	NA	NA	MN047438.1
+MN047438.1_98	39479	39689	-	17190	head and packaging	NA	NA	NA	MN047438.1
+MN047438.1_99	39701	40034	-	937	other	NA	NA	NA	MN047438.1
+MN047438.1_100	40046	40373	-	1481	unknown function	head and packaging	1.7710	0.3172	MN047438.1
+MN047438.1_101	40405	40672	-	4526	unknown function	moron, auxiliary metabolic gene and host takeover	9.8839	0.9099	MN047438.1
+MN047438.1_102	40766	40859	-	No_PHROG	unknown function	head and packaging	1.2413	0.3737	MN047438.1
+MN047438.1_103	40932	41199	+	3395	moron, auxiliary metabolic gene and host takeover	NA	NA	NA	MN047438.1
+MN047438.1_104	41176	41455	+	1321	unknown function	head and packaging	3.8705	0.2739	MN047438.1
+MN047438.1_105	41535	41862	+	1063	head and packaging	NA	NA	NA	MN047438.1
+MN047438.1_106	41966	42065	-	No_PHROG	unknown function	head and packaging	2.2566	0.3941	MN047438.1
+MN047438.1_107	42367	43339	+	559	DNA, RNA and nucleotide metabolism	NA	NA	NA	MN047438.1
+MN047438.1_108	43479	45027	+	675	head and packaging	NA	NA	NA	MN047438.1
+MN047438.1_109	45019	45841	+	1917	head and packaging	NA	NA	NA	MN047438.1
+MN047438.1_110	45911	46001	+	3863	unknown function	head and packaging	4.1045	0.2285	MN047438.1
+MN047438.1_111	45997	46477	+	1116	moron, auxiliary metabolic gene and host takeover	NA	NA	NA	MN047438.1
+MN047438.1_112	46569	47700	+	3094	unknown function	head and packaging	2.4993	0.2123	MN047438.1
+MN047438.1_113	47842	48127	+	3937	unknown function	head and packaging	1.2249	0.2972	MN047438.1
+MN047438.1_114	48204	48516	+	1108	head and packaging	NA	NA	NA	MN047438.1
+MN047438.1_115	48519	50211	+	12	head and packaging	NA	NA	NA	MN047438.1
+MN047438.1_116	50437	51178	+	1028	head and packaging	NA	NA	NA	MN047438.1
+MN047438.1_117	51196	52153	+	1133	unknown function	head and packaging	9.2572	0.5756	MN047438.1
+MN047438.1_118	52268	53660	+	752	head and packaging	NA	NA	NA	MN047438.1
+MN047438.1_119	53751	54048	+	1205	unknown function	head and packaging	8.2103	0.3598	MN047438.1
+MN047438.1_120	54060	54969	+	772	tail	NA	NA	NA	MN047438.1
+MN047438.1_121	54982	55861	+	1004	head and packaging	NA	NA	NA	MN047438.1
+MN047438.1_122	55860	56481	+	1127	connector	NA	NA	NA	MN047438.1
+MN047438.1_123	56499	57336	+	1000	tail	NA	NA	NA	MN047438.1
+MN047438.1_124	57337	57553	+	1151	unknown function	head and packaging	8.1744	0.4043	MN047438.1
+MN047438.1_125	57579	59343	+	279	tail	NA	NA	NA	MN047438.1
+MN047438.1_126	59415	59844	+	985	head and packaging	NA	NA	NA	MN047438.1
+MN047438.1_127	59940	60081	+	2701	unknown function	head and packaging	7.0204	0.3161	MN047438.1
+MN047438.1_128	60123	60582	+	1905	unknown function	head and packaging	4.3639	0.3157	MN047438.1
+MN047438.1_129	60594	60789	+	4320	moron, auxiliary metabolic gene and host takeover	NA	NA	NA	MN047438.1
+MN047438.1_130	60870	61182	+	2754	head and packaging	NA	NA	NA	MN047438.1
+MN047438.1_131	61313	61772	+	1038	tail	NA	NA	NA	MN047438.1
+MN047438.1_132	61815	62352	+	1316	DNA, RNA and nucleotide metabolism	NA	NA	NA	MN047438.1
+MN047438.1_133	62404	66463	+	1047	tail	NA	NA	NA	MN047438.1
+MN047438.1_134	66541	68968	+	1015	tail	NA	NA	NA	MN047438.1
+MN047438.1_135	68981	69869	+	2677	tail	NA	NA	NA	MN047438.1
+MN047438.1_136	69868	72415	+	2204	other	NA	NA	NA	MN047438.1
+MN047438.1_137	72521	73313	+	1011	head and packaging	NA	NA	NA	MN047438.1
+MN047438.1_138	73312	73837	+	1073	unknown function	head and packaging	5.6578	0.2606	MN047438.1
+MN047438.1_139	73836	74541	+	975	tail	NA	NA	NA	MN047438.1
+MN047438.1_140	74555	75602	+	6	tail	NA	NA	NA	MN047438.1
+MN047438.1_141	75622	78682	+	2386	head and packaging	NA	NA	NA	MN047438.1
+MN047438.1_142	78792	79314	+	1394	head and packaging	NA	NA	NA	MN047438.1
+MN047438.1_143	79334	82793	+	25864	tail	NA	NA	NA	MN047438.1
+MN047438.1_144	82841	83000	+	1074	unknown function	head and packaging	2.5947	0.2474	MN047438.1
+MN047438.1_145	83000	84923	+	2665	head and packaging	NA	NA	NA	MN047438.1
+MN047438.1_146	84945	85320	+	2671	tail	NA	NA	NA	MN047438.1
+MN047438.1_147	85326	86703	+	2691	tail	NA	NA	NA	MN047438.1
+MN047438.1_148	86794	88543	+	16	DNA, RNA and nucleotide metabolism	NA	NA	NA	MN047438.1
+MN047438.1_149	88554	90168	+	1098	DNA, RNA and nucleotide metabolism	NA	NA	NA	MN047438.1
+MN047438.1_150	90160	91603	+	19	DNA, RNA and nucleotide metabolism	NA	NA	NA	MN047438.1
+MN047438.1_151	91681	92719	+	100	DNA, RNA and nucleotide metabolism	NA	NA	NA	MN047438.1
+MN047438.1_152	92718	93096	+	2773	unknown function	moron, auxiliary metabolic gene and host takeover	8.9521	0.4899	MN047438.1
+MN047438.1_153	93095	95015	+	77	DNA, RNA and nucleotide metabolism	NA	NA	NA	MN047438.1
+MN047438.1_154	95014	95611	+	1070	moron, auxiliary metabolic gene and host takeover	NA	NA	NA	MN047438.1
+MN047438.1_155	95625	96693	+	47	DNA, RNA and nucleotide metabolism	NA	NA	NA	MN047438.1
+MN047438.1_156	96759	97098	+	1291	unknown function	moron, auxiliary metabolic gene and host takeover	8.2502	0.3638	MN047438.1
+MN047438.1_157	97097	97550	+	1095	head and packaging	NA	NA	NA	MN047438.1
+MN047438.1_158	97536	98145	+	244	DNA, RNA and nucleotide metabolism	NA	NA	NA	MN047438.1
+MN047438.1_159	98161	98554	+	883	moron, auxiliary metabolic gene and host takeover	NA	NA	NA	MN047438.1
+MN047438.1_160	98568	100683	+	84	DNA, RNA and nucleotide metabolism	NA	NA	NA	MN047438.1
+MN047438.1_161	100696	101746	+	86	DNA, RNA and nucleotide metabolism	NA	NA	NA	MN047438.1
+MN047438.1_162	101763	102093	+	2797	unknown function	moron, auxiliary metabolic gene and host takeover	6.7985	0.2782	MN047438.1
+MN047438.1_163	102076	102397	+	22	DNA, RNA and nucleotide metabolism	NA	NA	NA	MN047438.1
+MN047438.1_164	102508	102616	+	No_PHROG	unknown function	moron, auxiliary metabolic gene and host takeover	9.5065	0.6718	MN047438.1
+MN047438.1_165	102603	103200	+	1054	unknown function	DNA, RNA and nucleotide metabolism	1.7205	0.3373	MN047438.1
+MN047438.1_166	103209	103515	+	379	DNA, RNA and nucleotide metabolism	NA	NA	NA	MN047438.1
+MN047438.1_167	103590	104463	+	4008	DNA, RNA and nucleotide metabolism	NA	NA	NA	MN047438.1
+MN047438.1_168	104628	105141	+	2340	DNA, RNA and nucleotide metabolism	NA	NA	NA	MN047438.1
+MN047438.1_169	105276	106620	+	17	DNA, RNA and nucleotide metabolism	NA	NA	NA	MN047438.1
+MN047438.1_170	106685	106781	+	No_PHROG	unknown function	DNA, RNA and nucleotide metabolism	1.8478	0.2322	MN047438.1
+MN047438.1_171	106887	107595	+	59	DNA, RNA and nucleotide metabolism	NA	NA	NA	MN047438.1
+MN047438.1_172	107655	107760	-	No_PHROG	unknown function	DNA, RNA and nucleotide metabolism	1.9663	0.2062	MN047438.1
+MN047438.1_173	107828	108689	+	2573	DNA, RNA and nucleotide metabolism	NA	NA	NA	MN047438.1
+MN047438.1_174	108757	109000	+	3621	unknown function	head and packaging	1.3153	0.1784	MN047438.1
+MN047438.1_175	109016	109499	+	1069	DNA, RNA and nucleotide metabolism	NA	NA	NA	MN047438.1
+MN047438.1_176	109585	110857	+	2672	DNA, RNA and nucleotide metabolism	NA	NA	NA	MN047438.1
+MN047438.1_177	110916	111141	+	8290	other	NA	NA	NA	MN047438.1
+MN047438.1_178	111485	112454	+	4645	DNA, RNA and nucleotide metabolism	NA	NA	NA	MN047438.1
+MN047438.1_179	112601	113549	+	97	other	NA	NA	NA	MN047438.1
+MN047438.1_180	113552	113906	+	1089	unknown function	moron, auxiliary metabolic gene and host takeover	1.8152	0.2305	MN047438.1
+MN047438.1_181	113892	114555	+	1025	transcription regulation	NA	NA	NA	MN047438.1
+MN047438.1_182	114560	114659	+	No_PHROG	unknown function	moron, auxiliary metabolic gene and host takeover	4.9722	0.2348	MN047438.1
+MN047438.1_183	114682	115315	+	1240	other	NA	NA	NA	MN047438.1
+MN047438.1_184	115328	115850	+	341	tail	NA	NA	NA	MN047438.1
+MN047438.1_185	115864	116092	+	1696	tail	NA	NA	NA	MN047438.1
+MN047438.1_186	116187	116448	+	2673	unknown function	head and packaging	3.4374	0.1884	MN047438.1
+MN047438.1_187	116451	117207	+	1850	other	NA	NA	NA	MN047438.1
+MN047438.1_188	117199	118450	+	284	DNA, RNA and nucleotide metabolism	NA	NA	NA	MN047438.1
+MN047438.1_189	118463	118832	+	2892	unknown function	moron, auxiliary metabolic gene and host takeover	7.8322	0.3396	MN047438.1
+MN047438.1_190	118818	119130	+	3644	unknown function	head and packaging	1.2999	0.1990	MN047438.1
+MN047438.1_191	119193	119730	+	1080	unknown function	head and packaging	2.4886	0.1956	MN047438.1
+MN047438.1_192	119722	120490	+	984	DNA, RNA and nucleotide metabolism	NA	NA	NA	MN047438.1
+MN047438.1_193	120467	120914	+	2356	unknown function	head and packaging	2.7774	0.1830	MN047438.1
+MN047438.1_194	120913	121777	+	1113	head and packaging	NA	NA	NA	MN047438.1
+MN047438.1_195	122148	122880	+	1007	unknown function	head and packaging	6.0261	0.2840	MN047438.1
+MN047438.1_196	122897	123356	+	1104	head and packaging	NA	NA	NA	MN047438.1
+MN047438.1_197	123420	123864	+	1303	DNA, RNA and nucleotide metabolism	NA	NA	NA	MN047438.1
+MN047438.1_198	123880	124585	+	2726	unknown function	head and packaging	1.8517	0.1770	MN047438.1
+MN047438.1_199	124646	125045	+	2863	moron, auxiliary metabolic gene and host takeover	NA	NA	NA	MN047438.1
+MN047438.1_200	125191	125434	+	3157	unknown function	head and packaging	1.3865	0.1765	MN047438.1
+MN047438.1_201	125438	125603	+	6754	unknown function	moron, auxiliary metabolic gene and host takeover	5.1301	0.1987	MN047438.1
+MN047438.1_202	125589	125769	+	7869	unknown function	head and packaging	1.3730	0.1841	MN047438.1
+MN047438.1_203	125804	125981	+	3664	DNA, RNA and nucleotide metabolism	NA	NA	NA	MN047438.1
+MN047438.1_204	125970	126504	+	3854	moron, auxiliary metabolic gene and host takeover	NA	NA	NA	MN047438.1
+MN047438.1_205	126518	126767	+	4009	unknown function	moron, auxiliary metabolic gene and host takeover	9.5124	0.6734	MN047438.1
+MN047438.1_206	126778	126955	+	3524	unknown function	moron, auxiliary metabolic gene and host takeover	6.0872	0.2520	MN047438.1
+MN047438.1_207	126947	127244	+	3128	unknown function	moron, auxiliary metabolic gene and host takeover	5.9373	0.2155	MN047438.1
+MN047438.1_208	127291	127474	+	3640	moron, auxiliary metabolic gene and host takeover	NA	NA	NA	MN047438.1
+MN047438.1_209	127486	127855	+	3669	unknown function	moron, auxiliary metabolic gene and host takeover	7.7796	0.3408	MN047438.1
+MN047438.1_210	127867	128215	+	2988	unknown function	moron, auxiliary metabolic gene and host takeover	5.7813	0.2378	MN047438.1
+MN047438.1_211	128220	128493	+	3804	unknown function	moron, auxiliary metabolic gene and host takeover	9.4024	0.6296	MN047438.1
+MN047438.1_212	128562	128868	+	3143	unknown function	DNA, RNA and nucleotide metabolism	1.1767	0.2151	MN047438.1
+MN047438.1_213	128882	129233	+	3752	DNA, RNA and nucleotide metabolism	NA	NA	NA	MN047438.1
+MN047438.1_214	129232	129835	+	4208	DNA, RNA and nucleotide metabolism	NA	NA	NA	MN047438.1
+MN047438.1_215	129848	130028	+	3701	unknown function	moron, auxiliary metabolic gene and host takeover	7.3652	0.2755	MN047438.1
+MN047438.1_216	130156	130255	+	No_PHROG	unknown function	moron, auxiliary metabolic gene and host takeover	8.7690	0.4494	MN047438.1
+MN047438.1_217	130254	130656	+	1486	moron, auxiliary metabolic gene and host takeover	NA	NA	NA	MN047438.1
+MN047438.1_218	130657	130918	+	11913	unknown function	moron, auxiliary metabolic gene and host takeover	8.8363	0.4627	MN047438.1
+MN047438.1_219	130969	131257	+	1486	moron, auxiliary metabolic gene and host takeover	NA	NA	NA	MN047438.1
+MN047438.1_220	131267	131384	+	4580	transcription regulation	NA	NA	NA	MN047438.1
+MN047438.1_221	131373	131637	+	4584	other	NA	NA	NA	MN047438.1
+MN047438.1_222	131713	131893	+	4743	unknown function	moron, auxiliary metabolic gene and host takeover	9.7335	0.8000	MN047438.1
+MN047438.1_223	131907	132171	+	4418	unknown function	moron, auxiliary metabolic gene and host takeover	4.6718	0.2207	MN047438.1
+MN047438.1_224	132173	132491	+	4081	unknown function	moron, auxiliary metabolic gene and host takeover	5.0009	0.2154	MN047438.1
+MN047438.1_225	132491	133172	+	4650	unknown function	DNA, RNA and nucleotide metabolism	1.9742	0.2172	MN047438.1
+MN047438.1_226	133260	133419	+	4430	moron, auxiliary metabolic gene and host takeover	NA	NA	NA	MN047438.1
+MN047438.1_227	133453	133654	+	3453	unknown function	moron, auxiliary metabolic gene and host takeover	5.3499	0.2177	MN047438.1
+MN047438.1_228	133654	133945	+	4096	unknown function	moron, auxiliary metabolic gene and host takeover	8.5389	0.4065	MN047438.1
+MN047438.1_229	134036	134345	+	1099	DNA, RNA and nucleotide metabolism	NA	NA	NA	MN047438.1
+MN047438.1_230	134341	135250	+	619	other	NA	NA	NA	MN047438.1
+MN047438.1_231	135267	136737	+	448	other	NA	NA	NA	MN047438.1
+MN047438.1_232	136815	137061	+	4028	unknown function	moron, auxiliary metabolic gene and host takeover	3.1824	0.2909	MN047438.1
+MN047438.1_233	137080	137473	+	3847	unknown function	DNA, RNA and nucleotide metabolism	1.5766	0.2047	MN047438.1
+MN047438.1_234	137474	137696	+	4340	unknown function	moron, auxiliary metabolic gene and host takeover	4.3117	0.2537	MN047438.1
+MN047438.1_235	137761	138073	+	6716	other	NA	NA	NA	MN047438.1
+MN047438.1_236	138075	138585	+	4855	lysis	NA	NA	NA	MN047438.1
+MN047438.1_237	138586	138916	+	4637	unknown function	DNA, RNA and nucleotide metabolism	1.4090	0.1563	MN047438.1
+MN047438.1_238	138921	139116	+	4983	unknown function	moron, auxiliary metabolic gene and host takeover	1.2210	0.1845	MN047438.1
+MN047438.1_239	139139	139454	+	5741	unknown function	moron, auxiliary metabolic gene and host takeover	1.4208	0.2035	MN047438.1
+MN047438.1_240	139468	139636	+	5729	unknown function	moron, auxiliary metabolic gene and host takeover	2.2677	0.2010	MN047438.1
+MN047438.1_241	139672	139774	+	7862	unknown function	moron, auxiliary metabolic gene and host takeover	8.4660	0.4332	MN047438.1
+MN047438.1_242	139872	140148	+	24718	unknown function	moron, auxiliary metabolic gene and host takeover	3.0209	0.3098	MN047438.1
+MN047438.1_243	140154	140271	+	No_PHROG	unknown function	DNA, RNA and nucleotide metabolism	1.0719	0.2405	MN047438.1
+MN047438.1_244	140277	140394	+	No_PHROG	unknown function	DNA, RNA and nucleotide metabolism	1.0625	0.2245	MN047438.1
+MN047438.1_245	140400	140517	+	No_PHROG	unknown function	DNA, RNA and nucleotide metabolism	1.0951	0.2312	MN047438.1
+MN047438.1_246	140523	140640	+	No_PHROG	unknown function	DNA, RNA and nucleotide metabolism	1.0333	0.2632	MN047438.1
+MN047438.1_247	140646	140763	+	No_PHROG	unknown function	DNA, RNA and nucleotide metabolism	1.2142	0.2413	MN047438.1
+MN047438.1_248	140792	140957	+	24718	unknown function	moron, auxiliary metabolic gene and host takeover	6.2786	0.2543	MN047438.1
+MN047438.1_249	140942	141038	-	No_PHROG	unknown function	transcription regulation	6.4487	0.2197	MN047438.1
+MN047438.1_250	141131	141239	+	No_PHROG	unknown function	moron, auxiliary metabolic gene and host takeover	5.4464	0.2267	MN047438.1
+MN047438.1_251	141343	141643	+	654	unknown function	DNA, RNA and nucleotide metabolism	1.1842	0.2035	MN047438.1
+MN047438.1_252	141658	141844	+	3204	unknown function	moron, auxiliary metabolic gene and host takeover	7.6049	0.3953	MN047438.1
+MN047438.1_253	141950	142241	+	654	unknown function	DNA, RNA and nucleotide metabolism	1.0352	0.1878	MN047438.1
+MN047438.1_254	142240	142528	+	654	unknown function	DNA, RNA and nucleotide metabolism	1.3302	0.2242	MN047438.1
+MN047438.1_255	142527	142821	+	654	unknown function	DNA, RNA and nucleotide metabolism	1.4262	0.2112	MN047438.1
+MN047438.1_256	142824	143082	+	1099	DNA, RNA and nucleotide metabolism	NA	NA	NA	MN047438.1
+MN047438.1_257	143159	143399	+	1099	DNA, RNA and nucleotide metabolism	NA	NA	NA	MN047438.1
+MN047438.1_258	143409	143757	+	3522	unknown function	integration and excision	1.2776	0.1996	MN047438.1
+MN047438.1_259	143965	144304	-	3077	unknown function	DNA, RNA and nucleotide metabolism	1.2675	0.2196	MN047438.1
+MN047438.1_260	144282	144441	+	No_PHROG	unknown function	moron, auxiliary metabolic gene and host takeover	6.4505	0.3260	MN047438.1
+MN047438.1_261	144454	144568	-	No_PHROG	unknown function	moron, auxiliary metabolic gene and host takeover	5.6698	0.2505	MN047438.1
+MN047438.1_262	144614	144923	+	2601	unknown function	DNA, RNA and nucleotide metabolism	2.0827	0.1893	MN047438.1
+MN047438.1_263	144941	145076	-	No_PHROG	unknown function	lysis	2.1203	0.1833	MN047438.1
+MN047438.1_264	145128	145413	+	3164	unknown function	DNA, RNA and nucleotide metabolism	1.4836	0.1835	MN047438.1
+MN047438.1_265	145487	145679	+	3388	other	NA	NA	NA	MN047438.1
+MN047438.1_266	145665	145761	+	No_PHROG	unknown function	moron, auxiliary metabolic gene and host takeover	3.6557	0.2065	MN047438.1
+MN047438.1_267	145787	145928	+	No_PHROG	unknown function	DNA, RNA and nucleotide metabolism	1.9364	0.1796	MN047438.1
+MN047438.1_268	145995	146484	-	59	DNA, RNA and nucleotide metabolism	NA	NA	NA	MN047438.1
+MN047438.1_269	146605	146749	-	No_PHROG	unknown function	moron, auxiliary metabolic gene and host takeover	5.0052	0.2037	MN047438.1
+MN047438.1_270	146821	146917	-	No_PHROG	unknown function	moron, auxiliary metabolic gene and host takeover	5.0725	0.2529	MN047438.1
+MN047438.1_271	146879	147011	+	3837	unknown function	DNA, RNA and nucleotide metabolism	2.0342	0.1754	MN047438.1
+MN047438.1_272	147169	147415	+	3480	unknown function	integration and excision	1.4541	0.1766	MN047438.1
+MN047438.1_273	147494	147965	+	2543	unknown function	integration and excision	1.2965	0.1713	MN047438.1
+MN047438.1_274	147994	148120	+	7733	unknown function	integration and excision	2.2094	0.1522	MN047438.1
+MN047438.1_275	148204	148384	+	4863	DNA, RNA and nucleotide metabolism	NA	NA	NA	MN047438.1

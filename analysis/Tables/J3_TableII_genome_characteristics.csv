@@ -1,0 +1,18 @@
+﻿Phage,Accession,Family / Subfamily,Genome size (bp),GC (%),CDS (pipeline),CDS (deposited),tRNA (deposited),Record status
+MCE-2014,KJ888149.1,Herelleviridae / Twortvirinae,141907,30.38,210,204,0,Complete Genome
+vB_SauM_LM12,MG721208.1,Herelleviridae / Twortvirinae,143652,30.25,228,227,3,Complete Genome
+vB_SauM-515A1,MN047438.1,Herelleviridae / Twortvirinae,148511,30.24,236,236,4,Draft/Partial
+vB_SauP-436A1,MN150710.1,Rountreeviridae / Rakietenvirinae,18028,29.34,22,21,0,Complete Genome
+vB_SauM-A,MN539736.1,Herelleviridae / Twortvirinae,139088,30.46,192,0,0,Complete Genome
+vB_SauM-C,MN539737.1,Herelleviridae / Twortvirinae,140086,30.43,192,0,0,Complete Genome
+vB_SauM-D,MN539738.1,Herelleviridae / Twortvirinae,139031,30.45,192,0,0,Complete Genome
+Romulus,MW546077.1,Herelleviridae / Twortvirinae,136651,29.87,186,185,1,Complete Genome
+K,NC_005880.2,Herelleviridae / Twortvirinae,148317,30.39,236,233,4,Complete Genome
+phiIPLA-RODI,NC_028765.1,Herelleviridae / Twortvirinae,142348,30.42,214,213,0,Complete Genome
+ISP,NC_047720.1,Herelleviridae / Twortvirinae,138339,30.42,216,215,4,Complete Genome
+vB_SaS_GE1,OM030343.1,Herelleviridae / Twortvirinae,138106,30.4,243,243,4,Complete Genome
+vB_SauM_VL10,OP940114.1,Herelleviridae / Twortvirinae,141746,29.86,193,193,0,Complete Genome
+RuSa1,OQ434248.1,Herelleviridae / Twortvirinae,141098,30.18,248,248,4,Complete Genome
+vB_SauP-INT105,PZ019817.1,Unassigned / Unassigned,17450,29.14,26,26,0,Complete Genome
+
+"All 15 records are class Caudoviricetes. CDS (pipeline): union of deposited and predicted coding sequences after filtering. CDS (deposited): CDS features in the GenBank record (none in vB_SauM-A, -C and -D). tRNA (deposited): tRNA features in the record; de novo prediction with tRNAscan-SE detected three tRNAs (Asp, Phe, Ile2) in eleven records, one (Ser) in Romulus and none in vB_SauP-436A1, vB_SauM_VL10 and vB_SauP-INT105. De novo counts may underestimate by one tRNA and the two sources are not interchangeable. Record status is analysis metadata, not an NCBI assertion."

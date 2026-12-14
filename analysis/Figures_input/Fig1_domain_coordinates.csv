@@ -1,0 +1,254 @@
+﻿Panel,Phage,Accession,Protein ID,Protein length (aa),Signature,Signature name / InterPro entry,Start residue,End residue,Analysis,Evidence class,InterPro entry
+a. Endolysin,MCE-2014,KJ888149.1,AII26905.1,496,G3DSA:3.90.1720.10,endopeptidase domain like (from Nostoc punctiforme),1,165,CATH-Gene3D,profile match,-
+a. Endolysin,MCE-2014,KJ888149.1,AII26905.1,496,G3DSA:3.90.1720.10:FF:000008,N-acetylmuramoyl-L-alanine amidase,1,165,CATH-FunFam,profile match,-
+a. Endolysin,MCE-2014,KJ888149.1,AII26905.1,496,G3DSA:3.90.1720.10,-,3,165,CATH-Gene3D,InterPro-N prediction,-
+a. Endolysin,MCE-2014,KJ888149.1,AII26905.1,496,PS50911,CHAP domain profile,29,160,PROSITE profiles,profile match,IPR007921
+a. Endolysin,MCE-2014,KJ888149.1,AII26905.1,496,PS50911,-,31,161,PROSITE profiles,InterPro-N prediction,-
+a. Endolysin,MCE-2014,KJ888149.1,AII26905.1,496,PF05257,CHAP domain,46,136,Pfam,profile match,IPR007921
+a. Endolysin,MCE-2014,KJ888149.1,AII26905.1,496,SSF54001,-,46,158,SUPERFAMILY,InterPro-N prediction,-
+a. Endolysin,MCE-2014,KJ888149.1,AII26905.1,496,SSF54001,Cysteine proteinases,47,153,SUPERFAMILY,profile match,IPR038765
+a. Endolysin,MCE-2014,KJ888149.1,AII26905.1,496,PF05257,-,49,134,Pfam,InterPro-N prediction,-
+a. Endolysin,MCE-2014,KJ888149.1,AII26905.1,496,G3DSA:3.40.80.10,Peptidoglycan recognition protein-like,189,373,CATH-Gene3D,profile match,IPR036505
+a. Endolysin,MCE-2014,KJ888149.1,AII26905.1,496,G3DSA:3.40.80.10,-,189,371,CATH-Gene3D,InterPro-N prediction,-
+a. Endolysin,MCE-2014,KJ888149.1,AII26905.1,496,G3DSA:3.40.80.10:FF:000005,N-acetylmuramoyl-L-alanine amidase,190,373,CATH-FunFam,profile match,-
+a. Endolysin,MCE-2014,KJ888149.1,AII26905.1,496,SSF55846,-,195,366,SUPERFAMILY,InterPro-N prediction,-
+a. Endolysin,MCE-2014,KJ888149.1,AII26905.1,496,SM00644,-,195,349,SMART,InterPro-N prediction,-
+a. Endolysin,MCE-2014,KJ888149.1,AII26905.1,496,SM00644,N-acetylmuramoyl-L-alanine amidase domain,196,349,SMART,profile match,IPR002502
+a. Endolysin,MCE-2014,KJ888149.1,AII26905.1,496,SSF55846,N-acetylmuramoyl-L-alanine amidase-like,197,369,SUPERFAMILY,profile match,IPR036505
+a. Endolysin,MCE-2014,KJ888149.1,AII26905.1,496,PF01510,-,206,333,Pfam,InterPro-N prediction,-
+a. Endolysin,MCE-2014,KJ888149.1,AII26905.1,496,cd06583,-,206,333,CDD,InterPro-N prediction,-
+a. Endolysin,MCE-2014,KJ888149.1,AII26905.1,496,cd06583,N-acetylmuramoyl-L-alanine amidase domain,207,335,CDD,profile match,IPR002502
+a. Endolysin,MCE-2014,KJ888149.1,AII26905.1,496,G3DSA:2.30.30.40,SH3 Domains,390,495,CATH-Gene3D,profile match,-
+a. Endolysin,MCE-2014,KJ888149.1,AII26905.1,496,G3DSA:2.30.30.40,-,391,496,CATH-Gene3D,InterPro-N prediction,-
+a. Endolysin,MCE-2014,KJ888149.1,AII26905.1,496,PF08460,Bacterial SH3 domain,409,475,Pfam,profile match,IPR003646
+a. Endolysin,MCE-2014,KJ888149.1,AII26905.1,496,PF08460,-,409,476,Pfam,InterPro-N prediction,-
+a. Endolysin,MCE-2014,KJ888149.1,AII26905.1,496,SM00287,-,411,477,SMART,InterPro-N prediction,-
+a. Endolysin,MCE-2014,KJ888149.1,AII26905.1,496,SM00287,Bacterial SH3 domain homologues,412,481,SMART,profile match,IPR003646
+a. Endolysin,vB_SauM_LM12,MG721208.1,AUV56903.1,496,G3DSA:3.90.1720.10,endopeptidase domain like (from Nostoc punctiforme),1,165,CATH-Gene3D,profile match,-
+a. Endolysin,vB_SauM_LM12,MG721208.1,AUV56903.1,496,G3DSA:3.90.1720.10:FF:000008,N-acetylmuramoyl-L-alanine amidase,1,165,CATH-FunFam,profile match,-
+a. Endolysin,vB_SauM_LM12,MG721208.1,AUV56903.1,496,G3DSA:3.90.1720.10,-,3,165,CATH-Gene3D,InterPro-N prediction,-
+a. Endolysin,vB_SauM_LM12,MG721208.1,AUV56903.1,496,PS50911,CHAP domain profile,29,160,PROSITE profiles,profile match,IPR007921
+a. Endolysin,vB_SauM_LM12,MG721208.1,AUV56903.1,496,PS50911,-,31,161,PROSITE profiles,InterPro-N prediction,-
+a. Endolysin,vB_SauM_LM12,MG721208.1,AUV56903.1,496,PF05257,CHAP domain,46,136,Pfam,profile match,IPR007921
+a. Endolysin,vB_SauM_LM12,MG721208.1,AUV56903.1,496,SSF54001,-,46,158,SUPERFAMILY,InterPro-N prediction,-
+a. Endolysin,vB_SauM_LM12,MG721208.1,AUV56903.1,496,SSF54001,Cysteine proteinases,47,153,SUPERFAMILY,profile match,IPR038765
+a. Endolysin,vB_SauM_LM12,MG721208.1,AUV56903.1,496,PF05257,-,49,134,Pfam,InterPro-N prediction,-
+a. Endolysin,vB_SauM_LM12,MG721208.1,AUV56903.1,496,G3DSA:3.40.80.10,Peptidoglycan recognition protein-like,189,373,CATH-Gene3D,profile match,IPR036505
+a. Endolysin,vB_SauM_LM12,MG721208.1,AUV56903.1,496,G3DSA:3.40.80.10,-,189,371,CATH-Gene3D,InterPro-N prediction,-
+a. Endolysin,vB_SauM_LM12,MG721208.1,AUV56903.1,496,G3DSA:3.40.80.10:FF:000005,N-acetylmuramoyl-L-alanine amidase,190,373,CATH-FunFam,profile match,-
+a. Endolysin,vB_SauM_LM12,MG721208.1,AUV56903.1,496,SSF55846,-,194,367,SUPERFAMILY,InterPro-N prediction,-
+a. Endolysin,vB_SauM_LM12,MG721208.1,AUV56903.1,496,SM00644,-,195,348,SMART,InterPro-N prediction,-
+a. Endolysin,vB_SauM_LM12,MG721208.1,AUV56903.1,496,SM00644,N-acetylmuramoyl-L-alanine amidase domain,196,349,SMART,profile match,IPR002502
+a. Endolysin,vB_SauM_LM12,MG721208.1,AUV56903.1,496,SSF55846,N-acetylmuramoyl-L-alanine amidase-like,197,369,SUPERFAMILY,profile match,IPR036505
+a. Endolysin,vB_SauM_LM12,MG721208.1,AUV56903.1,496,cd06583,-,206,333,CDD,InterPro-N prediction,-
+a. Endolysin,vB_SauM_LM12,MG721208.1,AUV56903.1,496,PF01510,-,206,333,Pfam,InterPro-N prediction,-
+a. Endolysin,vB_SauM_LM12,MG721208.1,AUV56903.1,496,cd06583,N-acetylmuramoyl-L-alanine amidase domain,207,335,CDD,profile match,IPR002502
+a. Endolysin,vB_SauM_LM12,MG721208.1,AUV56903.1,496,G3DSA:2.30.30.40,SH3 Domains,390,495,CATH-Gene3D,profile match,-
+a. Endolysin,vB_SauM_LM12,MG721208.1,AUV56903.1,496,G3DSA:2.30.30.40,-,392,496,CATH-Gene3D,InterPro-N prediction,-
+a. Endolysin,vB_SauM_LM12,MG721208.1,AUV56903.1,496,PF08460,Bacterial SH3 domain,409,475,Pfam,profile match,IPR003646
+a. Endolysin,vB_SauM_LM12,MG721208.1,AUV56903.1,496,PF08460,-,409,476,Pfam,InterPro-N prediction,-
+a. Endolysin,vB_SauM_LM12,MG721208.1,AUV56903.1,496,SM00287,-,411,477,SMART,InterPro-N prediction,-
+a. Endolysin,vB_SauM_LM12,MG721208.1,AUV56903.1,496,SM00287,Bacterial SH3 domain homologues,412,481,SMART,profile match,IPR003646
+a. Endolysin,vB_SauM-515A1,MN047438.1,QEA02953.1,209,G3DSA:3.40.80.10,Peptidoglycan recognition protein-like,1,87,CATH-Gene3D,profile match,IPR036505
+a. Endolysin,vB_SauM-515A1,MN047438.1,QEA02953.1,209,G3DSA:3.40.80.10,-,1,89,CATH-Gene3D,InterPro-N prediction,-
+a. Endolysin,vB_SauM-515A1,MN047438.1,QEA02953.1,209,SSF55846,N-acetylmuramoyl-L-alanine amidase-like,5,83,SUPERFAMILY,profile match,IPR036505
+a. Endolysin,vB_SauM-515A1,MN047438.1,QEA02953.1,209,SSF55846,-,5,77,SUPERFAMILY,InterPro-N prediction,-
+a. Endolysin,vB_SauM-515A1,MN047438.1,QEA02953.1,209,G3DSA:2.30.30.40,SH3 Domains,104,209,CATH-Gene3D,profile match,-
+a. Endolysin,vB_SauM-515A1,MN047438.1,QEA02953.1,209,G3DSA:2.30.30.40:FF:000236,N-acetylmuramoyl-L-alanine amidase,104,209,CATH-FunFam,profile match,-
+a. Endolysin,vB_SauM-515A1,MN047438.1,QEA02953.1,209,G3DSA:2.30.30.40,-,104,209,CATH-Gene3D,InterPro-N prediction,-
+a. Endolysin,vB_SauM-515A1,MN047438.1,QEA02953.1,209,PF08460,Bacterial SH3 domain,123,189,Pfam,profile match,IPR003646
+a. Endolysin,vB_SauM-515A1,MN047438.1,QEA02953.1,209,PF08460,-,123,188,Pfam,InterPro-N prediction,-
+a. Endolysin,vB_SauM-515A1,MN047438.1,QEA02953.1,209,SM00287,Bacterial SH3 domain homologues,126,195,SMART,profile match,IPR003646
+a. Endolysin,vB_SauM-515A1,MN047438.1,QEA02953.1,209,SM00287,-,126,192,SMART,InterPro-N prediction,-
+a. Endolysin,vB_SauP-436A1,MN150710.1,QEA03128.1,250,G3DSA:3.90.1720.10,endopeptidase domain like (from Nostoc punctiforme),1,139,CATH-Gene3D,profile match,-
+a. Endolysin,vB_SauP-436A1,MN150710.1,QEA03128.1,250,G3DSA:3.90.1720.10,-,1,138,CATH-Gene3D,InterPro-N prediction,-
+a. Endolysin,vB_SauP-436A1,MN150710.1,QEA03128.1,250,PS50911,CHAP domain profile,4,134,PROSITE profiles,profile match,IPR007921
+a. Endolysin,vB_SauP-436A1,MN150710.1,QEA03128.1,250,PS50911,-,4,133,PROSITE profiles,InterPro-N prediction,-
+a. Endolysin,vB_SauP-436A1,MN150710.1,QEA03128.1,250,SSF54001,Cysteine proteinases,21,139,SUPERFAMILY,profile match,IPR038765
+a. Endolysin,vB_SauP-436A1,MN150710.1,QEA03128.1,250,SSF54001,-,22,137,SUPERFAMILY,InterPro-N prediction,-
+a. Endolysin,vB_SauP-436A1,MN150710.1,QEA03128.1,250,PF05257,CHAP domain,24,107,Pfam,profile match,IPR007921
+a. Endolysin,vB_SauP-436A1,MN150710.1,QEA03128.1,250,PF05257,-,25,107,Pfam,InterPro-N prediction,-
+a. Endolysin,vB_SauP-436A1,MN150710.1,QEA03128.1,250,G3DSA:2.30.30.40,-,142,250,CATH-Gene3D,InterPro-N prediction,-
+a. Endolysin,vB_SauP-436A1,MN150710.1,QEA03128.1,250,G3DSA:2.30.30.40,SH3 Domains,146,250,CATH-Gene3D,profile match,-
+a. Endolysin,vB_SauP-436A1,MN150710.1,QEA03128.1,250,PF08460,Bacterial SH3 domain,164,229,Pfam,profile match,IPR003646
+a. Endolysin,vB_SauP-436A1,MN150710.1,QEA03128.1,250,PF08460,-,164,235,Pfam,InterPro-N prediction,-
+a. Endolysin,vB_SauM-A,MN539736.1,MXZZTURQ_CDS_0228,209,G3DSA:3.40.80.10,Peptidoglycan recognition protein-like,1,87,CATH-Gene3D,profile match,IPR036505
+a. Endolysin,vB_SauM-A,MN539736.1,MXZZTURQ_CDS_0228,209,G3DSA:3.40.80.10,-,1,89,CATH-Gene3D,InterPro-N prediction,-
+a. Endolysin,vB_SauM-A,MN539736.1,MXZZTURQ_CDS_0228,209,SSF55846,N-acetylmuramoyl-L-alanine amidase-like,5,83,SUPERFAMILY,profile match,IPR036505
+a. Endolysin,vB_SauM-A,MN539736.1,MXZZTURQ_CDS_0228,209,SSF55846,-,5,77,SUPERFAMILY,InterPro-N prediction,-
+a. Endolysin,vB_SauM-A,MN539736.1,MXZZTURQ_CDS_0228,209,G3DSA:2.30.30.40,SH3 Domains,104,209,CATH-Gene3D,profile match,-
+a. Endolysin,vB_SauM-A,MN539736.1,MXZZTURQ_CDS_0228,209,G3DSA:2.30.30.40:FF:000236,N-acetylmuramoyl-L-alanine amidase,104,209,CATH-FunFam,profile match,-
+a. Endolysin,vB_SauM-A,MN539736.1,MXZZTURQ_CDS_0228,209,G3DSA:2.30.30.40,-,104,209,CATH-Gene3D,InterPro-N prediction,-
+a. Endolysin,vB_SauM-A,MN539736.1,MXZZTURQ_CDS_0228,209,PF08460,Bacterial SH3 domain,123,189,Pfam,profile match,IPR003646
+a. Endolysin,vB_SauM-A,MN539736.1,MXZZTURQ_CDS_0228,209,PF08460,-,123,188,Pfam,InterPro-N prediction,-
+a. Endolysin,vB_SauM-A,MN539736.1,MXZZTURQ_CDS_0228,209,SM00287,Bacterial SH3 domain homologues,126,195,SMART,profile match,IPR003646
+a. Endolysin,vB_SauM-A,MN539736.1,MXZZTURQ_CDS_0228,209,SM00287,-,126,192,SMART,InterPro-N prediction,-
+a. Endolysin,vB_SauM-C,MN539737.1,UUCZPGRO_CDS_0232,209,G3DSA:3.40.80.10,Peptidoglycan recognition protein-like,1,87,CATH-Gene3D,profile match,IPR036505
+a. Endolysin,vB_SauM-C,MN539737.1,UUCZPGRO_CDS_0232,209,G3DSA:3.40.80.10,-,1,89,CATH-Gene3D,InterPro-N prediction,-
+a. Endolysin,vB_SauM-C,MN539737.1,UUCZPGRO_CDS_0232,209,SSF55846,N-acetylmuramoyl-L-alanine amidase-like,5,83,SUPERFAMILY,profile match,IPR036505
+a. Endolysin,vB_SauM-C,MN539737.1,UUCZPGRO_CDS_0232,209,SSF55846,-,5,77,SUPERFAMILY,InterPro-N prediction,-
+a. Endolysin,vB_SauM-C,MN539737.1,UUCZPGRO_CDS_0232,209,G3DSA:2.30.30.40,SH3 Domains,104,209,CATH-Gene3D,profile match,-
+a. Endolysin,vB_SauM-C,MN539737.1,UUCZPGRO_CDS_0232,209,G3DSA:2.30.30.40:FF:000236,N-acetylmuramoyl-L-alanine amidase,104,209,CATH-FunFam,profile match,-
+a. Endolysin,vB_SauM-C,MN539737.1,UUCZPGRO_CDS_0232,209,G3DSA:2.30.30.40,-,104,209,CATH-Gene3D,InterPro-N prediction,-
+a. Endolysin,vB_SauM-C,MN539737.1,UUCZPGRO_CDS_0232,209,PF08460,Bacterial SH3 domain,123,189,Pfam,profile match,IPR003646
+a. Endolysin,vB_SauM-C,MN539737.1,UUCZPGRO_CDS_0232,209,PF08460,-,123,188,Pfam,InterPro-N prediction,-
+a. Endolysin,vB_SauM-C,MN539737.1,UUCZPGRO_CDS_0232,209,SM00287,Bacterial SH3 domain homologues,126,195,SMART,profile match,IPR003646
+a. Endolysin,vB_SauM-C,MN539737.1,UUCZPGRO_CDS_0232,209,SM00287,-,126,192,SMART,InterPro-N prediction,-
+a. Endolysin,vB_SauM-D,MN539738.1,HASYPYXV_CDS_0208,267,G3DSA:3.90.1720.10,endopeptidase domain like (from Nostoc punctiforme),1,165,CATH-Gene3D,profile match,-
+a. Endolysin,vB_SauM-D,MN539738.1,HASYPYXV_CDS_0208,267,G3DSA:3.90.1720.10:FF:000008,N-acetylmuramoyl-L-alanine amidase,1,165,CATH-FunFam,profile match,-
+a. Endolysin,vB_SauM-D,MN539738.1,HASYPYXV_CDS_0208,267,G3DSA:3.90.1720.10,-,4,163,CATH-Gene3D,InterPro-N prediction,-
+a. Endolysin,vB_SauM-D,MN539738.1,HASYPYXV_CDS_0208,267,PS50911,CHAP domain profile,29,160,PROSITE profiles,profile match,IPR007921
+a. Endolysin,vB_SauM-D,MN539738.1,HASYPYXV_CDS_0208,267,PS50911,-,34,160,PROSITE profiles,InterPro-N prediction,-
+a. Endolysin,vB_SauM-D,MN539738.1,HASYPYXV_CDS_0208,267,PF05257,CHAP domain,46,136,Pfam,profile match,IPR007921
+a. Endolysin,vB_SauM-D,MN539738.1,HASYPYXV_CDS_0208,267,SSF54001,-,46,157,SUPERFAMILY,InterPro-N prediction,-
+a. Endolysin,vB_SauM-D,MN539738.1,HASYPYXV_CDS_0208,267,SSF54001,Cysteine proteinases,47,153,SUPERFAMILY,profile match,IPR038765
+a. Endolysin,vB_SauM-D,MN539738.1,HASYPYXV_CDS_0208,267,PF05257,-,48,135,Pfam,InterPro-N prediction,-
+a. Endolysin,vB_SauM-D,MN539738.1,HASYPYXV_CDS_0208,267,G3DSA:3.40.80.10,-,188,267,CATH-Gene3D,InterPro-N prediction,-
+a. Endolysin,vB_SauM-D,MN539738.1,HASYPYXV_CDS_0208,267,G3DSA:3.40.80.10,Peptidoglycan recognition protein-like,189,267,CATH-Gene3D,profile match,IPR036505
+a. Endolysin,vB_SauM-D,MN539738.1,HASYPYXV_CDS_0208,267,SSF55846,N-acetylmuramoyl-L-alanine amidase-like,197,266,SUPERFAMILY,profile match,IPR036505
+a. Endolysin,vB_SauM-D,MN539738.1,HASYPYXV_CDS_0208,267,SSF55846,-,197,266,SUPERFAMILY,InterPro-N prediction,-
+a. Endolysin,Romulus,MW546077.1,QVD58928.1,289,SM00047,Lysozyme subfamily 2,106,242,SMART,profile match,IPR002901
+a. Endolysin,Romulus,MW546077.1,QVD58928.1,289,SM00047,-,109,236,SMART,InterPro-N prediction,-
+a. Endolysin,Romulus,MW546077.1,QVD58928.1,289,G3DSA:1.10.530.10,-,112,231,CATH-Gene3D,InterPro-N prediction,-
+a. Endolysin,Romulus,MW546077.1,QVD58928.1,289,G3DSA:1.10.530.10,-,115,231,CATH-Gene3D,profile match,-
+a. Endolysin,Romulus,MW546077.1,QVD58928.1,289,PTHR33308,PEPTIDOGLYCAN HYDROLASE FLGJ,117,167,PANTHER,profile match,IPR051056
+a. Endolysin,Romulus,MW546077.1,QVD58928.1,289,PF01832,Mannosyl-glycoprotein endo-beta-N-acetylglucosaminidase,120,229,Pfam,profile match,IPR002901
+a. Endolysin,Romulus,MW546077.1,QVD58928.1,289,PF01832,-,120,229,Pfam,InterPro-N prediction,-
+a. Endolysin,Romulus,MW546077.1,QVD58928.1,289,PTHR33308,-,120,159,PANTHER,InterPro-N prediction,-
+a. Endolysin,K,NC_005880.2,LYFZCCKK_CDS_0088,209,G3DSA:3.40.80.10,Peptidoglycan recognition protein-like,1,87,CATH-Gene3D,profile match,IPR036505
+a. Endolysin,K,NC_005880.2,LYFZCCKK_CDS_0088,209,G3DSA:3.40.80.10,-,1,89,CATH-Gene3D,InterPro-N prediction,-
+a. Endolysin,K,NC_005880.2,LYFZCCKK_CDS_0088,209,SSF55846,N-acetylmuramoyl-L-alanine amidase-like,5,83,SUPERFAMILY,profile match,IPR036505
+a. Endolysin,K,NC_005880.2,LYFZCCKK_CDS_0088,209,SSF55846,-,5,77,SUPERFAMILY,InterPro-N prediction,-
+a. Endolysin,K,NC_005880.2,LYFZCCKK_CDS_0088,209,G3DSA:2.30.30.40,SH3 Domains,104,209,CATH-Gene3D,profile match,-
+a. Endolysin,K,NC_005880.2,LYFZCCKK_CDS_0088,209,G3DSA:2.30.30.40:FF:000236,N-acetylmuramoyl-L-alanine amidase,104,209,CATH-FunFam,profile match,-
+a. Endolysin,K,NC_005880.2,LYFZCCKK_CDS_0088,209,G3DSA:2.30.30.40,-,104,209,CATH-Gene3D,InterPro-N prediction,-
+a. Endolysin,K,NC_005880.2,LYFZCCKK_CDS_0088,209,PF08460,Bacterial SH3 domain,123,189,Pfam,profile match,IPR003646
+a. Endolysin,K,NC_005880.2,LYFZCCKK_CDS_0088,209,PF08460,-,123,188,Pfam,InterPro-N prediction,-
+a. Endolysin,K,NC_005880.2,LYFZCCKK_CDS_0088,209,SM00287,Bacterial SH3 domain homologues,126,195,SMART,profile match,IPR003646
+a. Endolysin,K,NC_005880.2,LYFZCCKK_CDS_0088,209,SM00287,-,126,192,SMART,InterPro-N prediction,-
+a. Endolysin,phiIPLA-RODI,NC_028765.1,YP_009195893.1,496,G3DSA:3.90.1720.10,endopeptidase domain like (from Nostoc punctiforme),1,165,CATH-Gene3D,profile match,-
+a. Endolysin,phiIPLA-RODI,NC_028765.1,YP_009195893.1,496,G3DSA:3.90.1720.10,-,3,165,CATH-Gene3D,InterPro-N prediction,-
+a. Endolysin,phiIPLA-RODI,NC_028765.1,YP_009195893.1,496,PS50911,CHAP domain profile,29,160,PROSITE profiles,profile match,IPR007921
+a. Endolysin,phiIPLA-RODI,NC_028765.1,YP_009195893.1,496,PS50911,-,32,161,PROSITE profiles,InterPro-N prediction,-
+a. Endolysin,phiIPLA-RODI,NC_028765.1,YP_009195893.1,496,PF05257,CHAP domain,46,136,Pfam,profile match,IPR007921
+a. Endolysin,phiIPLA-RODI,NC_028765.1,YP_009195893.1,496,SSF54001,-,46,158,SUPERFAMILY,InterPro-N prediction,-
+a. Endolysin,phiIPLA-RODI,NC_028765.1,YP_009195893.1,496,SSF54001,Cysteine proteinases,47,153,SUPERFAMILY,profile match,IPR038765
+a. Endolysin,phiIPLA-RODI,NC_028765.1,YP_009195893.1,496,PF05257,-,49,134,Pfam,InterPro-N prediction,-
+a. Endolysin,phiIPLA-RODI,NC_028765.1,YP_009195893.1,496,G3DSA:3.40.80.10,Peptidoglycan recognition protein-like,189,373,CATH-Gene3D,profile match,IPR036505
+a. Endolysin,phiIPLA-RODI,NC_028765.1,YP_009195893.1,496,G3DSA:3.40.80.10,-,189,371,CATH-Gene3D,InterPro-N prediction,-
+a. Endolysin,phiIPLA-RODI,NC_028765.1,YP_009195893.1,496,G3DSA:3.40.80.10:FF:000005,N-acetylmuramoyl-L-alanine amidase,190,373,CATH-FunFam,profile match,-
+a. Endolysin,phiIPLA-RODI,NC_028765.1,YP_009195893.1,496,SSF55846,-,194,366,SUPERFAMILY,InterPro-N prediction,-
+a. Endolysin,phiIPLA-RODI,NC_028765.1,YP_009195893.1,496,SM00644,-,195,348,SMART,InterPro-N prediction,-
+a. Endolysin,phiIPLA-RODI,NC_028765.1,YP_009195893.1,496,SM00644,N-acetylmuramoyl-L-alanine amidase domain,196,349,SMART,profile match,IPR002502
+a. Endolysin,phiIPLA-RODI,NC_028765.1,YP_009195893.1,496,SSF55846,N-acetylmuramoyl-L-alanine amidase-like,197,369,SUPERFAMILY,profile match,IPR036505
+a. Endolysin,phiIPLA-RODI,NC_028765.1,YP_009195893.1,496,PF01510,-,205,334,Pfam,InterPro-N prediction,-
+a. Endolysin,phiIPLA-RODI,NC_028765.1,YP_009195893.1,496,cd06583,-,206,333,CDD,InterPro-N prediction,-
+a. Endolysin,phiIPLA-RODI,NC_028765.1,YP_009195893.1,496,cd06583,N-acetylmuramoyl-L-alanine amidase domain,207,335,CDD,profile match,IPR002502
+a. Endolysin,phiIPLA-RODI,NC_028765.1,YP_009195893.1,496,G3DSA:2.30.30.40,SH3 Domains,390,495,CATH-Gene3D,profile match,-
+a. Endolysin,phiIPLA-RODI,NC_028765.1,YP_009195893.1,496,G3DSA:2.30.30.40,-,392,496,CATH-Gene3D,InterPro-N prediction,-
+a. Endolysin,phiIPLA-RODI,NC_028765.1,YP_009195893.1,496,PF08460,Bacterial SH3 domain,409,475,Pfam,profile match,IPR003646
+a. Endolysin,phiIPLA-RODI,NC_028765.1,YP_009195893.1,496,PF08460,-,409,476,Pfam,InterPro-N prediction,-
+a. Endolysin,phiIPLA-RODI,NC_028765.1,YP_009195893.1,496,SM00287,-,411,478,SMART,InterPro-N prediction,-
+a. Endolysin,phiIPLA-RODI,NC_028765.1,YP_009195893.1,496,SM00287,Bacterial SH3 domain homologues,412,481,SMART,profile match,IPR003646
+a. Endolysin,ISP,NC_047720.1,YP_009780264.1,209,G3DSA:3.40.80.10,Peptidoglycan recognition protein-like,1,87,CATH-Gene3D,profile match,IPR036505
+a. Endolysin,ISP,NC_047720.1,YP_009780264.1,209,G3DSA:3.40.80.10,-,1,89,CATH-Gene3D,InterPro-N prediction,-
+a. Endolysin,ISP,NC_047720.1,YP_009780264.1,209,SSF55846,N-acetylmuramoyl-L-alanine amidase-like,5,83,SUPERFAMILY,profile match,IPR036505
+a. Endolysin,ISP,NC_047720.1,YP_009780264.1,209,SSF55846,-,5,77,SUPERFAMILY,InterPro-N prediction,-
+a. Endolysin,ISP,NC_047720.1,YP_009780264.1,209,G3DSA:2.30.30.40,SH3 Domains,104,209,CATH-Gene3D,profile match,-
+a. Endolysin,ISP,NC_047720.1,YP_009780264.1,209,G3DSA:2.30.30.40:FF:000236,N-acetylmuramoyl-L-alanine amidase,104,209,CATH-FunFam,profile match,-
+a. Endolysin,ISP,NC_047720.1,YP_009780264.1,209,G3DSA:2.30.30.40,-,104,209,CATH-Gene3D,InterPro-N prediction,-
+a. Endolysin,ISP,NC_047720.1,YP_009780264.1,209,PF08460,Bacterial SH3 domain,123,189,Pfam,profile match,IPR003646
+a. Endolysin,ISP,NC_047720.1,YP_009780264.1,209,PF08460,-,123,188,Pfam,InterPro-N prediction,-
+a. Endolysin,ISP,NC_047720.1,YP_009780264.1,209,SM00287,Bacterial SH3 domain homologues,126,195,SMART,profile match,IPR003646
+a. Endolysin,ISP,NC_047720.1,YP_009780264.1,209,SM00287,-,126,192,SMART,InterPro-N prediction,-
+a. Endolysin,vB_SaS_GE1,OM030343.1,UPO38608.1,209,G3DSA:3.40.80.10,Peptidoglycan recognition protein-like,1,87,CATH-Gene3D,profile match,IPR036505
+a. Endolysin,vB_SaS_GE1,OM030343.1,UPO38608.1,209,G3DSA:3.40.80.10,-,1,89,CATH-Gene3D,InterPro-N prediction,-
+a. Endolysin,vB_SaS_GE1,OM030343.1,UPO38608.1,209,SSF55846,N-acetylmuramoyl-L-alanine amidase-like,5,83,SUPERFAMILY,profile match,IPR036505
+a. Endolysin,vB_SaS_GE1,OM030343.1,UPO38608.1,209,SSF55846,-,5,77,SUPERFAMILY,InterPro-N prediction,-
+a. Endolysin,vB_SaS_GE1,OM030343.1,UPO38608.1,209,G3DSA:2.30.30.40,SH3 Domains,104,209,CATH-Gene3D,profile match,-
+a. Endolysin,vB_SaS_GE1,OM030343.1,UPO38608.1,209,G3DSA:2.30.30.40:FF:000236,N-acetylmuramoyl-L-alanine amidase,104,209,CATH-FunFam,profile match,-
+a. Endolysin,vB_SaS_GE1,OM030343.1,UPO38608.1,209,G3DSA:2.30.30.40,-,104,209,CATH-Gene3D,InterPro-N prediction,-
+a. Endolysin,vB_SaS_GE1,OM030343.1,UPO38608.1,209,PF08460,Bacterial SH3 domain,123,189,Pfam,profile match,IPR003646
+a. Endolysin,vB_SaS_GE1,OM030343.1,UPO38608.1,209,PF08460,-,123,188,Pfam,InterPro-N prediction,-
+a. Endolysin,vB_SaS_GE1,OM030343.1,UPO38608.1,209,SM00287,Bacterial SH3 domain homologues,126,195,SMART,profile match,IPR003646
+a. Endolysin,vB_SaS_GE1,OM030343.1,UPO38608.1,209,SM00287,-,126,192,SMART,InterPro-N prediction,-
+a. Endolysin,vB_SauM_VL10,OP940114.1,WAX23249.1,248,G3DSA:3.90.1720.10,endopeptidase domain like (from Nostoc punctiforme),2,149,CATH-Gene3D,profile match,-
+a. Endolysin,vB_SauM_VL10,OP940114.1,WAX23249.1,248,G3DSA:3.90.1720.10,-,2,148,CATH-Gene3D,InterPro-N prediction,-
+a. Endolysin,vB_SauM_VL10,OP940114.1,WAX23249.1,248,PS50911,CHAP domain profile,3,147,PROSITE profiles,profile match,IPR007921
+a. Endolysin,vB_SauM_VL10,OP940114.1,WAX23249.1,248,PS50911,-,3,141,PROSITE profiles,InterPro-N prediction,-
+a. Endolysin,vB_SauM_VL10,OP940114.1,WAX23249.1,248,SSF54001,-,15,148,SUPERFAMILY,InterPro-N prediction,-
+a. Endolysin,vB_SauM_VL10,OP940114.1,WAX23249.1,248,PF05257,-,21,112,Pfam,InterPro-N prediction,-
+a. Endolysin,vB_SauM_VL10,OP940114.1,WAX23249.1,248,SSF54001,Cysteine proteinases,21,153,SUPERFAMILY,profile match,IPR038765
+a. Endolysin,vB_SauM_VL10,OP940114.1,WAX23249.1,248,PF05257,CHAP domain,23,112,Pfam,profile match,IPR007921
+a. Endolysin,vB_SauM_VL10,OP940114.1,WAX23249.1,248,G3DSA:2.30.30.40,-,147,248,CATH-Gene3D,InterPro-N prediction,-
+a. Endolysin,vB_SauM_VL10,OP940114.1,WAX23249.1,248,G3DSA:2.30.30.40,SH3 Domains,150,246,CATH-Gene3D,profile match,-
+a. Endolysin,vB_SauM_VL10,OP940114.1,WAX23249.1,248,PF25606,SH3b_P2 domain,155,248,Pfam,profile match,IPR057958
+a. Endolysin,RuSa1,OQ434248.1,WEU67502.1,495,G3DSA:3.90.1720.10,endopeptidase domain like (from Nostoc punctiforme),1,165,CATH-Gene3D,profile match,-
+a. Endolysin,RuSa1,OQ434248.1,WEU67502.1,495,G3DSA:3.90.1720.10,-,3,165,CATH-Gene3D,InterPro-N prediction,-
+a. Endolysin,RuSa1,OQ434248.1,WEU67502.1,495,PS50911,CHAP domain profile,29,160,PROSITE profiles,profile match,IPR007921
+a. Endolysin,RuSa1,OQ434248.1,WEU67502.1,495,PS50911,-,31,161,PROSITE profiles,InterPro-N prediction,-
+a. Endolysin,RuSa1,OQ434248.1,WEU67502.1,495,PF05257,CHAP domain,46,136,Pfam,profile match,IPR007921
+a. Endolysin,RuSa1,OQ434248.1,WEU67502.1,495,SSF54001,-,46,158,SUPERFAMILY,InterPro-N prediction,-
+a. Endolysin,RuSa1,OQ434248.1,WEU67502.1,495,SSF54001,Cysteine proteinases,47,153,SUPERFAMILY,profile match,IPR038765
+a. Endolysin,RuSa1,OQ434248.1,WEU67502.1,495,PF05257,-,49,134,Pfam,InterPro-N prediction,-
+a. Endolysin,RuSa1,OQ434248.1,WEU67502.1,495,G3DSA:3.40.80.10,Peptidoglycan recognition protein-like,189,373,CATH-Gene3D,profile match,IPR036505
+a. Endolysin,RuSa1,OQ434248.1,WEU67502.1,495,G3DSA:3.40.80.10,-,189,371,CATH-Gene3D,InterPro-N prediction,-
+a. Endolysin,RuSa1,OQ434248.1,WEU67502.1,495,G3DSA:3.40.80.10:FF:000005,N-acetylmuramoyl-L-alanine amidase,190,373,CATH-FunFam,profile match,-
+a. Endolysin,RuSa1,OQ434248.1,WEU67502.1,495,SSF55846,-,195,367,SUPERFAMILY,InterPro-N prediction,-
+a. Endolysin,RuSa1,OQ434248.1,WEU67502.1,495,SM00644,-,195,348,SMART,InterPro-N prediction,-
+a. Endolysin,RuSa1,OQ434248.1,WEU67502.1,495,SM00644,N-acetylmuramoyl-L-alanine amidase domain,196,349,SMART,profile match,IPR002502
+a. Endolysin,RuSa1,OQ434248.1,WEU67502.1,495,SSF55846,N-acetylmuramoyl-L-alanine amidase-like,197,369,SUPERFAMILY,profile match,IPR036505
+a. Endolysin,RuSa1,OQ434248.1,WEU67502.1,495,PF01510,-,205,335,Pfam,InterPro-N prediction,-
+a. Endolysin,RuSa1,OQ434248.1,WEU67502.1,495,cd06583,-,206,334,CDD,InterPro-N prediction,-
+a. Endolysin,RuSa1,OQ434248.1,WEU67502.1,495,cd06583,N-acetylmuramoyl-L-alanine amidase domain,207,335,CDD,profile match,IPR002502
+a. Endolysin,RuSa1,OQ434248.1,WEU67502.1,495,G3DSA:2.30.30.40,SH3 Domains,390,495,CATH-Gene3D,profile match,-
+a. Endolysin,RuSa1,OQ434248.1,WEU67502.1,495,G3DSA:2.30.30.40:FF:000236,N-acetylmuramoyl-L-alanine amidase,390,495,CATH-FunFam,profile match,-
+a. Endolysin,RuSa1,OQ434248.1,WEU67502.1,495,G3DSA:2.30.30.40,-,391,495,CATH-Gene3D,InterPro-N prediction,-
+a. Endolysin,RuSa1,OQ434248.1,WEU67502.1,495,PF08460,Bacterial SH3 domain,409,475,Pfam,profile match,IPR003646
+a. Endolysin,RuSa1,OQ434248.1,WEU67502.1,495,PF08460,-,409,476,Pfam,InterPro-N prediction,-
+a. Endolysin,RuSa1,OQ434248.1,WEU67502.1,495,SM00287,-,411,477,SMART,InterPro-N prediction,-
+a. Endolysin,RuSa1,OQ434248.1,WEU67502.1,495,SM00287,Bacterial SH3 domain homologues,412,481,SMART,profile match,IPR003646
+a. Endolysin,vB_SauP-INT105,PZ019817.1,YDD34525.1,478,G3DSA:3.90.1720.10,-,350,461,CATH-Gene3D,InterPro-N prediction,-
+a. Endolysin,vB_SauP-INT105,PZ019817.1,YDD34525.1,478,G3DSA:3.90.1720.10,endopeptidase domain like (from Nostoc punctiforme),351,459,CATH-Gene3D,profile match,-
+a. Endolysin,vB_SauP-INT105,PZ019817.1,YDD34525.1,478,PF05257,CHAP domain,353,444,Pfam,profile match,IPR007921
+a. Endolysin,vB_SauP-INT105,PZ019817.1,YDD34525.1,478,PF05257,-,356,443,Pfam,InterPro-N prediction,-
+b. Tail fibre / RBP,MCE-2014,KJ888149.1,AII26956.1,458,PF46058,Phi11-like receptor-binding protein C-terminal tower domain,64,145,Pfam,profile match,-
+b. Tail fibre / RBP,MCE-2014,KJ888149.1,AII26956.1,458,PF23624,-,337,457,Pfam,InterPro-N prediction,-
+b. Tail fibre / RBP,MCE-2014,KJ888149.1,AII26956.1,458,PF23624,"ORF68-like, C-terminal domain",340,457,Pfam,profile match,IPR057110
+b. Tail fibre / RBP,vB_SauM_LM12,MG721208.1,AUV56907.1,458,PF46058,Phi11-like receptor-binding protein C-terminal tower domain,65,144,Pfam,profile match,-
+b. Tail fibre / RBP,vB_SauM_LM12,MG721208.1,AUV56907.1,458,PF23624,-,337,456,Pfam,InterPro-N prediction,-
+b. Tail fibre / RBP,vB_SauM_LM12,MG721208.1,AUV56907.1,458,PF23624,"ORF68-like, C-terminal domain",340,457,Pfam,profile match,IPR057110
+b. Tail fibre / RBP,vB_SauM-515A1,MN047438.1,QEA03005.1,458,PF46058,Phi11-like receptor-binding protein C-terminal tower domain,65,145,Pfam,profile match,-
+b. Tail fibre / RBP,vB_SauM-515A1,MN047438.1,QEA03005.1,458,PF23624,-,337,456,Pfam,InterPro-N prediction,-
+b. Tail fibre / RBP,vB_SauM-515A1,MN047438.1,QEA03005.1,458,PF23624,"ORF68-like, C-terminal domain",340,457,Pfam,profile match,IPR057110
+b. Tail fibre / RBP,vB_SauM-A,MN539736.1,MXZZTURQ_CDS_0050,458,PF46058,Phi11-like receptor-binding protein C-terminal tower domain,65,145,Pfam,profile match,-
+b. Tail fibre / RBP,vB_SauM-A,MN539736.1,MXZZTURQ_CDS_0050,458,PF23624,-,336,456,Pfam,InterPro-N prediction,-
+b. Tail fibre / RBP,vB_SauM-A,MN539736.1,MXZZTURQ_CDS_0050,458,PF23624,"ORF68-like, C-terminal domain",340,457,Pfam,profile match,IPR057110
+b. Tail fibre / RBP,vB_SauM-C,MN539737.1,UUCZPGRO_CDS_0050,458,PF46058,Phi11-like receptor-binding protein C-terminal tower domain,65,145,Pfam,profile match,-
+b. Tail fibre / RBP,vB_SauM-C,MN539737.1,UUCZPGRO_CDS_0050,458,PF23624,-,336,456,Pfam,InterPro-N prediction,-
+b. Tail fibre / RBP,vB_SauM-C,MN539737.1,UUCZPGRO_CDS_0050,458,PF23624,"ORF68-like, C-terminal domain",340,457,Pfam,profile match,IPR057110
+b. Tail fibre / RBP,vB_SauM-D,MN539738.1,HASYPYXV_CDS_0149,458,PF46058,Phi11-like receptor-binding protein C-terminal tower domain,65,145,Pfam,profile match,-
+b. Tail fibre / RBP,vB_SauM-D,MN539738.1,HASYPYXV_CDS_0149,458,PF23624,-,336,456,Pfam,InterPro-N prediction,-
+b. Tail fibre / RBP,vB_SauM-D,MN539738.1,HASYPYXV_CDS_0149,458,PF23624,"ORF68-like, C-terminal domain",340,457,Pfam,profile match,IPR057110
+b. Tail fibre / RBP,Romulus,MW546077.1,QVD58913.1,454,PF46058,Phi11-like receptor-binding protein C-terminal tower domain,66,145,Pfam,profile match,-
+b. Tail fibre / RBP,Romulus,MW546077.1,QVD58913.1,454,PF23624,-,340,454,Pfam,InterPro-N prediction,-
+b. Tail fibre / RBP,Romulus,MW546077.1,QVD58913.1,454,PF23624,"ORF68-like, C-terminal domain",342,452,Pfam,profile match,IPR057110
+b. Tail fibre / RBP,K,NC_005880.2,YP_009041344.1,458,PF46058,Phi11-like receptor-binding protein C-terminal tower domain,65,145,Pfam,profile match,-
+b. Tail fibre / RBP,K,NC_005880.2,YP_009041344.1,458,PF23624,-,337,456,Pfam,InterPro-N prediction,-
+b. Tail fibre / RBP,K,NC_005880.2,YP_009041344.1,458,PF23624,"ORF68-like, C-terminal domain",340,457,Pfam,profile match,IPR057110
+b. Tail fibre / RBP,phiIPLA-RODI,NC_028765.1,YP_009195944.1,458,PF46058,Phi11-like receptor-binding protein C-terminal tower domain,65,145,Pfam,profile match,-
+b. Tail fibre / RBP,phiIPLA-RODI,NC_028765.1,YP_009195944.1,458,PF23624,-,337,456,Pfam,InterPro-N prediction,-
+b. Tail fibre / RBP,phiIPLA-RODI,NC_028765.1,YP_009195944.1,458,PF23624,"ORF68-like, C-terminal domain",340,457,Pfam,profile match,IPR057110
+b. Tail fibre / RBP,ISP,NC_047720.1,YP_009780102.1,458,PF46058,Phi11-like receptor-binding protein C-terminal tower domain,65,145,Pfam,profile match,-
+b. Tail fibre / RBP,ISP,NC_047720.1,YP_009780102.1,458,PF23624,-,337,456,Pfam,InterPro-N prediction,-
+b. Tail fibre / RBP,ISP,NC_047720.1,YP_009780102.1,458,PF23624,"ORF68-like, C-terminal domain",340,457,Pfam,profile match,IPR057110
+b. Tail fibre / RBP,vB_SaS_GE1,OM030343.1,UPO38669.1,458,PF46058,Phi11-like receptor-binding protein C-terminal tower domain,65,145,Pfam,profile match,-
+b. Tail fibre / RBP,vB_SaS_GE1,OM030343.1,UPO38669.1,458,PF23624,-,337,456,Pfam,InterPro-N prediction,-
+b. Tail fibre / RBP,vB_SaS_GE1,OM030343.1,UPO38669.1,458,PF23624,"ORF68-like, C-terminal domain",340,457,Pfam,profile match,IPR057110
+b. Tail fibre / RBP,vB_SauM_VL10,OP940114.1,WAX23314.1,454,PF46058,Phi11-like receptor-binding protein C-terminal tower domain,64,145,Pfam,profile match,-
+b. Tail fibre / RBP,vB_SauM_VL10,OP940114.1,WAX23314.1,454,PF03903,-,243,338,Pfam,InterPro-N prediction,-
+b. Tail fibre / RBP,vB_SauM_VL10,OP940114.1,WAX23314.1,454,PF23624,-,340,454,Pfam,InterPro-N prediction,-
+b. Tail fibre / RBP,vB_SauM_VL10,OP940114.1,WAX23314.1,454,PF23624,"ORF68-like, C-terminal domain",342,452,Pfam,profile match,IPR057110
+b. Tail fibre / RBP,RuSa1,OQ434248.1,WEU67506.1,458,PF46058,Phi11-like receptor-binding protein C-terminal tower domain,65,144,Pfam,profile match,-
+b. Tail fibre / RBP,RuSa1,OQ434248.1,WEU67506.1,458,PF23624,-,339,457,Pfam,InterPro-N prediction,-
+b. Tail fibre / RBP,RuSa1,OQ434248.1,WEU67506.1,458,PF23624,"ORF68-like, C-terminal domain",340,457,Pfam,profile match,IPR057110

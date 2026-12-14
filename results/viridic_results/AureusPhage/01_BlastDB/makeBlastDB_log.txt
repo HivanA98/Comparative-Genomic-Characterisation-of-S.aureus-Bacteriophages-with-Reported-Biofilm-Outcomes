@@ -1,0 +1,11 @@
+
+
+Building a new DB, current time: 12/02/2026 10:06:41
+New DB name:   /project_out/AureusPhage/01_BlastDB/All_genomes_BlastDB
+New DB title:  /project_out/AureusPhage/01_BlastDB/All_genomes_BlastDB
+Sequence type: Nucleotide
+Keep MBits: T
+Maximum file size: 3000000000B
+Adding sequences from FASTA; added 15 sequences in 0.0611191 seconds.
+
+

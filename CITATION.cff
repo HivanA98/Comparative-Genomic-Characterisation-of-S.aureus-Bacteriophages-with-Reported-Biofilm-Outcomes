@@ -1,0 +1,92 @@
+cff-version: 1.2.0
+# The title is the one the manuscript's DATA AVAILABILITY section names, word for word.
+# Keep the Zenodo record title identical to it.
+title: >-
+  Phage Characterization Toolkit v5.2 — Staphylococcus aureus release:
+  supplementary code and data for "Comparative Genomic Characterisation of
+  Staphylococcus aureus Bacteriophages with Reported Biofilm Outcomes"
+message: >-
+  If you use this software or the data in this archive, please cite both the
+  archive (by its Zenodo DOI) and the associated article.
+type: software
+# Creator of this archive, not the byline of the article.
+# The archive credits the authorship of the pipeline and the analysis files.
+# The article's own byline (Febrianti IA, Hasugian IA) is given in full under
+# `references:` below. The previous archive (v3.2, DOI 10.5281/zenodo.21988477)
+# was deposited on the same basis.
+authors:
+  - given-names: Ivan Armadi
+    family-names: Hasugian
+    affiliation: >-
+      Master's Program in Biotechnology, Graduate Faculty,
+      Universitas Jember, Jember, Indonesia
+    orcid: 'https://orcid.org/0009-0006-7501-891X'
+repository-code: >-
+  https://github.com/HivanA98/Comparative-Genomic-Characterisation-of-S.-aureus-Bacteriophages-with-Reported-Biofilm-Outcomes
+abstract: >-
+  Code, genome records, annotation outputs, InterProScan 6 results, phylogeny and
+  VIRIDIC outputs, and the figure and table inputs behind the printed tables and
+  figures of a comparative genomic characterisation of 15 Staphylococcus aureus
+  bacteriophage genome records with published quantitative biofilm outcomes. The
+  toolkit is a host-neutral engine plus a host profile: stages S1-S5 extract genome
+  statistics, holin, receptor-binding protein, terminase and endolysin calls from
+  three annotation sources (deposited records, Pharokka, Phold) through one
+  detection funnel with a reason code for every negative call; S6 and S7 cover de
+  novo tRNA prediction and codon-usage coverage. VIRIDIC, a large terminase
+  subunit phylogeny and InterProScan 6 domain assignments give the relatedness and
+  domain architecture. The genomic comparisons are descriptive and are not offered
+  as predictors of biofilm response. This release contains the Staphylococcus
+  aureus profile only.
+keywords:
+  - bacteriophage
+  - Staphylococcus aureus
+  - biofilm
+  - comparative genomics
+  - endolysin
+  - receptor-binding protein
+  - terminase
+  - VIRIDIC
+  - genome annotation
+license: GPL-3.0-or-later
+version: 5.2.0
+date-released: '2026-12-14'
+references:
+  # The article this archive accompanies. Posted as a preprint while it is
+  # prepared for submission to a journal.
+  - type: article
+    title: >-
+      Comparative Genomic Characterisation of Staphylococcus aureus
+      Bacteriophages with Reported Biofilm Outcomes
+    authors:
+      - given-names: Intania Araminta
+        family-names: Febrianti
+      - given-names: Ivan Armadi
+        family-names: Hasugian
+        orcid: 'https://orcid.org/0009-0006-7501-891X'
+    year: 2026
+    doi: 10.64898/2026.12.07.771902
+    url: 'https://www.biorxiv.org/content/10.64898/2026.12.07.771902v1'
+    notes: >-
+      Preprint version 1 posted on bioRxiv 8 December 2026, category
+      bioinformatics, licence CC BY-NC-ND 4.0.
+      The manuscript is prepared for Memorias do Instituto Oswaldo Cruz; at the
+      time of this release it had not been submitted, so no journal reference or
+      manuscript number is given here.
+  # The archive of the previous study, cited in the article as reference 19.
+  - type: software
+    title: >-
+      Phage Characterization Toolkit v3.2 — Staphylococcus aureus release:
+      supplementary code and data for "In silico characterization of lysis and
+      host-recognition modules in Staphylococcus aureus bacteriophage genomes"
+    version: v3.2.3-MIOC-revision
+    doi: 10.5281/zenodo.21988477
+    year: 2026
+    authors:
+      - given-names: Ivan Armadi
+        family-names: Hasugian
+        orcid: 'https://orcid.org/0009-0006-7501-891X'
+    notes: >-
+      Published 18 August 2026. The Zenodo record credits one creator
+      (Hasugian IA) because the archive credits the authorship of the pipeline;
+      the article it accompanies (Mem Inst Oswaldo Cruz 2026;121:e260245) is by
+      Hasugian IA and Alifiyah UN.

@@ -1,0 +1,27 @@
+DATASET_COLORSTRIP
+SEPARATOR TAB
+DATASET_LABEL	Endolysin domain architecture
+COLOR	#cab2d6
+STRIP_WIDTH	30
+MARGIN	5
+BORDER_WIDTH	0.5
+BORDER_COLOR	#ffffff
+SHOW_INTERNAL	0
+LEGEND_TITLE	Endolysin domain architecture
+LEGEND_SHAPES	1	1	1	1	1
+LEGEND_COLORS	#cab2d6	#b2df8a	#1f78b4	#fdbf6f	#a6cee3
+LEGEND_LABELS	CHAP-SH3b_P2 (n = 1)	CHAP-amidase-2 (N-terminal moiety) (n = 1)	CHAP-amidase-2-SH3b (intact LysK) (n = 4)	GH73 / lysozyme subfamily 2 (n = 1)	amidase-2-SH3b (C-terminal moiety) (n = 6)
+DATA
+KJ888149.1_MCE_2014	#1f78b4	CHAP-amidase-2-SH3b (intact LysK)
+MG721208.1_vB_SauM_LM12	#1f78b4	CHAP-amidase-2-SH3b (intact LysK)
+MN539737.1_vB_SauM_C	#a6cee3	amidase-2-SH3b (C-terminal moiety)
+MN539738.1_vB_SauM_D	#b2df8a	CHAP-amidase-2 (N-terminal moiety)
+NC_005880.2_K	#a6cee3	amidase-2-SH3b (C-terminal moiety)
+OM030343.1_vB_SaS_GE1	#a6cee3	amidase-2-SH3b (C-terminal moiety)
+NC_047720.1_ISP	#a6cee3	amidase-2-SH3b (C-terminal moiety)
+MN539736.1_vB_SauM_A	#a6cee3	amidase-2-SH3b (C-terminal moiety)
+MW546077.1_Romulus	#fdbf6f	GH73 / lysozyme subfamily 2
+OP940114.1_vB_SauM_VL10	#cab2d6	CHAP-SH3b_P2
+OQ434248.1_RuSa1	#1f78b4	CHAP-amidase-2-SH3b (intact LysK)
+MN047438.1_vB_SauM_515A1	#a6cee3	amidase-2-SH3b (C-terminal moiety)
+NC_028765.1_phiIPLA_RODI	#1f78b4	CHAP-amidase-2-SH3b (intact LysK)
