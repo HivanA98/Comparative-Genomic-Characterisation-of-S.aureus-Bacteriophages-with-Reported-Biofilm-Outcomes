@@ -3,8 +3,7 @@
 *Comparative Genomic Characterisation of* Staphylococcus aureus *Bacteriophages with Reported Biofilm
 Outcomes.* This repository is the supplementary code and data the article's Data Availability section
 names. The article text is not deposited here; it is readable as the bioRxiv posting
-doi:10.64898/2026.12.07.771902 (version 1, 8 December 2026) while it is prepared for submission to
-*Memorias do Instituto Oswaldo Cruz*.
+doi:10.64898/2026.12.07.771902 (version 1, 8 December 2026).
 
 This file maps every table, figure and printed number of the article to the files in this repository
 that produce or reproduce it, and states what is deliberately left out.

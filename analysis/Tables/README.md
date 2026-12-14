@@ -16,6 +16,6 @@ as the CSV each was assembled from the stage outputs in `results/result_aureus/`
 Two differences between a CSV and the printed table are deliberate and are the only ones allowed:
 
 1. the last CSV row is the table Notes, which the document prints as a paragraph under the table rather than as a table row;
-2. in Table I the study column reads "Alves et al., 2014" in the CSV and "Alves et al.(33)" in the document, because MIOC numbers its citations.
+2. in Table I the study column reads "Alves et al., 2014" in the CSV and "Alves et al.(33)" in the document, because the document numbers its citations.
 
-MIOC submits tables and figure legends in one file and the figures separately. No supplementary table is submitted with this article.
+The article prints no supplementary table.

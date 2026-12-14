@@ -22,7 +22,7 @@ authors:
       Universitas Jember, Jember, Indonesia
     orcid: 'https://orcid.org/0009-0006-7501-891X'
 repository-code: >-
-  https://github.com/HivanA98/Comparative-Genomic-Characterisation-of-S.-aureus-Bacteriophages-with-Reported-Biofilm-Outcomes
+  https://github.com/HivanA98/Comparative-Genomic-Characterisation-of-S.aureus-Bacteriophages-with-Reported-Biofilm-Outcomes
 abstract: >-
   Code, genome records, annotation outputs, InterProScan 6 results, phylogeny and
   VIRIDIC outputs, and the figure and table inputs behind the printed tables and
@@ -51,8 +51,7 @@ license: GPL-3.0-or-later
 version: 5.2.0
 date-released: '2026-12-14'
 references:
-  # The article this archive accompanies. Posted as a preprint while it is
-  # prepared for submission to a journal.
+  # The article this archive accompanies.
   - type: article
     title: >-
       Comparative Genomic Characterisation of Staphylococcus aureus
@@ -69,9 +68,6 @@ references:
     notes: >-
       Preprint version 1 posted on bioRxiv 8 December 2026, category
       bioinformatics, licence CC BY-NC-ND 4.0.
-      The manuscript is prepared for Memorias do Instituto Oswaldo Cruz; at the
-      time of this release it had not been submitted, so no journal reference or
-      manuscript number is given here.
   # The archive of the previous study, cited in the article as reference 19.
   - type: software
     title: >-

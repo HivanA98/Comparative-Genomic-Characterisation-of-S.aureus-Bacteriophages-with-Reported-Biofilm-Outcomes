@@ -9,11 +9,8 @@
 > Terbuka, Tangerang Selatan, Indonesia); Ivan Armadi Hasugian (Master’s Program in Biotechnology,
 > Graduate Faculty, Universitas Jember, Jember, Indonesia; corresponding author,
 > https://orcid.org/0009-0006-7501-891X).
->
-> The article is under preparation for submission to *Memorias do Instituto Oswaldo Cruz*. Until it
-> appears there, the version of record for the text is the bioRxiv posting cited above.
 
-**Source repository:** https://github.com/HivanA98/Comparative-Genomic-Characterisation-of-S.-aureus-Bacteriophages-with-Reported-Biofilm-Outcomes
+**Source repository:** https://github.com/HivanA98/Comparative-Genomic-Characterisation-of-S.aureus-Bacteriophages-with-Reported-Biofilm-Outcomes
 — the repository this archive was cut from, named together with the Zenodo DOI in the article's Data
 Availability section.
 
@@ -362,11 +359,8 @@ of those checks found when it was last run.
   * `Fig1_domain_coordinates.csv` — the same 253 rows with one row in a different position (the
     OP940114.1 InterPro order sensitivity described below);
   * the six iTOL annotation files — the same lines with two of them swapped in position
-    (`MN539738.1_vB_SauM_D` and `NC_047720.1_ISP` tie on the sort key of
-    `Fig4_genome_order.txt`). iTOL reads these files keyed by tip label, so the figure is unaffected.
-
-  The tie above is broken by a genome order file that belongs to a figure dropped from the article; it
-  is not deposited and no printed value depends on it.
+    (`MN539738.1_vB_SauM_D` and `NC_047720.1_ISP`). iTOL reads these files keyed by tip label, so the
+    figure is unaffected.
 * **VIRIDIC input.** `gb_to_fna.py` followed by `merge_fna_viridic.py` on the 15 deposited records
   regenerated `Sources_Files/Viridic_Fna/AureusPhage.fna` byte for byte.
 * **Figures as printed.** The three TIFF files in `analysis/Figures/` were compared pixel by pixel with
