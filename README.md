@@ -22,7 +22,7 @@ DOI 10.5281/zenodo.21988477) is a separate record; nothing in it is repeated her
 This archive exists to satisfy the article's Data Availability requirement: it is the record the
 article points a reader to for every number it prints. The article text is not deposited here, and the
 previous archive was deposited on the same basis — code and data only. Everything in this archive is
-released under the GNU GPL v3 or later; see `LICENSE`.
+dedicated to the public domain under CC0 1.0 Universal; see `LICENSE`.
 
 ---
 
@@ -430,8 +430,11 @@ only contribution is the uncalibrated label quoted above. Two of the six (`GCA_0
 
 ## 8. Licence and citation
 
-Code is released under the GNU General Public Licence v3.0 or later (`LICENSE`). Genome records are
-reproduced from NCBI GenBank and remain subject to their original terms. Please cite the manuscript and
+This archive is dedicated to the public domain under CC0 1.0 Universal (`LICENSE`): no rights
+reserved, no permission needed, no condition attached -- for the code as well as the tables and
+derived data. Genome records are reproduced from NCBI GenBank and remain subject to their original
+terms, which CC0 here cannot and does not alter. GPL-3.0-or-later applies to PHORGELA 1.0 and later
+releases of the engine, not to this archive. Please cite the manuscript and
 this archive by its Zenodo DOI `[Zenodo DOI — assigned on deposit]`.
 
 ---
